@@ -1,0 +1,1195 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>FIPA ACL Message Structure Specification · SC00061G</title>
+<style>
+body{margin:0 auto;padding:0 5% 4rem;max-width:54rem;background:#fffef9;color:#112f32;
+font:1.06rem/1.56 Georgia,serif;overflow-wrap:anywhere}
+nav{padding:1.1rem 0;border-top:4px solid #06675f;border-bottom:1px solid #b3c7bf;
+margin-bottom:2rem;font:15px/1.7 Arial,sans-serif}nav a{display:inline-block;margin-right:1.2rem}
+a{color:#06675f;text-underline-offset:.18em}a:focus{outline:2px solid #ac451f}
+h1,h2,h3,h4,h5{line-height:1.2;margin-top:1.5em}
+p{margin:.5em 0}p:empty{margin:0}img{height:auto;max-width:100%}
+table{display:block;overflow-x:auto;border-collapse:collapse;font: .96rem/1.45 Arial,sans-serif;
+margin:1.3rem 0}td{padding:.32em .6em;border:1px solid #bccbc7;vertical-align:top}
+td p{margin:.2em 0}.code,.CODE0,.Code,.pre,.Preformatted,.Typewriter,.MsoPlainText,.example,.source{
+font: .91rem/1.55 'Liberation Mono',monospace;white-space:pre-wrap;tab-size:4}
+.MsoToc2{padding-left:1em}.MsoToc3{padding-left:2em}.MsoCaption,.Figuretitle{font-style:italic}
+.MsoFootnoteReference{vertical-align:super;font-size:.78em}.MsoFootnoteText{font-size:.92em}
+@media print{nav{border:none}nav a{display:none}body{font-size:10pt;padding:0}table{display:table;
+max-width:100%;font-size:9pt}tr,img{break-inside:avoid}h1,h2,h3{break-after:avoid}}
+ .spacer{display:none}</style></head><body>
+<nav aria-label="Archive"><strong>FIPA Archive · Independent reading copy · SC00061G</strong><br>
+<a href="../../index.html">Catalogue</a><a href="index.html">Edition details</a><a href="SC00061G.pdf">Original PDF</a><a href="../../about/index.html#rights">Rights and corrections</a><br>
+Reformatted from the archived HTML. Verify notation and diagrams against the PDF. Historical addresses may have changed hands.</nav>
+<main><div class="Section1">
+
+<p class="Standardparagraph" align="center"><a name="SK_Preliminary"></a><a name="MLS_Field_MERGEFORMAT"></a><a name="MLS_Field_QUOTE"></a><a name="SKL_Preliminary"></a><a name="IsolibMLS"></a><b><span lang="EN-GB"> </span></b></p>
+
+<p class="Standardparagraph" align="center"><b><span lang="EN-GB">FOUNDATION
+FOR INTELLIGENT PHYSICAL AGENTS</span></b><b><span lang="EN-GB"><a name="_Ref479045812"></a></span></b></p>
+
+<p class="Standardparagraph"><a name="MLS_Field_CHARFORMAT"><span lang="EN-GB"> </span></a></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="Standardparagraph" align="center"><span lang="EN-GB">FIPA ACL Message Structure Specification</span></p>
+
+<p class="spacer" align="center"><span lang="EN-GB"> </span></p>
+
+<div align="center">
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Document
+  title</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="MsoNormal" align="left"><span lang="EN-GB">FIPA
+  ACL Message Structure Specification</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Document
+  number</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">SC00061G</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Document
+  source</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">FIPA
+  TC Communication</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Document
+  status</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">Standard</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Date
+  of this status</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">2002/12/03</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Supersedes</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="MsoNormal" align="left"><span lang="EN-GB">None</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Contact</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="MsoNormal" align="left"><span lang="EN-GB">fab@fipa.org</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Change
+  history</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="MsoNormal" align="left"><span lang="EN-GB">See <i>Informative
+  Annex A — ChangeLog</i></span></p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="Standardparagraph" align="left"><span lang="EN-GB">©
+1996-2002 Foundation for Intelligent Physical Agents <br>
+http://www.fipa.org/<i><br>
+Geneva, Switzerland</i></span></p>
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="Standardparagraph" align="center"><b><span lang="EN-GB">Notice</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="Standardparagraph"><span lang="EN-GB">Use of the technologies described
+  in this specification may infringe patents, copyrights or other intellectual
+  property rights of FIPA Members and non-members. Nothing in this
+  specification should be construed as granting permission to use any of the
+  technologies described. Anyone planning to make use of technology covered by
+  the intellectual property rights of others should first obtain permission
+  from the holder(s) of the rights. FIPA strongly encourages anyone
+  implementing any part of this specification to determine first whether
+  part(s) sought to be implemented are covered by the intellectual property of
+  others, and, if so, to obtain appropriate licenses or other permission from
+  the holder(s) of such intellectual property prior to implementation. This
+  specification is subject to change without notice. Neither FIPA nor any of
+  its Members accept any responsibility whatsoever for damages or liability,
+  direct or consequential, which may result from the use of this specification.</span></p>
+  </td>
+ </tr>
+</table>
+
+<p class="zzContents"><span lang="EN-GB">Foreword</span></p>
+
+<p class="Standardparagraph">The Foundation for Intelligent Physical Agents
+(FIPA) is an international organization that is dedicated to promoting the
+industry of intelligent agents by openly developing specifications supporting
+interoperability among agents and agent-based applications. This occurs through
+open collaboration among its member organizations, which are companies and
+universities that are active in the field of agents. FIPA makes the results of
+its activities available to all interested parties and intends to contribute
+its results to the appropriate formal standards bodies where appropriate.</p>
+
+<p class="Standardparagraph">The members of FIPA are individually and
+collectively committed to open competition in the development of agent-based
+applications, services and equipment. Membership in FIPA is open to any
+corporation and individual firm, partnership, governmental body or
+international organization without restriction. In particular, members are not
+bound to implement or use specific agent-based standards, recommendations and
+FIPA specifications by virtue of their participation in FIPA. </p>
+
+<p class="Standardparagraph">The FIPA specifications are developed through direct
+involvement of the FIPA membership. The status of a specification can be either
+Preliminary, Experimental, Standard, Deprecated or Obsolete.<i> </i>More detail
+about the process of specification may be found in the FIPA <span lang="EN-GB">Document
+Policy [f-out-00000] and the FIPA Specifications Policy [f-out-00003]</span>. A
+complete overview of the FIPA specifications and their current status may be
+found on the FIPA Web site.</p>
+
+<p class="Standardparagraph">FIPA is a non-profit association registered in
+Geneva, Switzerland. As of June 2002, the 56 members of FIPA represented many<i>
+</i>countries worldwide. Further information about FIPA as an organization,
+membership information, FIPA specifications and upcoming meetings may be found
+on the FIPA Web site at http://www.fipa.org/.</p>
+
+<p class="zzContents"><span lang="EN-GB">Contents</span></p>
+
+<p class="MsoToc1"><a name="_Ref449499969"></a><a href="#_Toc26669699"><span lang="EN-GB">1</span><span>     </span><span lang="EN-GB">Scope</span><span lang="EN-GB">. </span><span lang="EN-GB">1</span></a></p>
+
+<p class="MsoToc1"><a href="#_Toc26669700"><span lang="EN-GB">2</span><span>     </span><span lang="EN-GB">FIPA ACL Message Structure</span><span lang="EN-GB">. </span><span lang="EN-GB">2</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26669701"><span lang="EN-GB">2.1</span><span>      </span><span lang="EN-GB">Type of Communicative Act</span><span lang="EN-GB"> </span><span lang="EN-GB">3</span></a></p>
+
+<p class="MsoToc3"><a href="#_Toc26669702"><span lang="EN-GB">2.1.1</span><span>      </span><span lang="EN-GB">Performative</span><span lang="EN-GB">. </span><span lang="EN-GB">3</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26669703"><span lang="EN-GB">2.2</span><span>      </span><span lang="EN-GB">Participants in
+Communication</span><span lang="EN-GB">. </span><span lang="EN-GB">3</span></a></p>
+
+<p class="MsoToc3"><a href="#_Toc26669704"><span lang="EN-GB">2.2.1</span><span>      </span><span lang="EN-GB">Sender</span><span lang="EN-GB"> </span><span lang="EN-GB">3</span></a></p>
+
+<p class="MsoToc3"><a href="#_Toc26669705"><span lang="EN-GB">2.2.2</span><span>      </span><span lang="EN-GB">Receiver</span><span lang="EN-GB"> </span><span lang="EN-GB">3</span></a></p>
+
+<p class="MsoToc3"><a href="#_Toc26669706"><span lang="EN-GB">2.2.3</span><span>      </span><span lang="EN-GB">Reply To</span><span lang="EN-GB">. </span><span lang="EN-GB">4</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26669707"><span lang="EN-GB">2.3</span><span>      </span><span lang="EN-GB">Content of Message</span><span lang="EN-GB">. </span><span lang="EN-GB">4</span></a></p>
+
+<p class="MsoToc3"><a href="#_Toc26669708"><span lang="EN-GB">2.3.1</span><span>      </span><span lang="EN-GB">Content</span><span lang="EN-GB"> </span><span lang="EN-GB">4</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26669709"><span lang="EN-GB">2.4</span><span>      </span><span lang="EN-GB">Description of Content</span><span lang="EN-GB"> </span><span lang="EN-GB">4</span></a></p>
+
+<p class="MsoToc3"><a href="#_Toc26669710"><span lang="EN-GB">2.4.1</span><span>      </span><span lang="EN-GB">Language</span><span lang="EN-GB">. </span><span lang="EN-GB">4</span></a></p>
+
+<p class="MsoToc3"><a href="#_Toc26669711"><span lang="EN-GB">2.4.2</span><span>      </span><span lang="EN-GB">Encoding</span><span lang="EN-GB">. </span><span lang="EN-GB">4</span></a></p>
+
+<p class="MsoToc3"><a href="#_Toc26669712"><span lang="EN-GB">2.4.3</span><span>      </span><span lang="EN-GB">Ontology</span><span lang="EN-GB">. </span><span lang="EN-GB">4</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26669713"><span lang="EN-GB">2.5</span><span>      </span><span lang="EN-GB">Control of Conversation</span><span lang="EN-GB">. </span><span lang="EN-GB">5</span></a></p>
+
+<p class="MsoToc3"><a href="#_Toc26669714"><span lang="EN-GB">2.5.1</span><span>      </span><span lang="EN-GB">Protocol</span><span lang="EN-GB"> </span><span lang="EN-GB">5</span></a></p>
+
+<p class="MsoToc3"><a href="#_Toc26669715"><span lang="EN-GB">2.5.2</span><span>      </span><span lang="EN-GB">Conversation Identifier</span><span lang="EN-GB"> </span><span lang="EN-GB">5</span></a></p>
+
+<p class="MsoToc3"><a href="#_Toc26669716"><span lang="EN-GB">2.5.3</span><span>      </span><span lang="EN-GB">Reply With</span><span lang="EN-GB">. </span><span lang="EN-GB">5</span></a></p>
+
+<p class="MsoToc3"><a href="#_Toc26669717"><span lang="EN-GB">2.5.4</span><span>      </span><span lang="EN-GB">In Reply To</span><span lang="EN-GB">. </span><span lang="EN-GB">6</span></a></p>
+
+<p class="MsoToc3"><a href="#_Toc26669718"><span lang="EN-GB">2.5.5</span><span>      </span><span lang="EN-GB">Reply By</span><span lang="EN-GB">. </span><span lang="EN-GB">6</span></a></p>
+
+<p class="MsoToc1"><a href="#_Toc26669719"><span lang="EN-GB">3</span><span>     </span><span lang="EN-GB">References</span><span lang="EN-GB">. </span><span lang="EN-GB">7</span></a></p>
+
+<p class="MsoToc1"><a href="#_Toc26669720"><span lang="EN-GB">4</span><span>     </span><span lang="EN-GB">Informative Annex A —
+ChangeLog</span><span lang="EN-GB">. </span><span lang="EN-GB">8</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26669721"><span lang="EN-GB">4.1</span><span>      </span><span lang="EN-GB">2002/10/01 - version F by
+TC X2S</span><span lang="EN-GB">. </span><span lang="EN-GB">8</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26669722"><span lang="EN-GB">4.2</span><span>      </span><span lang="EN-GB">2002/12/03 - version G by
+FIPA Architecture Board</span><span lang="EN-GB">. </span><span lang="EN-GB">8</span></a></p>
+
+<p class="spacer"></p>
+
+</div>
+
+<span lang="EN-GB"><br>
+</span>
+
+<div class="Section2">
+
+<h1><a name="_Toc26669699"></a><a name="_Toc489847731"><span lang="EN-GB">1<span>        
+</span></span><span lang="EN-GB">Scope</span></a></h1>
+
+<p class="MsoNormal"><span lang="EN-GB">This document contains specifications for the
+FIPA ACL message parameters.<span> The objectives of
+standardizing the form of a FIPA-compliant ACL message are:</span></span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">To help ensure
+interoperability by providing a standard set of ACL message structure, and,</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">To provide a well-defined
+process for maintaining this set.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<b><span lang="EN-GB"><br>
+</span></b>
+
+<h1><a name="_Toc26669700"></a><a name="_Toc489847732"><span lang="EN-GB">2<span>        
+</span></span><span lang="EN-GB">FIPA ACL Message Structure</span></a></h1>
+
+<p class="MsoNormal"><span lang="EN-GB">A FIPA ACL message contains a set of one or
+more message parameters. Precisely which parameters are needed for effective
+agent communication will vary according to the situation; the only parameter
+that is mandatory in all ACL messages is the </span><span lang="EN-GB" class="code">performative</span><span lang="EN-GB">, although it
+is expected that most ACL messages will also contain </span><span lang="EN-GB" class="code">sender</span><span lang="EN-GB">, </span><span lang="EN-GB" class="code">receiver</span><span lang="EN-GB"> and </span><span lang="EN-GB" class="code">content</span><span lang="EN-GB"> parameters.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">If an agent does not recognize or is unable
+to process one or more of the parameters or parameter values, it can reply with
+the appropriate </span><span lang="EN-GB" class="code">not-understood</span><span lang="EN-GB"> message.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">Specific implementations are free to
+include user-defined message parameters other than the FIPA ACL message parameters
+specified in <i>Table 1</i>. The semantics of these user-defined parameters is
+not defined by FIPA, and FIPA compliance does not require any particular
+interpretation of these parameters. The prefatory string “</span><span lang="EN-GB" class="code">X-</span><span lang="EN-GB">” must be used
+for the names of these non-FIPA standard additional parameters. </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">Some parameters of the message might be
+omitted when their value can be deduced by the context of the conversation.
+However, FIPA does not specify any mechanism to handle such conditions,
+therefore those implementations that omit some message parameters are not
+guaranteed to interoperate with each other.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">The full set of FIPA ACL message parameters
+is shown in <i>Table 1</i> without regard to their specific encodings in an
+implementation. FIPA-approved encodings and parameter orderings for ACL
+messages are given in other specifications. Each ACL message representation
+specification contains precise syntax descriptions for ACL message encodings
+based on XML, text strings and several other schemes.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">A FIPA ACL message corresponds to the
+abstract parameter message payload identified in the [FIPA00001].</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<div align="center">
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Parameter                 </span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Category
+  of Parameters</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="source"><span class="code">performative</span></p>
+  </td>
+  <td>
+  <p class="source"><span lang="EN-GB">Type of communicative acts</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">sender</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Participant in communication</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">receiver</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Participant in communication</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">reply-to</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Participant in communication</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">content</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Content of message</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">language</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Description of Content</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoHeader"><span class="code">encoding</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Description of Content</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">ontology</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Description of Content</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">protocol</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Control of conversation</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">conversation-id</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Control of conversation</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">reply-with</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Control of conversation</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">in-reply-to</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Control of conversation</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">reply-by</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Control of conversation</span></p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal" align="center"><b><span lang="EN-GB">Table
+1:</span></b><span lang="EN-GB"> FIPA ACL Message Parameters</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">The following terms are used to define the
+ontology and the abstract syntax of the FIPA ACL message structure:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><b><span lang="EN-GB">Frame</span></b><span lang="EN-GB">. This is
+the mandatory name of this entity that must be used to represent each instance
+of this class.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><b><span lang="EN-GB">Ontology</span></b><span lang="EN-GB">. This is
+the name of the ontology, whose domain of discourse includes their parameters
+described in the table. </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><b><span lang="EN-GB">Parameter</span></b><span lang="EN-GB">. This
+identifies each component within the frame. The type of the parameter is
+defined relative to a particular encoding. Encoding specifications for ACL
+messages are given in their respective specifications.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><b><span lang="EN-GB">Description</span></b><span lang="EN-GB">. This
+is a natural language description of the semantics of each parameter. Notes are
+included to clarify typical usage.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><b><span lang="EN-GB">Reserved Values</span></b><span lang="EN-GB">.
+This is a list of FIPA-defined constants associated with each parameter. This
+list is typically defined in the specification referenced.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">All of the FIPA message parameters share
+the frame and ontology shown in </span><i><span lang="EN-GB">Table 2</span></i><span lang="EN-GB">.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<div align="center">
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="MsoNormal"><b><span lang="EN-GB">Frame                       </span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB" class="code">fipa-acl-message</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Ontology</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB" class="code">fipa-acl</span></p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal" align="center"><b><span lang="EN-GB">Table
+2:</span></b><span lang="EN-GB"> FIPA ACL Message Frame and Ontology</span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Toc26669701"></a><a name="_Toc489847733"><span lang="EN-GB">2.1<span>       
+</span></span><span lang="EN-GB">Type of Communicative Act</span></a></h2>
+
+<h3><a name="_Toc26669702"></a><a name="_Toc489847734"><span lang="EN-GB">2.1.1<span>         
+</span></span><span lang="EN-GB">Performative</span></a></h3>
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Parameter      </span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Description</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Reserved
+  Values</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB" class="code">performative</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">Denotes
+  the type of the communicative act of the ACL message</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">See
+  [FIPA00037]</span></p>
+  </td>
+ </tr>
+</table>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><b><span lang="EN-GB">Notes:</span></b><span lang="EN-GB"> The </span><span lang="EN-GB" class="code">performative</span><span lang="EN-GB"> parameter
+is a required parameter of all ACL messages. Developers are encouraged to use
+the FIPA standard performatives (see [FIPA00037]) whenever possible.</span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Toc26669703"></a><a name="_Toc489847735"><span lang="EN-GB">2.2<span>       
+</span></span><span lang="EN-GB">Participants in Communication</span></a></h2>
+
+<h3><a name="_Toc26669704"></a><a name="_Toc489847736"><span lang="EN-GB">2.2.1<span>         
+</span></span><span lang="EN-GB">Sender</span></a></h3>
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Parameter     </span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Description</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Reserved
+  Values</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB" class="code">sender</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">Denotes
+  the identity of the sender of the message, that is, the name of the agent of
+  the communicative act.</span></p>
+  </td>
+  <td>
+  <p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+  </td>
+ </tr>
+</table>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><b><span lang="EN-GB">Notes:</span></b><span lang="EN-GB"> The </span><span lang="EN-GB" class="code">sender</span><span lang="EN-GB"> parameter
+will be a parameter of most ACL messages. It is possible to omit the </span><span lang="EN-GB" class="code">sender</span><span lang="EN-GB"> parameter
+if, for example, the agent sending the ACL message wishes to remain anonymous.
+The </span><span lang="EN-GB" class="code">sender</span><span lang="EN-GB"> parameter refers to the agent which performs the communicative act
+giving rise to this ACL message.</span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<h3><a name="_Toc26669705"></a><a name="_Toc489847737"><span lang="EN-GB">2.2.2<span>         
+</span></span><span lang="EN-GB">Receiver</span></a></h3>
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Parameter       </span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Description</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Reserved
+  Values</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB" class="code">receiver</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">Denotes
+  the identity of the intended recipients of the message.</span></p>
+  </td>
+  <td>
+  <p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+  </td>
+ </tr>
+</table>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><b><span lang="EN-GB">Notes:</span></b><span lang="EN-GB">
+Ordinarily, the </span><span lang="EN-GB" class="code">receiver</span><span lang="EN-GB"> parameter will be a part of every ACL message. It is only
+permissible to omit the </span><span lang="EN-GB" class="code">receiver</span><span lang="EN-GB"> parameter if the message recipient can be reliably inferred from
+context, or in special cases such as the embedded ACL message in </span><span lang="EN-GB" class="code">proxy</span><span lang="EN-GB"> and </span><span lang="EN-GB" class="code">propagate</span><span lang="EN-GB">.</span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">The </span><span lang="EN-GB" class="code">receiver</span><span lang="EN-GB"> parameter may be a
+single agent name or a non-empty set of agent names. The latter corresponds to
+the situation where the message is multicast. Pragmatically, the semantics of
+this multicast is that the sender intends the message for each recipient of the
+CA encoded in the message. For example, if an agent performs an </span><span lang="EN-GB" class="code">inform</span><span lang="EN-GB"> act with
+a set of three agents as receiver, it denotes that the sender intends each of
+these agents to come to believe the content of the message.</span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<h3><a name="_Toc26669706"></a><a name="_Toc489847738"><span lang="EN-GB">2.2.3<span>         
+</span></span><span lang="EN-GB">Reply To</span></a></h3>
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Parameter   </span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Description</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Reserved
+  Values</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB" class="code">reply-to</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">This parameter
+  indicates that subsequent messages in this conversation thread are to be
+  directed to the agent named in the </span><span lang="EN-GB" class="code">reply-to</span><span lang="EN-GB"> parameter, instead of to the agent
+  named in the </span><span lang="EN-GB" class="code">sender</span><span lang="EN-GB"> parameter.</span></p>
+  </td>
+  <td>
+  <p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+  </td>
+ </tr>
+</table>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Toc26669707"></a><a name="_Toc489847739"><span lang="EN-GB">2.3<span>       
+</span></span><span lang="EN-GB">Content of Message</span></a></h2>
+
+<h3><a name="_Toc26669708"></a><a name="_Toc489847740"><span lang="EN-GB">2.3.1<span>         
+</span></span><span lang="EN-GB">Content</span></a></h3>
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Parameter</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Description</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Reserved
+  Values</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB" class="code">content</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">Denotes
+  the content of the message; equivalently denotes the object of the action. The
+  meaning of the content of any ACL message is intended to be interpreted by
+  the receiver of the message. This is particularly relevant for instance when referring
+  to referential expressions, whose interpretation might be different for the
+  sender and the receiver.</span></p>
+  </td>
+  <td>
+  <p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+  </td>
+ </tr>
+</table>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><b><span lang="EN-GB">Notes:</span></b><span lang="EN-GB"> Most
+ACL messages require a content expression. Certain ACL message types, such as </span><span lang="EN-GB" class="code">cancel</span><span lang="EN-GB">, have an
+implicit content, especially in cases of using the </span><span lang="EN-GB" class="code">conversation-id</span><span lang="EN-GB"> or </span><span lang="EN-GB" class="code">in-reply-to</span><span lang="EN-GB">
+parameters.</span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Toc26669709"></a><a name="_Toc489847741"><span lang="EN-GB">2.4<span>       
+</span></span><span lang="EN-GB">Description of Content</span></a></h2>
+
+<h3><a name="_Toc26669710"></a><a name="_Toc489847742"><span lang="EN-GB">2.4.1<span>         
+</span></span><span lang="EN-GB">Language</span></a></h3>
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Parameter    </span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Description</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Reserved
+  Values</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB" class="code">language</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">Denotes
+  the language in which the content parameter is expressed.</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">See
+  [FIPA00007]</span></p>
+  </td>
+ </tr>
+</table>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><b><span lang="EN-GB">Notes:</span></b><span lang="EN-GB"> The
+ACL </span><span lang="EN-GB" class="code">content</span><span lang="EN-GB"> parameter is expressed in a formal language. This field may be
+omitted if the agent receiving the message can be assumed to know the language
+of the content expression.</span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<h3><a name="_Toc26669711"></a><a name="_Toc489847743"><span lang="EN-GB">2.4.2<span>         
+</span></span><span lang="EN-GB">Encoding</span></a></h3>
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Parameter      </span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Description</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Reserved
+  Values</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB" class="code">encoding</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">Denotes
+  the specific encoding of the content language expression.</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">See
+  [FIPA00007]</span></p>
+  </td>
+ </tr>
+</table>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><b><span lang="EN-GB">Notes:</span></b><span lang="EN-GB"> The
+content expression might be encoded in several ways. The </span><span lang="EN-GB" class="code">encoding</span><span lang="EN-GB"> parameter
+is optionally used to specify this encoding to the recipient agent. If the </span><span lang="EN-GB" class="code">encoding</span><span lang="EN-GB"> parameter
+is not present, the encoding will be specified in the message envelope that
+encloses the ACL message.</span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<h3><a name="_Toc26669712"></a><a name="_Toc489847744"><span lang="EN-GB">2.4.3<span>         
+</span></span><span lang="EN-GB">Ontology</span></a></h3>
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Parameter     </span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Description</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Reserved
+  Values</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB" class="code">ontology</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">Denotes
+  the ontology(s) used to give a meaning to the symbols in the content
+  expression.</span></p>
+  </td>
+  <td>
+  <p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+  </td>
+ </tr>
+</table>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><b><span lang="EN-GB">Notes:</span></b><span lang="EN-GB"> The</span><span lang="EN-GB" class="code"> ontology</span><span lang="EN-GB">
+parameter is used in conjunction with the </span><span lang="EN-GB" class="code">language</span><span lang="EN-GB"> parameter to
+support the interpretation of the content expression by the receiving agent. In
+many situations, the </span><span lang="EN-GB" class="code">ontology</span><span lang="EN-GB"> parameter will be commonly understood by the agent community and so
+this message parameter may be omitted.</span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<b><span lang="EN-GB"><br>
+</span></b>
+
+<h2><a name="_Toc26669713"></a><a name="_Toc489847745"><span lang="EN-GB">2.5<span>       
+</span></span><span lang="EN-GB">Control of Conversation</span></a></h2>
+
+<h3><a name="_Toc26669714"></a><a name="_Toc489847746"><span lang="EN-GB">2.5.1<span>         
+</span></span><span lang="EN-GB">Protocol</span></a></h3>
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Parameter     </span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Description</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Reserved
+  Values</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB" class="code">protocol</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">Denotes
+  the interaction protocol that the sending agent is employing with this ACL
+  message.</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">See
+  [FIPA00025]</span></p>
+  </td>
+ </tr>
+</table>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><b><span lang="EN-GB">Notes: </span></b><span lang="EN-GB">The </span><span lang="EN-GB" class="code">protocol</span><span lang="EN-GB"> parameter
+defines the interaction protocol in which the ACL message is generated. This parameter
+is optional; however, developers are advised that employing ACL without the
+framework of an interaction protocol (and thus directly using the ACL semantics
+to control the agent’s generation and interpretation of ACL messages) is an
+extremely ambitious undertaking.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">Any ACL message that contains a non-null
+value for the </span><span lang="EN-GB" class="code">protocol</span><span lang="EN-GB"> parameter is considered to belong to a conversation and it is
+required to respect the following rules:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">the initiator of the protocol must assign a
+non-null value to the </span><span lang="EN-GB" class="code">conversation-id</span><span lang="EN-GB"> parameter,</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">all responses to the message, within the scope
+of the same interaction protocol, should contain the same value for the </span><span lang="EN-GB" class="code">conversation-id</span><span lang="EN-GB"> parameter,
+and,</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">the timeout value in the </span><span lang="EN-GB" class="code">reply-by</span><span lang="EN-GB"> parameter
+must denote </span><span lang="EN-GB">the latest time by which the sending agent would
+like to have received </span><span lang="EN-GB">the next message in the protocol
+flow (not be confused with the latest time by which the interaction protocol
+should terminate).</span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<h3><a name="_Toc26669715"></a><a name="_Toc489847747"><span lang="EN-GB">2.5.2<span>         
+</span></span><span lang="EN-GB">Conversation Identifier</span></a></h3>
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Parameter   </span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Description</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Reserved
+  Values</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB" class="code">conversation-id</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">Introduces
+  an expression (a conversation identifier) which is used to identify the
+  ongoing sequence of communicative acts that together form a conversation.</span></p>
+  </td>
+  <td>
+  <p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+  </td>
+ </tr>
+</table>
+
+<p class="spacer" align="left"><span lang="EN-GB">            </span></p>
+
+<p class="MsoNormal"><b><span lang="EN-GB">Notes: </span></b><span lang="EN-GB">An
+agent may tag ACL messages with a conversation identifier to manage its
+communication strategies and activities. Typically this will allow an agent to
+identify individual conversations with multiple agents. It will also allow
+agents to reason across historical records of conversations.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">It is required the usage of globally unique
+values for the </span><span lang="EN-GB" class="code">conversation-id</span><span lang="EN-GB"> </span><span lang="EN-GB">parameter in order to allow the
+participants to distinguish between several concurrent conversations. A simple
+mechanism to ensure uniqueness is the concatenation of the globally unique
+identifier of the sender agent to an identifier (for example, a progressive
+number) that is unique within the scope of the sender agent itself</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<h3><a name="_Toc26669716"></a><a name="_Toc489847748"></a><a name="_Ref489847142"><span lang="EN-GB">2.5.3<span>         
+</span></span><span lang="EN-GB">Reply With</span></a></h3>
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Parameter</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Description</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Reserved
+  Values</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB" class="code">reply-with</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">Introduces
+  an expression that will be used by the responding agent to identify this
+  message.</span></p>
+  </td>
+  <td>
+  <p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+  </td>
+ </tr>
+</table>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal" align="left"><b><span lang="EN-GB">Notes:</span></b><span lang="EN-GB"> The </span><span lang="EN-GB" class="code">reply-with</span><span lang="EN-GB"> parameter is designed to be used to follow a conversation thread in
+a situation where multiple dialogues occur simultaneously. For example, if
+agent <i>i</i> sends to agent <i>j</i> a message which contains:</span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB" class="code">reply-with </span><i><span lang="EN-GB" class="code">&lt;expr&gt;</span></i></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">Agent <i>j</i>
+will respond with a message containing:</span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB" class="code">in-reply-to </span><i><span lang="EN-GB" class="code">&lt;expr&gt;</span></i></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<h3><a name="_Toc26669717"></a><a name="_Toc489847749"><span lang="EN-GB">2.5.4<span>         
+</span></span><span lang="EN-GB">In Reply To</span></a></h3>
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Parameter      </span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Description</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Reserved
+  Values</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB" class="code">in-reply-to</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">Denotes
+  an expression that references an earlier action to which this message is a
+  reply.</span></p>
+  </td>
+  <td>
+  <p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+  </td>
+ </tr>
+</table>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><b><span lang="EN-GB">Notes:</span></b><span lang="EN-GB"> See
+notes for </span><span lang="EN-GB">Section 2.5.3.</span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<h3><a name="_Toc26669718"></a><a name="_Toc489847750"><span lang="EN-GB">2.5.5<span>         
+</span></span><span lang="EN-GB">Reply By</span></a></h3>
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Parameter    </span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Description</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Reserved
+  Values</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB" class="code">reply-by</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">Denotes
+  a time and/or date expression which indicates the latest time by which the
+  sending agent would like to receive a reply.</span></p>
+  </td>
+  <td>
+  <p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+  </td>
+ </tr>
+</table>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><b><span lang="EN-GB">Notes: </span></b><span lang="EN-GB">The
+time will be expressed according to the sender’s view of the time on the
+sender’s platform. The reply message can be identified in several ways: as the
+next sequential message in an interaction protocol, through the use of the </span><span lang="EN-GB" class="code">reply-with</span><span lang="EN-GB">
+parameter, through the use of a </span><span lang="EN-GB" class="code">conversation-id</span><span lang="EN-GB"> and so forth. The way that the
+reply message is identified is determined by the agent implementer.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<b><span lang="EN-GB"><br>
+</span></b>
+
+<h1><a name="_Toc489847751"><span lang="EN-GB">3<span>        
+</span></span><span lang="EN-GB"> </span></a><a name="_Toc26669719"></a><a name="_Toc489847754"></a><a name="_Toc23670409"></a><a name="_Toc23670541"></a><a name="_Toc23670411"></a><a name="_Toc23670543"></a><a name="_Toc23670413"></a><a name="_Toc23670545"></a><a name="_Toc23670415"></a><a name="_Toc23670547"></a><a name="_Toc23670417"></a><a name="_Toc23670549"></a><a name="_Toc23670419"></a><a name="_Toc23670551"></a><a name="_Toc23670421"></a><a name="_Toc23670553"></a><a name="_Toc23670424"></a><a name="_Toc23670556"></a><a name="_Toc23670426"></a><a name="_Toc23670558"></a><a name="_Toc23670428"></a><a name="_Toc23670560"></a><a name="_Toc23670430"></a><a name="_Toc23670562"></a><span lang="EN-GB">References</span></h1>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00001]      </span><span lang="EN-GB">FIPA Abstract Architecture Specification<span>. Foundation
+for Intelligent Physical Agents, 2000. </span></span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00001/</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00007]      </span><span lang="EN-GB">FIPA Content Languages Library Specification<span>.
+Foundation for Intelligent Physical Agents, 2000. </span></span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00007/</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00025]      </span><span lang="EN-GB">FIPA Interaction Protocol Library Specification<span>. Foundation for Intelligent Physical Agents, 2000. </span></span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00025/</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00037]      </span><span lang="EN-GB">FIPA Communicative Act Library Specification<span>.
+Foundation for Intelligent Physical Agents, 2000. </span></span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00037/</span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB" class="code"> </span></p>
+
+<h1><a name="_Toc26669720"></a><a name="_Toc8557314"></a><a name="_Toc8555286"></a><a name="_Toc8532400"></a><a name="_Ref8531939"></a><a name="_Toc522504001"><span lang="EN-GB">4<span>        
+</span></span><span lang="EN-GB">Informative Annex A — ChangeLog</span></a></h1>
+
+<h2><a name="_Toc26669721"></a><a name="_Toc8557315"></a><a name="_Toc8555287"></a><a name="_Toc8532402"><span lang="EN-GB">4.1<span>       
+</span></span><span lang="EN-GB">2002/10/01 - version F by TC </span></a><span lang="EN-GB">X2S</span></h2>
+
+<p class="MsoNormal">Page 1,
+line 64:                Removed references to maintenance procedures and
+inclusion criteria</p>
+
+<p class="MsoNormal">Page 2,
+line 83:                Added requirement that additional parameters have the <span lang="EN-GB">“</span><span lang="EN-GB" class="code">X-</span><span lang="EN-GB">“</span> prefix</p>
+
+<p class="MsoNormal">Page 4,
+line 148:              Specified that the content is intended to be interpreted
+by the receiver</p>
+
+<p class="MsoNormal"><b>Page 5,
+line 178:             Added requirements to control the conversations</b></p>
+
+<p class="MsoNormal"><b>Page 5,
+line 184:             Added requirement that </b><b><span class="code">conversation-id</span></b><b> parameter be a globally unique
+identifier</b></p>
+
+<p class="MsoNormal">Page 7,
+lines 222-260:      Removed section 3 on maintenance of FIPA ACL</p>
+
+<p class="spacer"> </p>
+
+<h2><a name="_Toc26669722"></a><a name="_Toc26669208"><span lang="EN-GB">4.2<span>       
+</span></span><span lang="EN-GB">2002/12/03 - version G by FIPA Architecture Board</span></a></h2>
+
+<p class="MsoNormal">Entire
+document:              Promoted to Standard status</p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+</div>
+
+</main></body></html>

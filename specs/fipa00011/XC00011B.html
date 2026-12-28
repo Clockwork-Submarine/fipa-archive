@@ -1,0 +1,2027 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>FIPA RDF Content Language Specification · XC00011B</title>
+<style>
+body{margin:0 auto;padding:0 5% 4rem;max-width:54rem;background:#fffef9;color:#112f32;
+font:1.06rem/1.56 Georgia,serif;overflow-wrap:anywhere}
+nav{padding:1.1rem 0;border-top:4px solid #06675f;border-bottom:1px solid #b3c7bf;
+margin-bottom:2rem;font:15px/1.7 Arial,sans-serif}nav a{display:inline-block;margin-right:1.2rem}
+a{color:#06675f;text-underline-offset:.18em}a:focus{outline:2px solid #ac451f}
+h1,h2,h3,h4,h5{line-height:1.2;margin-top:1.5em}
+p{margin:.5em 0}p:empty{margin:0}img{height:auto;max-width:100%}
+table{display:block;overflow-x:auto;border-collapse:collapse;font: .96rem/1.45 Arial,sans-serif;
+margin:1.3rem 0}td{padding:.32em .6em;border:1px solid #bccbc7;vertical-align:top}
+td p{margin:.2em 0}.code,.CODE0,.Code,.pre,.Preformatted,.Typewriter,.MsoPlainText,.example,.source{
+font: .91rem/1.55 'Liberation Mono',monospace;white-space:pre-wrap;tab-size:4}
+.MsoToc2{padding-left:1em}.MsoToc3{padding-left:2em}.MsoCaption,.Figuretitle{font-style:italic}
+.MsoFootnoteReference{vertical-align:super;font-size:.78em}.MsoFootnoteText{font-size:.92em}
+@media print{nav{border:none}nav a{display:none}body{font-size:10pt;padding:0}table{display:table;
+max-width:100%;font-size:9pt}tr,img{break-inside:avoid}h1,h2,h3{break-after:avoid}}
+ .spacer{display:none}</style></head><body>
+<nav aria-label="Archive"><strong>FIPA Archive · Independent reading copy · XC00011B</strong><br>
+<a href="../../index.html">Catalogue</a><a href="index.html">Edition details</a><a href="XC00011B.pdf">Original PDF</a><a href="../../about/index.html#rights">Rights and corrections</a><br>
+Reformatted from the archived HTML. Verify notation and diagrams against the PDF. Historical addresses may have changed hands.</nav>
+<main><div class="Section1">
+
+<p class="Standardparagraph" align="center"><a name="SK_Preliminary"></a><a name="MLS_Field_QUOTE"></a><a name="MLS_Field_MERGEFORMAT"></a><a name="SKL_Preliminary"></a><a name="IsolibMLS"></a><b><span lang="EN-GB"> </span></b></p>
+
+<p class="Standardparagraph" align="center"><b><span lang="EN-GB">FOUNDATION FOR INTELLIGENT
+PHYSICAL AGENTS</span></b><b><span lang="EN-GB"><a name="_Ref479045812"></a></span></b></p>
+
+<p class="Standardparagraph"><a name="MLS_Field_CHARFORMAT"><span lang="EN-GB"> </span></a></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="Standardparagraph" align="center"><span lang="EN-GB">FIPA RDF Content Language Specification</span></p>
+
+<p class="spacer" align="center"><span lang="EN-GB"> </span></p>
+
+<div align="center">
+
+<table>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Document title</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="MsoNormal" align="left"><span lang="EN-GB">FIPA RDF Content Language Specification</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Document number</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">XC00011B</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Document source</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">FIPA TC C</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Document status</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">Experimental</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Date of this status</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">2001/08/10</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Supersedes</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="MsoNormal" align="left"><span lang="EN-GB">FIPA00003</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Contact</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="MsoNormal" align="left"><span lang="EN-GB">fab@fipa.org</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td colspan="4">
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Change history</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">2000/08/18</span></p>
+  </td>
+  <td colspan="3">
+  <p class="MsoNormal" align="left"><span lang="EN-GB">Approved for Experimental</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">2001/08/10</span></p>
+  </td>
+  <td colspan="3">
+  <p class="MsoNormal" align="left"><span lang="EN-GB">Line numbering added</span></p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="Standardparagraph"><span lang="EN-GB">© 2000 Foundation for Intelligent Physical Agents - http://www.fipa.org/</span></p>
+
+<p class="Standardparagraph"><i><span lang="EN-GB">Geneva, Switzerland</span></i></p>
+
+<table>
+ <tr>
+  <td>
+  <p class="Standardparagraph" align="center"><b><span lang="EN-GB">Notice</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="Standardparagraph"><span lang="EN-GB">Use of the technologies described in this specification may infringe
+  patents, copyrights or other intellectual property rights of FIPA Members and
+  non-members. Nothing in this specification should be construed as granting
+  permission to use any of the technologies described. Anyone planning to make
+  use of technology covered by the intellectual property rights of others
+  should first obtain permission from the holder(s) of the rights. FIPA
+  strongly encourages anyone implementing any part of this specification to
+  determine first whether part(s) sought to be implemented are covered by the
+  intellectual property of others, and, if so, to obtain appropriate licenses
+  or other permission from the holder(s) of such intellectual property prior to
+  implementation. This specification is subject to change without notice.
+  Neither FIPA nor any of its Members accept any responsibility whatsoever for
+  damages or liability, direct or consequential, which may result from the use
+  of this specification.</span></p>
+  </td>
+ </tr>
+</table>
+
+<p class="zzContents"><span lang="EN-GB">Foreword</span></p>
+
+<p class="Standardparagraph"><span lang="EN-GB">The Foundation for Intelligent
+Physical Agents (FIPA) is an international organization that is dedicated to
+promoting the industry of intelligent agents by openly developing
+specifications supporting interoperability among agents and agent-based
+applications. This occurs through open collaboration among its member
+organizations, which are companies and universities that are active in the
+field of agents. FIPA makes the results of its activities available to all
+interested parties and intends to contribute its results to the appropriate
+formal standards bodies. </span></p>
+
+<p class="Standardparagraph"><span lang="EN-GB">The members of FIPA are individually
+and collectively committed to open competition in the development of
+agent-based applications, services and equipment. Membership in FIPA is open to
+any corporation and individual firm, partnership, governmental body or
+international organization without restriction. In particular, members are not
+bound to implement or use specific agent-based standards, recommendations and
+FIPA specifications by virtue of their participation in FIPA. </span></p>
+
+<p class="Standardparagraph"><span lang="EN-GB">The FIPA specifications are
+developed through direct involvement of the FIPA membership. The status of a
+specification can be either Preliminary, Experimental, Standard, Deprecated or
+Obsolete.More detail about the
+process of specification may be found in the FIPA Procedures for Technical
+Work. A complete overview of the FIPA specifications and their current status
+may be found in the FIPA List of Specifications. A list of terms and
+abbreviations used in the FIPA specifications may be found in the FIPA
+Glossary.</span></p>
+
+<p class="Standardparagraph"><span lang="EN-GB">FIPA is a non-profit association
+registered in Geneva, Switzerland. As of January 2000, the 56 members of FIPA
+represented 17countries worldwide.
+Further information about FIPA as an organization, membership information, FIPA
+specifications and upcoming meetings may be found at http://www.fipa.org/.</span></p>
+
+<p class="zzContents"><span lang="EN-GB">Contents</span></p>
+
+<p class="MsoToc1"><a name="_Ref449499969"></a><a href="#_Toc505479449"><span lang="EN-GB">1</span><span>     </span><span lang="EN-GB">Introduction</span><span lang="EN-GB">. </span><span lang="EN-GB">3</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc505479450"><span lang="EN-GB">1.1</span><span>      </span><span lang="EN-GB">A Summary of RDF</span><span lang="EN-GB">. </span><span lang="EN-GB">3</span></a></p>
+
+<p class="MsoToc1"><a href="#_Toc505479451"><span lang="EN-GB">2</span><span>     </span><span lang="EN-GB">RDF as a FIPA Content Language</span><span lang="EN-GB">. </span><span lang="EN-GB">3</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc505479452"><span lang="EN-GB">2.1</span><span>      </span><span lang="EN-GB">Objects</span><span lang="EN-GB">. </span><span lang="EN-GB">3</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc505479453"><span lang="EN-GB">2.2</span><span>      </span><span lang="EN-GB">Propositions</span><span lang="EN-GB">. </span><span lang="EN-GB">3</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc505479454"><span lang="EN-GB">2.3</span><span>      </span><span lang="EN-GB">Actions</span><span lang="EN-GB">. </span><span lang="EN-GB">3</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc505479455"><span lang="EN-GB">2.4</span><span>      </span><span lang="EN-GB">Action
+Implementations</span><span lang="EN-GB">. </span><span lang="EN-GB">3</span></a></p>
+
+<p class="MsoToc1"><a href="#_Toc505479456"><span lang="EN-GB">3</span><span>     </span><span lang="EN-GB">Exchange of Rules Extensions</span><span lang="EN-GB">. </span><span lang="EN-GB">3</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc505479457"><span lang="EN-GB">3.1</span><span>      </span><span lang="EN-GB">Introduction</span><span lang="EN-GB">. </span><span lang="EN-GB">3</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc505479458"><span lang="EN-GB">3.2</span><span>      </span><span lang="EN-GB">Rules in XML/RDF</span><span lang="EN-GB">. </span><span lang="EN-GB">3</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc505479459"><span lang="EN-GB">3.3</span><span>      </span><span lang="EN-GB">Exchanging Rules
+as Programming Code</span><span lang="EN-GB">. </span><span lang="EN-GB">3</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc505479460"><span lang="EN-GB">3.4</span><span>      </span><span lang="EN-GB">Using Rules with
+FIPA Communicative Acts</span><span lang="EN-GB">. </span><span lang="EN-GB">3</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc505479461"><span lang="EN-GB">3.5</span><span>      </span><span lang="EN-GB">Further Remarks</span><span lang="EN-GB">. </span><span lang="EN-GB">3</span></a></p>
+
+<p class="MsoToc1"><a href="#_Toc505479462"><span lang="EN-GB">4</span><span>     </span><span lang="EN-GB">Examples of Use</span><span lang="EN-GB">. </span><span lang="EN-GB">3</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc505479463"><span lang="EN-GB">4.1</span><span>      </span><span lang="EN-GB">RDF Schemas for
+FIPA RDF 0</span><span lang="EN-GB">. </span><span lang="EN-GB">3</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc505479464"><span lang="EN-GB">4.2</span><span>      </span><span lang="EN-GB">RDF Schemas for
+FIPA RDF 1</span><span lang="EN-GB">. </span><span lang="EN-GB">3</span></a></p>
+
+<p class="MsoToc1"><a href="#_Toc505479465"><span lang="EN-GB">5</span><span>     </span><span lang="EN-GB">References</span><span lang="EN-GB">. </span><span lang="EN-GB">3</span></a></p>
+
+<p class="spacer"></p>
+
+</div>
+
+<span lang="EN-GB"><br>
+</span>
+
+<div class="Section2">
+
+<h1><a name="_Toc465199550"></a><a name="_Toc491142062"></a><a name="_Toc505479449"><span lang="EN-GB">1<span>        
+</span></span><span lang="EN-GB">Introduction</span></a></h1>
+
+<p class="MsoNormal"><span lang="EN-GB">This specification describes how the
+Resource Description Framework (RDF - see [W3crdf]) can be used as content
+language in a FIPA message. Although FIPA does not require that a content
+language is able to represent actions<a href="#_ftn1" name="_ftnref1" title=""><span class="MsoFootnoteReference">[1]</span></a>,
+a lot of communicative acts require actions in their content. Therefore, we
+will show how RDF schemas can be defined extending its model to express: </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><b><span lang="EN-GB">Objects</span></b><span lang="EN-GB"> which are constructs that represent an identifiable entity (be it
+abstract or concrete) in the domain of discourse,</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><b><span lang="EN-GB">Propositions</span></b><span lang="EN-GB"> which are statements expressing that some sentence in a language is
+true or false, and,</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><b><span lang="EN-GB">Actions</span></b><span lang="EN-GB"> which try to express an activity that can be carried out by an
+object.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">By means of existing mechanisms in RDF
+(schema definitions), modular RDF extensions will be proposed, based on the </span><span lang="EN-GB" class="code">fipa-rdf0</span><span lang="EN-GB">
+content language. Those extensions will be able to tackle for example rules,
+logic algebra constructs, and others. These extensions can then be labelled as </span><span lang="EN-GB" class="code">fipa-rdf1</span><span lang="EN-GB">, </span><span lang="EN-GB" class="code">fipa-rdf2</span><span lang="EN-GB">, etc. </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">The general motivation behind this approach
+is to enable and ease the use of RDF Schemas emerging on the Web such as CC/PP,
+and to define one common standard approach here to increase the level of
+interoperability. The main strengths of the RDF language are in its
+extensibility, reusability and simplicity. Another advantage of RDF is that
+data and schemas are exchanged in a similar way. </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">The RDF model proposes the eXtensible
+Markup Language (XML - see [W3Cxml]) as an encoding syntax, but does not
+prevent anyone from using alternative encoding schemes. All </span><span lang="EN-GB" class="code">fipa-rdf</span><span lang="EN-GB">
+examples will therefore use an XML encoding, although, in principle, other
+encoding schemes could be used.<a name="_Toc465199551"></a></span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Toc491142063"></a><a name="_Toc505479450"><span lang="EN-GB">1.1<span>         
+</span></span><span lang="EN-GB">A Summary of RDF</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">The RDF framework is based on an
+entity-relationship model. The RDF Data Modelis described by means
+of resources, properties and their values. A specific resource together with
+one or more named properties plus the values of these properties is an RDF description
+(a collection of RDF statements). </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">In addition to the RDF Data Model, the RDF
+Schemas (see [W3Crdfsch]) specification provides a typing system for the
+resources and properties used in the RDF data. It defines concepts such as
+classes, subclasses, properties or sub-properties. It also allows expressing
+constraints. Both the RDF Data Model and RDF Schema propose XML as a
+serialization syntax. </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">RDF is a "foundation for processing
+meta-data in the way that it provides interoperability between applications
+that exchange machine-understandable information." This suggests that RDF
+could be most useful to facilitate knowledge sharing and exchange between
+agents. </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<b><span lang="EN-GB"><br>
+</span></b>
+
+<h1><a name="_Toc491142064"></a><a name="_Toc505479451"><span lang="EN-GB">2<span>        
+</span></span><span lang="EN-GB">RDF as a FIPA Content Language</span></a></h1>
+
+<p class="MsoNormal"><span lang="EN-GB">To be able to use RDF as a content language
+for FIPA ACL messages, we have to explore how objects, propositions and
+functions can be expressed in RDF, without endangering key extensibility
+inherent to the language. On the other hand, we will try to preserve RDF's
+simplicity, which is crucial for the success of languages on the Internet. </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">We suggest to use the name </span><span lang="EN-GB" class="code">fipa-rdf0</span><span lang="EN-GB">, for
+the combined use of RDF and the basic schemas which define t<a name="_Toc465199553">he extensions needed for FIPA.</a></span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Toc491142065"></a><a name="_Toc505479452"><span lang="EN-GB">2.1<span>         
+</span></span><span lang="EN-GB">Objects</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">Taking the above into account, it is
+obvious to see an analogy between an ACL object and an RDF resource, since both
+are defined as descriptions of a certain identifiable entity. This enables us
+to use RDF resource identifiers and references as ACL object identifiers and
+references. This means that to resolve an RDF reference, we can use a the FIPA
+communicative act </span><span lang="EN-GB" class="code">query-ref</span><span lang="EN-GB"> (see [FIPA00054]), which will then be followed by an 'inform' me<a name="_Toc465199554">ssage, describing this object.</a></span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Toc491142066"></a><a name="_Toc505479453"><span lang="EN-GB">2.2<span>         
+</span></span><span lang="EN-GB">Propositions</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">In the same context it seems logical to
+model ACL propositions using RDF statements. An RDF statement is composed out
+of three parts: subject (resource), predicate (property) and object
+(literal/value). As an example, consider the sentence "W. Richard Stevens
+is the author of TCP/IP Illustrated". The RDF components of this
+proposition are the subject (TCP/IP Illustrated), the predicate (Author) and
+the object (W. Richard Stevens). This sentence/statement can then be described
+in RDF in the following manner: </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;?xml
+version="1.0"?&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;rdf:RDF
+xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">         xmlns:s="http://description.org/schema/"&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;rdf:Description ID="TCP/IP
+Illustrated"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;s:author&gt;W. Richard
+Stevens&lt;/s:author&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/rdf:Description&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;/rdf:RDF&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><i><span lang="EN-GB">Figure
+1</span></i><span lang="EN-GB">
+represents this in RDF graph form. </span><span lang="EN-GB">This way we have a
+starting point to state logical expressions in our content. Taking this one
+step further, we can say that by expressing this statement, we indicate our
+belief in this statement. In this way we can say that we always assume that an
+RDF statement expresses a belief. This approach would be sufficient in any
+context where the level of logic involved is limited.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal" align="center"><span lang="EN-GB"><img width="406" height="31" src="XC00011B_image002.gif" alt="Archived illustration in XC00011B — see original PDF for detail"></span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal" align="center"><b><span lang="EN-GB">Figure
+1:</span></b><span lang="EN-GB"> A Proposition as an RDF Statement</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">To overcome this shortcoming however, we
+will explain how logical belief or disbelief of a certain statement could be
+expressed explicitly using RDF. To express that we believe a statement to be
+true or false, we have to model the original statement as a reified statement,
+that is, a resource with four predefined properties:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">The <b>subject</b> property identifies the resource being described by
+the modelled statement; that is, the value of this property is the resource
+about which the original statement was made.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">The <b>predicate</b> property
+identifies the property of the original statement; that is, the value is the
+specific property in the original statement.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">The <b>object</b> property identifies
+the property value in the original statement; that is, the value is the object
+in the original statement.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">The value of the <b>type</b> property
+describes the type of the new resource. All reified statements are instances of
+</span><span lang="EN-GB" class="code">rdf:Statement</span><span lang="EN-GB">.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">A new resource with the above four
+properties represents the original statement and can both be used as the object
+of another statement and have additional statements made about it. The resource
+with these four properties is not a replacement for the original statement, but
+it is a model of the statement.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">By extending the RDF syntax model with the
+following elements, a means to express belief or disbelief of a statement is
+allowed (the complete schema of the RDF extensions can be found in <i>Section 4.1, RDF
+Schemas for FIPA RDF 1</i>):</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;?xml
+version="1.0"?&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;rdf:RDF
+xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        
+xmlns:rdfs="http://www.w3.org/TR/1999/PR-rdf-schema-19990303#"&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;rdfs:Class
+rdf:ID="http://www.fipa.org/schemas#Proposition"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="en"&gt;proposition&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="fr"&gt;proposition&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:comment&gt;This describes the set of
+propositions&lt;/rdfs:comment&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:subClassOf rdf:resource=</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    
+"http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/rdfs:Class&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;rdfs:ConstraintProperty
+rdf:ID="http://www.fipa.org/schemas#belief"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="en"&gt;belief&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="fr"&gt;acte&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:domain
+rdf:resource="#Proposition"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:range rdf:resource=</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">     
+"http://www.w3c.org/TR/1999/PR-rdf-schema-19990303#Literal"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/rdfs:ConstraintProperty&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;/rdf:RDF&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">Using this method we can easily describe
+ACL propositions in RDF. As an example, the following proposition will be
+modelled: "The statement 'W. Richard Stevens is the author of TCP/IP
+Illustrated' is true". One way to do this is as follows:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;?xml
+version="1.0"?&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;rdf:RDF
+xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        
+xmlns:fipa=http://www.fipa.org/schemas/fipa-rdf0#"&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;fipa:Proposition&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdf:subject&gt;TCP/IP
+Illustrated&lt;/rdf:subject&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdf:predicate rdf:resource="http://description.org/
+schema#author"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdf:object&gt;W. Richard
+Stevens&lt;/rdf:object/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">   
+&lt;fipa:belief&gt;true&lt;/fipa:belief&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/fipa:Proposition&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;/rdf:RDF&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">Expressing that the same statement is
+false, is equally easy by replacing the value 'true' with 'false'. The RDF
+graph representation of the 'false' statement is presented in <i>Figure 2</i>.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal" align="center"><span lang="EN-GB"><img width="439" height="269" src="XC00011B_image004.gif" alt="Archived illustration in XC00011B — see original PDF for detail"></span></p>
+
+<p class="MsoNormal" align="center"><a name="_Toc465199555"><span lang="EN-GB"> </span></a></p>
+
+<p class="MsoNormal" align="center"><b><span lang="EN-GB">Figure 2:</span></b><span lang="EN-GB"> Explicit Logical Proposition in RDF</span></p>
+
+<p class="spacer" align="center"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Toc491142067"></a><a name="_Toc505479454"><span lang="EN-GB">2.3<span>         
+</span></span><span lang="EN-GB">Actions</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">An <b>action </b>expresses an activity, carried out by an object.
+There are three different properties related to an 'action':</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">An <b>act </b>identifies the operative
+part of the action; it can serve to identify the type of act or merely to
+describe the act. In the latter case specific types of action classes can be
+derived from the Action class. </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">An <b>actor</b> identifies the entity
+responsible for the execution of the action, that is, the value is the specific
+entity which will/can/should perform the act (often the receiver, but possibly
+another agent/entity under "control" of the receiver). </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">An <b>argument </b>identifies an
+(optional) entity which can be used for the execution of the action; that is,
+the value is entity which is used by the actor to perform the act.  An action can have multiple arguments.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">When looking at an action this way, there
+is a structural analogy with a RDF statement.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">To model an action, the RDF syntax model
+can be extended with a new RDF type </span><span lang="EN-GB" class="code">fipa:Action</span><span lang="EN-GB"> which has these properties. As an
+example, the following action will be modelled: "John opens door1 and
+door2".  In this small example, the
+properties are the act (Open), the actor (John) and the arguments (door1 and
+door2). </span><span lang="EN-GB">In
+RDF, this action can then be described as:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;?xml
+version="1.0"?&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;rdf:RDF
+xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        
+xmlns:fipa="http://www.fipa.org/schemas/fipa-rdf0#"&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;fipa:Action
+rdf:ID="JohnAction1"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;fipa:actor&gt;John&lt;/fipa:actor&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;fipa:act&gt;open&lt;/fipa:act&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;fipa:argument&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      &lt;rdf:bag&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        &lt;rdf:li&gt;door1&lt;/rdf:li&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        &lt;rdf:li&gt;door2&lt;/rdf:li&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      &lt;/rdf:bag&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;/fipa:argument&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/fipa:Action&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;/rdf:RDF&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="Standardparagraph"><span lang="EN-GB">According to the RDF specification,
+the resource type defined in the schema corresponding to the type property can
+be used directly as an element name when the </span><span lang="EN-GB" class="code">Description</span><span lang="EN-GB"> element contains a type property.
+So, a shorter version of the above example could be written as follows:</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;?xml
+version="1.0"?&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;rdf:RDF
+xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        
+xmlns:fipa="http://www.fipa.org/schemas#"&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;fipa:Action
+rdf:ID="JohnAction1"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;fipa:actor&gt;John&lt;/fipa:actor&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;fipa:act&gt;open&lt;/fipa:act&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;fipa:argument&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      &lt;rdf:bag&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        &lt;rdf:li&gt;door1&lt;/rdf:li&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        &lt;rdf:li&gt;door2&lt;/rdf:li&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      &lt;/rdf:bag&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;/fipa:argument&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/fipa:Action&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;/rdf:RDF&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">The model above still lacks the ability to
+state whether some action has finished or what the result is of the action.
+this can be solved by simply adding extra properties to the description of the
+action.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">As an example, suppose Mary requests John
+to open door 1 and door 2 and then wants John to inform her if he performed the
+action and what the result is. This little scenario exists of two messages:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">Request from Mary to John containing
+the description of the action, and,</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">Inform from John to Mary, referring to
+the action and stating the completion of the action.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">Using FIPA ACL combined with RDF content,
+the first messages could be expressed as:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">(request</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :sender Mary</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :receiver John</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :content (</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;?xml version="1.0"?&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">            
+xmlns:fipa="http://www.fipa.org/schemas#"&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      &lt;fipa:Action
+rdf:ID="JohnAction1"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">       
+&lt;fipa:actor&gt;John&lt;/rdf:actor&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        &lt;fipa:act&gt;open&lt;/rdf:act&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        &lt;fipa:argument&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">          &lt;rdf:bag&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">            &lt;rdf:li&gt;door1&lt;/rdf:li&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">            &lt;rdf:li&gt;door2&lt;/rdf:li&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">          &lt;/rdf:bag&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        &lt;/fipa:argument&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      &lt;/fipa:Action&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;/rdf:RDF&gt;)</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :language fipa-rdf0)</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal" align="center"><span lang="EN-GB"><img width="479" height="209" src="XC00011B_image006.gif" alt="Archived illustration in XC00011B — see original PDF for detail"></span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoCaption"><b><span lang="EN-GB">Figure 3:</span></b><span lang="EN-GB"> Example of an
+Open Action</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">And the subsequent reply message could be:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">(inform</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :sender John</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :receiver Mary</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :content (</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;?xml version="1.0"?&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdf:RDF
+xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">            
+xmlns:fipa="http://www.fipa.org/schemas#"&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      &lt;rdf:Description about="#JohnAction1"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">       
+&lt;fipa:done&gt;true&lt;/fipa:done&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        &lt;fipa:result&gt;doors
+closed&lt;/fipa:result&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      &lt;/rdf:Description&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;/rdf:RDF&gt; )</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :language fipa-rdf0)</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">Note the ability offered by RDF to include
+previous actions by means of a reference instead of repeating the whole action.
+The RDF graph representation of the complete action description is presented in
+<i>Figure 3</i>.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal" align="center"><span lang="EN-GB"><img width="301" height="119" src="XC00011B_image008.gif" alt="Archived illustration in XC00011B — see original PDF for detail"></span></p>
+
+<p class="MsoNormal"><a name="_Toc465199556"><span lang="EN-GB"> </span></a></p>
+
+<p class="MsoCaption"><b><span lang="EN-GB">Figure 4:
+</span></b><span lang="EN-GB">Result of an Open Action</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Toc491142068"></a><a name="_Toc505479455"><span lang="EN-GB">2.4<span>         
+</span></span><span lang="EN-GB">Action Implementations</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">Different possible scenarios can be
+distinguished between when using the RDF actions. One possible usage is when a
+software designer describes in documentation (that is, in the RDF schemas in </span><span lang="EN-GB" class="code">rdfs:comment</span><span lang="EN-GB">)
+what is meant by a particular action; it is left to the implementer to decide
+which functions will be called. In another scenario, a more explicit
+description of the semantics might be needed by linking the action with some
+programming language. This section deals with the latter case.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">When an agent does not know how to perform
+an action and needs a more explicit representation of this action, the sender
+agent can specify the code which implements the action. For this purpose a new
+property for actions is introduced, called </span><span lang="EN-GB" class="code">implementedBy</span><span lang="EN-GB">, which has a
+resource of the type </span><span lang="EN-GB" class="code">Code</span><span lang="EN-GB"> as property its value.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">A first possibility is that the property </span><span lang="EN-GB" class="code">implementedBy</span><span lang="EN-GB">
+contains a reference (a URI) to an external software module written in a
+specific programming language. For this purposes the </span><span lang="EN-GB" class="code">Code</span><span lang="EN-GB"> resource therefore has
+a property </span><span lang="EN-GB" class="code">language</span><span lang="EN-GB"> and a property </span><span lang="EN-GB" class="code">code-uri</span><span lang="EN-GB">. For reasons of simplicity, it is assumed that the language used is
+either Java or a scripting language such as JScript or ECMAscript. So, the
+property </span><span lang="EN-GB" class="code">code-uri</span><span lang="EN-GB"> is a reference to the location of code where the method or function
+can be found (for Java a code base followed by a class name). </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">When a Java class is referenced, </span><span lang="EN-GB" class="code">code-uri</span><span lang="EN-GB"> can
+contain the Java code-base. The receiving agent can then download this class,
+instantiate it (if needed), and perform the required action (or not). When a
+non-static class is being referred, we assume that there is always a
+zero-argument constructor (cfr. the requirement for JavaBeans). </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">In addition, we assume that there always
+exists a one-to-one correspondence between the FIPA arguments and fipa result
+property, into the method's arguments resp. return value. When multiple
+arguments are used, and the sequence of those is important, one should use the </span><span lang="EN-GB" class="code">rdf:Seq</span><span lang="EN-GB">
+container to separate them. </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">As an example, suppose agent 'Student'
+requests agent 'Mathematician' to find the next prime following after '7'. The
+request message is as follows (see <i>Figure 5</i>):</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">(request</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :sender Student</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :receiver Mathematician</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :content (</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;?xml version="1.0"?&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">            
+xmlns:fipa="http://www.fipa.org/schemas/fipa-rdf0#"&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      &lt;fipa:Action
+rdf:ID="studreq01"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">       
+&lt;fipa:actor&gt;Mathematician&lt;/fipa:actor&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">       
+&lt;fipa:act&gt;findNextPrime&lt;/fipa:act&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        &lt;fipa:argument&gt;7&lt;/fipa:argument&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">          &lt;fipa:implementedBy&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">            &lt;fipa:Code&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">           
+&lt;fipa:language&gt;Java&lt;/fipa:language&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">              &lt;fipa:code-uri&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">               
+http://www.mathagent.com/math.utility.prime</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">              &lt;/fipa:code-uri&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">            &lt;/fipa:Code&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">          &lt;/fipa:implementedBy&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        &lt;/fipa:argument&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      &lt;/fipa:Action&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;/rdf:RDF&gt; )</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :language fipa-rdf0)</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal" align="center"><span lang="EN-GB"><img width="504" height="157" src="XC00011B_image010.gif" alt="Archived illustration in XC00011B — see original PDF for detail"></span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoCaption"><b><span lang="EN-GB">Figure 5:</span></b><span lang="EN-GB"> Actions and
+Implementation References</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="Standardparagraph"><span lang="EN-GB">In the previous example, it is assumed that there exists a function or
+method in the static class </span><span lang="EN-GB" class="code">math.utility.prime.class</span><span lang="EN-GB"> with the same name of the FIPA act (</span><span lang="EN-GB" class="code">findNextPrime</span><span lang="EN-GB">). If the name of the method is
+different from the FIPA act's name, then the 
+method name should be included after the hash sign (</span><span lang="EN-GB" class="code">#</span><span lang="EN-GB">) of the property value </span><span lang="EN-GB" class="code">code-uri</span><span lang="EN-GB">. For example: </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;fipa:implementedBy&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;fipa:Code&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">   
+&lt;fipa:language&gt;Java&lt;/fipa:language&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;fipa:code-uri &gt;                     </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">     
+http://www.mathagent.com/math.utility.prime#nextPrime</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;/fipa:code-uri&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/fipa:Code&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;/fipa:implementedBy&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="Standardparagraph"><span lang="EN-GB">The Mathematician agent could reply with:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">(inform</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :sender Mathematician</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :receiver Student</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :content (</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;?xml version="1.0"?&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdf:RDF
+xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">             xmlns:fipa="http://www.fipa.org/schemas/fipa-rdf0#"&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      &lt;fipa:Action
+rdf:about="#studreq01"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">       
+&lt;fipa:done&gt;true&lt;/fipa:done&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">       
+&lt;fipa:result&gt;11&lt;/fipa:result&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      &lt;/fipa:Action&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;/rdf:RDF&gt;)</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :language fipa-rdf0)</span></p>
+
+<p class="spacer" align="center"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal" align="center"><span lang="EN-GB"><img width="258" height="91" src="XC00011B_image012.gif" alt="Archived illustration in XC00011B — see original PDF for detail"></span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoCaption"><b><span lang="EN-GB">Figure 6:</span></b><span lang="EN-GB"> Result of the </span><span lang="EN-GB" class="code">findNextPrime</span><span lang="EN-GB">
+Action</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">Sometimes, multiple implementations can be
+associated with one specific action so the </span><span lang="EN-GB" class="code">implementedBy</span><span lang="EN-GB"> property can
+contain an </span><span lang="EN-GB" class="code">rdf:Alt</span><span lang="EN-GB"> container of Code classes. In some cases, the method implementation
+of the code may need to refer to values of the RDF data model and conventions
+are needed to establish a mapping between the RDF data and (Java) object model.
+Although no real standards already exist, several initiatives are taking off to
+define such a binding. Examples include: </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">DATAX: the Java interface (see
+[DATAX]),</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">GINF: the interfaces specified in the
+Generic Interoperability Framework (see [Melnik99]),</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">3AP: the RDF-Java mapping as used in
+Alcatel's 3AP platform, and,</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">Other Java API's have been suggested
+on the RDF-DEV mailing lists.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">The following example shows the use of the
+binding property:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">(request</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :sender agent-dealer</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :receiver agent-carshop</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :content (</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;?xml version="1.0"?&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdf:RDF
+xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">            
+xmlns:fipa="http://www.fipa.org/schemas/fipa-rdf0#"&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      &lt;fipa:Action
+rdf:ID="price-update1"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">       
+&lt;fipa:actor&gt;agent-carshop&lt;/rdf:actor&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">       
+&lt;fipa:act&gt;addNewPrices&lt;/rdf:act&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        &lt;fipa:implementedBy&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">          &lt;fipa:Code&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">           
+&lt;fipa:language&gt;Java&lt;/fipa:language&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">           
+&lt;fipa:binding&gt;DATAX&lt;/fipa:binding&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">            &lt;fipa:codeURI&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">             
+http://www.carshop.com/bin/CarStock</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">            &lt;/fipa:codeURI&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">          &lt;/fipa:Code&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        &lt;/fipa:implementedBy&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      &lt;/fipa:Action&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;/rdf:RDF&gt; )</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :language fipa-rdf0)</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">The file </span><span lang="EN-GB" class="code">CarStock.java</span><span lang="EN-GB"> could look as
+follows:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">import
+com.muze.datax.*;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">import
+com.muze.datax.rdf.*;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">public class
+CarStock {</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">public
+CarStock() { }</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">void
+addNewPrices() {</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  EntitySet entities = new
+RDFReader().read("carstock.rdf");</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  DATAXFactory f = new DefaultDATAXFactory();</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  Iterator it = entities.iterator();</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  while (it.hasNext()) {</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    Entity e = (Entity)it.next();</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    Property p =
+e.getProperty("http://www.carshop.com/schemas#price");</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    Float price = Float.valueOf(p.getValue());</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    p-new =
+f.createProperty(Property.ATTRIBUTE,</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">            "newprice",
+1.05*price.floatValue());</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    e.add(p-new);</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  }</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">}</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">In this example, the car dealer requests
+the car shop to attach new prices to their car stock: the new prices should
+become 5% higher than the old ones. In the Java file, the DATAX model is used
+to map the RDF data model into Java objects. </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">A second possibility is that the  </span><span lang="EN-GB" class="code">fipa:implementedBy</span><span lang="EN-GB"> property includes code
+which is directly embedded as a (Java) script. The property </span><span lang="EN-GB" class="code">fipa:script</span><span lang="EN-GB"> of
+the resource </span><span lang="EN-GB" class="code">fipa:Code</span><span lang="EN-GB"> can be used these for purposes. Once again, conventions are needed
+to map the RDF data and the Java (script) model. For an example, see Section 3.3, .</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<b><span lang="EN-GB"><br>
+</span></b>
+
+<h1><a name="_Toc465199557"></a><a name="_Toc491142069"></a><a name="_Toc505479456"><span lang="EN-GB">3<span>        
+</span></span><span lang="EN-GB">Exchange of Rules</span><span lang="EN-GB"> Extensions</span></a></h1>
+
+<p class="MsoNormal"><span lang="EN-GB">This module allows the expression and
+exchange of rules, based on the FIPA-RDF0 model. </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Toc465199558"></a><a name="_Toc491142070"></a><a name="_Toc505479457"><span lang="EN-GB">3.1<span>         
+</span></span><span lang="EN-GB">Introduction</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">Using the </span><span lang="EN-GB" class="code">fipa-rdf1</span><span lang="EN-GB"> language, agents
+can exchange knowledge about rules. An agent can inform another agent about one
+of its own "house" rules, but may also request to fire a particular
+rule on (a subset of) their knowledge base. In general, we leave it up to the
+implementer of the agent how to use the exchanged rules. The </span><span lang="EN-GB" class="code">fipa-rdf1</span><span lang="EN-GB"> builds
+on top of the </span><span lang="EN-GB" class="code">fipa-rdf0</span><span lang="EN-GB"> schemas, and provides extra schema information for expressing
+rules. </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">We will distinguish between two different
+approaches for dealing with rules: </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<ol start="1">
+ <li class="MsoNormal"><span lang="EN-GB">Rules exchanged as XML/RDF encoded expressions.</span></li>
+</ol>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<ol start="2">
+ <li class="MsoNormal"><span lang="EN-GB">Rules exchanged as pieces of programming code (scripts or Java
+     classes).</span></li>
+</ol>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Toc465199559"></a><a name="_Toc491142071"></a><a name="_Toc505479458"><span lang="EN-GB">3.2<span>         
+</span></span><span lang="EN-GB">Rules in XML/RDF</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">An RDF rule consists of two basic
+components: a <i>selection</i> part and a <i>manipulation </i>part, which applies to all
+RDF resources contained in the selection. To express the selection, an RDF
+notation for this purpose is chosen. To express the manipulation part, which
+allows to change property values of the selected resources, we will simply use
+the RDF data model itself.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">In order to select parts of the RDF data
+resources, one can use an RDF query language. No real standards do exist at the
+moment, but various specifications are available which define how to
+query/select particular RDF resources including: </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">RDF Query Specification (see
+[W3Crdfquery]), and,</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">A Query and Inference Service for RDF
+(see [Decker98]).</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="Standardparagraph"><span lang="EN-GB">The selection results will be put in
+an RDF container, identified by the property </span><span lang="EN-GB" class="code">fipa:selection-result</span><span lang="EN-GB"> of the rule. The manipulation part
+will then give an RDF description for all resources contained in the container
+of the selection results. The following is an example of an RDF encoded rule: </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;?xml
+version="1.0"?&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;rdf:RDF
+xmlns:rdf="http://www.w3.org/TR/REC-rdf-syntax#"</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        
+xmlns:fipa="http://www.fipa.org/schemas/fipa-rdf1#"</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        
+xmlns:car="http://www.cars.org/schemas#"</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">         xmlns:rdfq="http://www.w3.org/TandS/QL/QL98/pp/rdfquery.html"&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;fipa:Rule
+rdf:ID="categorizeCars1"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;fipa:selection-result
+rdf:ID="speedycars"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      &lt;fipa:selection&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        &lt;rdfq:rdfquery&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">          &lt;rdfq:From
+eachResource="http://www.carshop.com/res/"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">            &lt;rdfq:Select&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">              &lt;rdfq:Condition&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                &lt;rdfq:equals&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                  &lt;rdfq:Property
+name="rdf:type"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                  &lt;rdfq:String&gt; </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                   
+http://www.cars.org/schemas#Car</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                  &lt;/rdfq:String&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                &lt;/rdfq:equals&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                &lt;rdfq:greaterThan&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                  &lt;rdfq:Property
+name="http://www.cars.org/schemas#speed"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                 
+&lt;rdfq:Integer&gt;200&lt;/rdfq:Integer&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                &lt;/rdfq:greaterThan&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">              &lt;/rdfq:Condition&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">            &lt;/rdfq:Select&gt; </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">          &lt;/rdfq:From&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        &lt;/rdfq:rdfquery&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      &lt;/fipa:selection&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      &lt;fipa:manipulation&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        &lt;rdf:Description
+rdf:aboutEach="speedycars"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">         
+&lt;car:category&gt;speed-car&lt;/car:category&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        &lt;/rdf:Description&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      &lt;/fipa:manipulation&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;/fipa:selection-result&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/fipa:Rule&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;/rdf:RDF&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">In the above example, first all cars are
+selected from all resources contained in </span><span lang="EN-GB" class="code">http://www.carshop.com/res/</span><span lang="EN-GB">
+for which the maximum speed exceeds 200 (km/h). In the manipulation part, for
+all resources contained in the resulting collection, the value of the property </span><span lang="EN-GB" class="code">car:category</span><span lang="EN-GB"> is
+set to </span><span lang="EN-GB" class="code">speed-car</span><span lang="EN-GB">. </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Ref464283999"></a><a name="_Toc465199560"></a><a name="_Toc491142072"></a><a name="_Toc505479459"><span lang="EN-GB">3.3<span>         
+</span></span><span lang="EN-GB">Exchanging Rules as Programming Code</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">A rule is directly expressed as some piece
+of code (which presumably also selects nodes, and subsequently manipulates the
+RDF data). For this purpose, the property </span><span lang="EN-GB" class="code">fipa:implementedAs</span><span lang="EN-GB"> is
+attached to the </span><span lang="EN-GB" class="code">fipa:Rule</span><span lang="EN-GB"> class, as the property </span><span lang="EN-GB" class="code">implementedBy</span><span lang="EN-GB"> was attached to a </span><span lang="EN-GB" class="code">fipa:Action</span><span lang="EN-GB">
+class. </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">The following example states that "for
+all cars for which the property speed exceeds 200 (km/h), the property
+category should be set to </span><span lang="EN-GB" class="code">race-car</span><span lang="EN-GB">:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;?xml
+version="1.0"?&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;rdf:RDF
+xmlns:rdf="http://www.w3.org/TR/REC-rdf-syntax#"</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        
+xmlns:car="http://www.cars.org/schemas#"</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">         xmlns="http://www.fipa.org/schemas/fipa-rdf1#"&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;fipa:Rule
+rdf:ID="categorizeCars2"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;fipa:implementedAs&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      &lt;fipa:Code&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">       
+&lt;fipa:language&gt;ECMAScript&lt;/fipa:language&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">       
+&lt;fipa:binding&gt;3AP&lt;/fipa:binding&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        &lt;fipa:script&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">          NodeSelection selection = new NodeSelection("");</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">          Iterator it = selection.iterator();</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">          while (it.hasNext()) {</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">            Node n = (Node)it.next();</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">            if
+((n.getProperty("speed").getValue() &gt; 200) &amp;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">              
+(n.getProperty("type").getValue().</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">               equals("http://www.cars.org/schemas#Car")) {</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                
+n.getProperty("category").setValue("race-car");</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">            }</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">          }</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        &lt;/fipa:script&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      &lt;/fipa:Code&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;/fipa:implementedAs&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/fipa:Rule&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;/rdf:RDF&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">This script uses the 3AP APIs to map the
+RDF data with the Java object model. </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Toc465199561"></a><a name="_Toc491142073"></a><a name="_Toc505479460"><span lang="EN-GB">3.4<span>         
+</span></span><span lang="EN-GB">Using Rules with FIPA Communicative
+Acts</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">An agent may request another agent to fire
+a specific rule to his knowledge base. </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">(request</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :sender i</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :receiver j</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :content (</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;?xml version="1.0"?&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdf:RDF
+xmlns:rdf="http://www.w3.org/TR/REC-rdf-syntax#"</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">            
+xmlns="http://www.fipa.org/schemas/fipa-rdf1#"&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      &lt;FireRule&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        &lt;rdf:type
+rdf:resource="http://www.fipa.org/schemas#Action"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        &lt;argument
+rdf:resource="#categorizeCars2"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      &lt;/FireRule&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;/rdf:RDF&gt; )</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :language fipa-rdf1 )</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">The rules engine will then have an impact
+on the properties of all car instances. </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">Another use is that an agent informs
+another agent about its (implicit) belief in the correctness of a rule: </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">(inform</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :sender i</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :receiver j</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :content (</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;?xml version="1.0"?&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdf:RDF
+xmlns:rdf="http://www.w3.org/TR/REC-rdf-syntax#"</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">            
+xmlns="http://www.fipa.org/schemas/fipa-rdf1#"&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      &lt;fipa:Rule
+about="#categorizeCars2"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;/rdf:RDF&gt; )</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  :language fipa-rdf0)</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">The receiving agent may then decide to
+apply the rule (or not).</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Toc465199562"></a><a name="_Toc491142074"></a><a name="_Toc505479461"><span lang="EN-GB">3.5<span>         
+</span></span><span lang="EN-GB">Further Remarks</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">In practice, the RDF content in a FIPA
+message may look quite verbose. However, this problem can be tackled in
+different ways:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">The RDF specification itself has been
+foreseen in a number of alternative 'abbreviated forms'.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">Binary encodings can be used instead,
+as defined by the XML Token specification (see [W3Cxml]).</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">Some parts of the content can be
+defined in advance by unique XML identifiers (URIs) and then used in subsequent
+messages. This may be especially useful when the negotiation focuses only on
+one specific service parameter.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">To support the latter mechanism of
+cross-referencing parts of the RDF content, we suggest the usage of the </span><span lang="EN-GB" class="code">query-ref</span><span lang="EN-GB"> and </span><span lang="EN-GB" class="code">inform</span><span lang="EN-GB"> (see
+[FIPA00046]) <a name="_Toc465199563">FIPA communicative acts. </a></span></p>
+
+<b><span lang="EN-GB"><br>
+</span></b>
+
+<h1><a name="_Toc491142075"></a><a name="_Toc505479462"><span lang="EN-GB">4<span>        
+</span></span><span lang="EN-GB">Examples of Use</span></a></h1>
+
+<p class="MsoNormal"><span lang="EN-GB">A number of companies and organisations in
+the FACTS project (see [FACTS]) have used FIPA RDF as content language for
+agent-based provisioning of virtual private networks.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Ref441381217"></a><a name="_Ref441460135"></a><a name="_Toc465199564"></a><a name="_Toc491142076"></a><a name="_Toc505479463"><span lang="EN-GB">4.1<span>         
+</span></span><span lang="EN-GB">RDF Schemas for </span><span lang="EN-GB">FIPA RDF 0</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">The RDF schema needed for using </span><span lang="EN-GB" class="code">fipa-rdf0</span><span lang="EN-GB"> (for
+expressing actions and propositions) is as follows: </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;?xml
+version="1.0"?&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;rdf:RDF
+xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        
+xmlns:rdfs="http://www.w3.org/TR/1999/PR-rdf-schema-19990303#"&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;rdfs:Class
+rdf:ID="Proposition"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="en"&gt;proposition&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="fr"&gt;proposition&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:subClassOf rdf:resource=</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">     
+"http://www.w3c.org/1999/02/22-rdf-syntax-ns#Statement"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:comment&gt;This describes the set
+of propositions&lt;/rdfs:comment&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/rdfs:Class&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;rdfs:ConstraintProperty
+rdf:ID="belief"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="en"&gt;belief&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="fr"&gt;acte&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:domain
+rdf:resource="#Proposition"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:range rdf:resource=</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">     
+"http://www.w3c.org/TR/1999/PR-rdf-schema-19990303#Literal"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/rdfs:ConstraintProperty&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;rdfs:Class rdf:ID="Action"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="en"&gt;action&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="fr"&gt;action&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:subClassOf rdf:resource=</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">     
+"http://www.w3c.org/TR/1999/PR-rdf-schema-19990303#Resource"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:comment&gt;This describes the set
+of actions&lt;/rdfs:comment&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/rdfs:Class&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;rdfs:ConstraintProperty
+rdf:ID="act"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="en"&gt;act&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="fr"&gt;acte&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:domain
+rdf:resource="#Action"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/rdfs:ConstraintProperty&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;rdfs:ConstraintProperty
+rdf:ID="actor"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="en"&gt;actor&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="fr"&gt;acteur&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:domain
+rdf:resource="#Action"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/rdfs:ConstraintProperty&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;rdfs:ConstraintProperty
+rdf:ID="argument"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="en"&gt;argument&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label xml:lang="fr"&gt;argument&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:domain
+rdf:resource="#Action"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/rdfs:ConstraintProperty&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;rdfs:ConstraintProperty
+rdf:ID="done"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="en"&gt;done&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="fr"&gt;fini&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:domain
+rdf:resource="#Action"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/rdfs:ConstraintProperty&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;rdfs:ConstraintProperty
+rdf:ID="result"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="en"&gt;result&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="fr"&gt;resultat&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:domain
+rdf:resource="#Action"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/rdfs:ConstraintProperty&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;rdfs:ConstraintProperty
+rdf:ID="implementedBy"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="en"&gt;implementedBy&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="fr"&gt;implemente par&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:domain
+rdf:resource="#Action"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/rdfs:ConstraintProperty&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;rdfs:Class rdf:ID="Code"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="en"&gt;code&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="fr"&gt;code&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:comment&gt;This describes the
+code implementation&lt;/rdfs:comment&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/rdfs:Class&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;rdfs:ConstraintProperty rdf:ID="language"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="en"&gt;language&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="fr"&gt;langue&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:domain
+rdf:resource="#Code"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:range rdf:resource=</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">     
+"http://www.w3c.org/TR/1999/PR-rdf-schema-19990303#Literal"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/rdfs:ConstraintProperty&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;rdfs:ConstraintProperty
+rdf:ID="binding"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="en"&gt;binding&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="fr"&gt;binding&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:domain
+rdf:resource="#Code"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:range rdf:resource=</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      "http://www.w3c.org/TR/1999/PR-rdf-schema-19990303#Literal"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/rdfs:ConstraintProperty&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;rdfs:ConstraintProperty
+rdf:ID="code-uri"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="en"&gt;code-uri&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="fr"&gt;code-uri&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:domain rdf:resource="#Code"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:range rdf:resource=</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">     
+"http://www.w3c.org/TR/1999/PR-rdf-schema-19990303#Literal"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/rdfs:ConstraintProperty&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;rdfs:ConstraintProperty
+rdf:ID="script"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="en"&gt;script&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label xml:lang="fr"&gt;script&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:domain
+rdf:resource="#Code"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:range rdf:resource=</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">     
+"http://www.w3c.org/TR/1999/PR-rdf-schema-19990303#Literal"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/rdfs:ConstraintProperty&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;/rdf:RDF&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Ref465112847"></a><a name="_Toc465199565"></a><a name="_Ref491073206"></a><a name="_Toc491142077"></a><a name="_Toc505479464"><span lang="EN-GB">4.2<span>         
+</span></span><span lang="EN-GB">RDF Schemas for </span><span lang="EN-GB">FIPA RDF 1</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">The RDF schemas corresponding to </span><span lang="EN-GB" class="code">fipa-rdf1</span><span lang="EN-GB"> are
+specified as follows (extending the above schemas):</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;?xml
+version="1.0"?&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;rdf:RDF
+xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        
+xmlns:rdfs="http://www.w3.org/TR/1999/PR-rdf-schema-19990303#"</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">         xmlns:fipa="http://www.fipa.org/schemas/fipa-rdf0#"&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;rdfs:Class rdf:ID="Rule"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="en"&gt;rule&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="fr"&gt;regle&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/rdfs:Class&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;rdfs:ConstraintProperty
+rdf:ID="selection"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:comment&gt;The selection part
+&lt;/rdfs:comment&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:domain
+rdf:resource="Rule"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/rdfs:ConstraintProperty&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;rdfs:ConstraintProperty
+rdf:ID="manipulation"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:comment&gt;The manipulation
+part&lt;/rdfs:comment&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:domain
+rdf:resource="Rule"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/rdfs:ConstraintProperty&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;rdfs:ConstraintProperty
+rdf:ID="selection-result"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:comment&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      Identifies the container filled with
+selection results</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;/rdfs:comment&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:domain
+rdf:resource="Rule"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:range rdf:resource=</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">      "http://www.w3c.org/TR/1999/PR-rdf-schema-19990303#Bag"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/rdfs:ConstraintProperty&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;rdfs:ConstraintProperty
+rdf:ID="implementedAs"&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="en"&gt;implemented as&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:label
+xml:lang="fr"&gt;implemente comme&lt;/rdfs:label&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    &lt;rdfs:domain
+rdf:resource="Rule"/&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  &lt;/rdfs:ConstraintProperty&gt;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">&lt;/rdf:RDF&gt;</span><a name="_Hlt464296161"></a></p>
+
+<b><span lang="EN-GB"><br>
+</span></b>
+
+<h1><a name="_Toc491142078"></a><a name="_Toc505479465"><span lang="EN-GB">5<span>        
+</span></span><span lang="EN-GB">References</span></a></h1>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[DATAX]           DATAX: Data Exchange in XML. 1999.<br>
+</span><span lang="EN-GB" class="code">http://www.megginson.com/DATAX/</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[Decker98]        A Query and Inference Service for RDF,
+Decker, S, Brickley, D, Saarela, J and Angele, J. 1998.<br>
+</span><span lang="EN-GB" class="code">http://www.ilrt.bris.ac.uk/discovery/rdf-dev/purls/papers/QL98-queryservice/</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FACTS]           FIPA Agent Communication Technologies
+and Services (FACTS). <br>
+</span><span lang="EN-GB" class="code">http://www.labs.bt.com/profsoc/facts/</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00046]      </span><span lang="EN-GB">FIPA Inform
+Communicative Act Specification<span>. Foundation for
+Intelligent Physical Agents, 2000. </span></span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00046/</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00054]      </span><span lang="EN-GB">FIPA Query Ref
+Communicative Act Specification<span>. Foundation for
+Intelligent Physical Agents, 2000. </span></span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00054/</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[Melnik99]         Generic Interoperability Framework
+(GINF) Working Paper, Melnik, S. Stanford University, 1999.</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[W3Crdf]           Status for Resource Description
+Framework (RDF) Model and Syntax Specification<span>
+(Proposed Recommendation). </span>World Wide Web Consortium<span>, 1999.<br>
+</span></span><span lang="EN-GB" class="code">http://www.w3.org/TR/REC-rdf-syntax/<a name="_Ref441458344"></a><a name="_Ref441458399"></a></span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[W3Crdfquery]   RDF Query Specification (Technical
+Contribution). World Wide Web Consortium, 1998.<br>
+</span><span lang="EN-GB" class="code">http://www.w3.org/TandS/QL/QL98/pp/rdfquery.html</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[W3Crdfsch]      Resource Description Framework (RDF)
+Schema Specification 1.0 (Candidate Recommendation). World Wide Web Consortium,
+2000.<br>
+</span><span lang="EN-GB" class="code">http://www.w3.org/TR/rdf-schema/</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[W3Cxml]          Extensible Markup Language (XML) 1.0
+Specification (Recommendation). World Wide Web Consortium, 1998.<br>
+</span><span lang="EN-GB" class="code">http://www.w3c.org/TR/REC-xml/</span></p>
+
+</div>
+
+<div><br>
+
+<hr align="left">
+
+<div id="ftn1">
+
+<p class="MsoFootnoteText"><a href="#_ftnref1" name="_ftn1" title=""><span class="MsoFootnoteReference"><span lang="EN-GB">[1]</span></span></a><span lang="EN-AU"> A content language must be able to
+express at least any of propositions, objects or actions.</span></p>
+
+</div>
+
+</div>
+
+</main></body></html>

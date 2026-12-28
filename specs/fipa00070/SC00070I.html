@@ -1,0 +1,884 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>FIPA ACL Message Representation in String Specification · SC00070I</title>
+<style>
+body{margin:0 auto;padding:0 5% 4rem;max-width:54rem;background:#fffef9;color:#112f32;
+font:1.06rem/1.56 Georgia,serif;overflow-wrap:anywhere}
+nav{padding:1.1rem 0;border-top:4px solid #06675f;border-bottom:1px solid #b3c7bf;
+margin-bottom:2rem;font:15px/1.7 Arial,sans-serif}nav a{display:inline-block;margin-right:1.2rem}
+a{color:#06675f;text-underline-offset:.18em}a:focus{outline:2px solid #ac451f}
+h1,h2,h3,h4,h5{line-height:1.2;margin-top:1.5em}
+p{margin:.5em 0}p:empty{margin:0}img{height:auto;max-width:100%}
+table{display:block;overflow-x:auto;border-collapse:collapse;font: .96rem/1.45 Arial,sans-serif;
+margin:1.3rem 0}td{padding:.32em .6em;border:1px solid #bccbc7;vertical-align:top}
+td p{margin:.2em 0}.code,.CODE0,.Code,.pre,.Preformatted,.Typewriter,.MsoPlainText,.example,.source{
+font: .91rem/1.55 'Liberation Mono',monospace;white-space:pre-wrap;tab-size:4}
+.MsoToc2{padding-left:1em}.MsoToc3{padding-left:2em}.MsoCaption,.Figuretitle{font-style:italic}
+.MsoFootnoteReference{vertical-align:super;font-size:.78em}.MsoFootnoteText{font-size:.92em}
+@media print{nav{border:none}nav a{display:none}body{font-size:10pt;padding:0}table{display:table;
+max-width:100%;font-size:9pt}tr,img{break-inside:avoid}h1,h2,h3{break-after:avoid}}
+ .spacer{display:none}</style></head><body>
+<nav aria-label="Archive"><strong>FIPA Archive · Independent reading copy · SC00070I</strong><br>
+<a href="../../index.html">Catalogue</a><a href="index.html">Edition details</a><a href="SC00070I.pdf">Original PDF</a><a href="../../about/index.html#rights">Rights and corrections</a><br>
+Reformatted from the archived HTML. Verify notation and diagrams against the PDF. Historical addresses may have changed hands.</nav>
+<main><div class="Section1">
+
+<p class="Standardparagraph" align="center"><a name="SK_Preliminary"></a><a name="MLS_Field_MERGEFORMAT"></a><a name="MLS_Field_QUOTE"></a><a name="SKL_Preliminary"></a><a name="IsolibMLS"></a><b><span lang="EN-GB"> </span></b></p>
+
+<p class="Standardparagraph" align="center"><b><span lang="EN-GB">FOUNDATION
+FOR INTELLIGENT PHYSICAL AGENTS</span></b><b><span lang="EN-GB"><a name="_Ref479045812"></a></span></b></p>
+
+<p class="Standardparagraph"><a name="MLS_Field_CHARFORMAT"><span lang="EN-GB"> </span></a></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="Standardparagraph" align="center"><a name="_Toc468339237"></a><a name="_Ref461935548"></a><a name="_Ref461935540"></a><a name="_Ref461701353"></a><a name="_Ref461701311"><span>FIPA
+ACL Message</span></a><span> Representation<br>
+in String Specification</span></p>
+
+<p class="spacer" align="center"><span> </span></p>
+
+<div align="center">
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Document
+  title</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="Standardparagraph"><span lang="EN-GB">FIPA ACL Message Representation in
+  String Specification</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Document
+  number</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">SC00070I</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="FR">Document
+  source</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="FR">FIPA TC Agent
+  Management</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Document
+  status</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">Standard</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Date
+  of this status</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">2002/12/03</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Supersedes</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="MsoNormal" align="left"><span lang="EN-GB">FIPA00024</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Contact</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="MsoNormal" align="left"><span lang="EN-GB">fab@fipa.org</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Change
+  history</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="MsoNormal" align="left"><span lang="EN-GB">See <i>Informative
+  Annex A — ChangeLog</i></span></p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="Standardparagraph" align="left"><span lang="EN-GB">©
+1996-2002 Foundation for Intelligent Physical Agents <br>
+http://www.fipa.org/<i><br>
+Geneva, Switzerland</i></span></p>
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="Standardparagraph" align="center"><b><span lang="EN-GB">Notice</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="Standardparagraph"><span lang="EN-GB">Use of the technologies described
+  in this specification may infringe patents, copyrights or other intellectual
+  property rights of FIPA Members and non-members. Nothing in this
+  specification should be construed as granting permission to use any of the
+  technologies described. Anyone planning to make use of technology covered by
+  the intellectual property rights of others should first obtain permission from
+  the holder(s) of the rights. FIPA strongly encourages anyone implementing any
+  part of this specification to determine first whether part(s) sought to be
+  implemented are covered by the intellectual property of others, and, if so,
+  to obtain appropriate licenses or other permission from the holder(s) of such
+  intellectual property prior to implementation. This specification is subject
+  to change without notice. Neither FIPA nor any of its Members accept any
+  responsibility whatsoever for damages or liability, direct or consequential,
+  which may result from the use of this specification.</span></p>
+  </td>
+ </tr>
+</table>
+
+<p class="zzContents"><span lang="EN-GB">Foreword</span></p>
+
+<p class="Standardparagraph">The Foundation for Intelligent Physical Agents
+(FIPA) is an international organization that is dedicated to promoting the
+industry of intelligent agents by openly developing specifications supporting
+interoperability among agents and agent-based applications. This occurs through
+open collaboration among its member organizations, which are companies and
+universities that are active in the field of agents. FIPA makes the results of
+its activities available to all interested parties and intends to contribute
+its results to the appropriate formal standards bodies where appropriate. </p>
+
+<p class="Standardparagraph">The members of FIPA are individually and
+collectively committed to open competition in the development of agent-based
+applications, services and equipment. Membership in FIPA is open to any
+corporation and individual firm, partnership, governmental body or
+international organization without restriction. In particular, members are not
+bound to implement or use specific agent-based standards, recommendations and
+FIPA specifications by virtue of their participation in FIPA. </p>
+
+<p class="Standardparagraph">The FIPA specifications are developed through direct
+involvement of the FIPA membership. The status of a specification can be either
+Preliminary, Experimental, Standard, Deprecated or Obsolete.<i> </i>More detail
+about the process of specification may be found in the FIPA <span lang="EN-GB">Document
+Policy [f-out-00000] and the FIPA Specifications Policy [f-out-00003]</span>. A
+complete overview of the FIPA specifications and their current status may be
+found on the FIPA Web site.</p>
+
+<p class="Standardparagraph">FIPA is a non-profit association registered in
+Geneva, Switzerland. As of June 2002, the 56 members of FIPA represented many<i>
+</i>countries worldwide. Further information about FIPA as an organization,
+membership information, FIPA specifications and upcoming meetings may be found on
+the FIPA Web site at http://www.fipa.org/.</p>
+
+<p class="zzContents"><span lang="EN-GB">Contents</span></p>
+
+<p class="MsoToc1"><a name="_Ref449499969"></a><a href="#_Toc26670489"><span lang="EN-GB">1</span><span>     </span><span lang="EN-GB">Scope</span><span lang="EN-GB">. </span><span lang="EN-GB">1</span></a></p>
+
+<p class="MsoToc1"><a href="#_Toc26670490"><span lang="EN-GB">2</span><span>     </span><span lang="EN-GB">String ACL Representation</span><span lang="EN-GB">. </span><span lang="EN-GB">2</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26670491"><span lang="EN-GB">2.1</span><span>      </span><span lang="EN-GB">Component Name</span><span lang="EN-GB">. </span><span lang="EN-GB">2</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26670492"><span lang="EN-GB">2.2</span><span>      </span><span lang="EN-GB">Syntax</span><span lang="EN-GB">. </span><span lang="EN-GB">2</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26670493"><span lang="EN-GB">2.3</span><span>      </span><span lang="EN-GB">Lexical Rules</span><span lang="EN-GB">. </span><span lang="EN-GB">3</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26670494"><span lang="EN-GB">2.4</span><span>      </span><span lang="EN-GB">Representation of Time</span><span lang="EN-GB">. </span><span lang="EN-GB">4</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26670495"><span lang="EN-GB">2.5</span><span>      </span><span lang="EN-GB">Notes on the Grammar Rules</span><span lang="EN-GB">. </span><span lang="EN-GB">4</span></a></p>
+
+<p class="MsoToc1"><a href="#_Toc26670496"><span lang="EN-GB">3</span><span>     </span><span lang="EN-GB">References</span><span lang="EN-GB">. </span><span lang="EN-GB">6</span></a></p>
+
+<p class="MsoToc1"><a href="#_Toc26670497"><span lang="EN-GB">4</span><span>     </span><span lang="EN-GB">Informative Annex A —
+ChangeLog</span><span lang="EN-GB">. </span><span lang="EN-GB">7</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26670498"><span lang="EN-GB">4.1</span><span>      </span><span lang="EN-GB">2002/11/01 - version H by
+TC X2S</span><span lang="EN-GB">. </span><span lang="EN-GB">7</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26670499"><span lang="EN-GB">4.2</span><span>      </span><span lang="EN-GB">2002/12/03 - version I by
+FIPA Architecture Board</span><span lang="EN-GB">. </span><span lang="EN-GB">7</span></a></p>
+
+<p class="spacer"></p>
+
+</div>
+
+<span lang="EN-GB"><br>
+</span>
+
+<div class="Section2">
+
+<h1><a name="_Toc26670489"></a><a name="_Toc495289272"><span lang="EN-GB">1<span>        
+</span></span><span lang="EN-GB">Scope</span></a></h1>
+
+<p class="MsoNormal"><span lang="EN-GB">This document deals with
+message transportation between inter-operating agents and also forms part of
+the FIPA Agent Management Specification [FIPA00023]. It contains specifications
+for:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">Syntactic representation of
+ACL in string form.</span></p>
+
+<p class="spacer"><i><span lang="EN-GB"> </span></i></p>
+
+<b><span lang="EN-GB"><br>
+</span></b>
+
+<h1><a name="_Toc480605368"></a><a name="_Ref456500026"></a><a name="_Ref456499173"></a><a name="_Toc26670490"></a><a name="_Toc495289273"><span lang="EN-GB">2<span>        
+</span></span><span lang="EN-GB">String ACL Representation</span></a></h1>
+
+<p class="MsoNormal"><a name="_Toc480609272"><span lang="EN-GB">This
+section defines the message transport syntax for string representation which is
+expressed in standard EBNF format (see <i>Table 1</i>).</span></a></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<div align="center">
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="MsoNormal"><b><span lang="EN-GB">Grammar rule
+  component</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><b><span lang="EN-GB">Example</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Terminal tokens are
+  enclosed in double quotes</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">"("</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Non-terminals are
+  written as capitalised identifiers</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">Expression</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Square brackets
+  denote an optional construct</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">[
+  "," OptionalArg ]</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Vertical bars denote
+  an alternative between choices</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">Integer
+  | Float</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Asterisk denotes zero
+  or more repetitions of the preceding expression</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">Digit*</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Plus denotes one or
+  more repetitions of the preceding expression</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">Alpha+</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Parentheses are used
+  to group expansions</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">(
+  A | B )*</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Productions are
+  written with the non-terminal name on the left-hand side, expansion on the
+  right-hand side and terminated by a full stop</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">ANonTerminal
+  = "terminal".</span></p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p class="MsoNormal"><a name="_Toc405389472"></a><a name="_Toc389055481"><span lang="EN-GB"> </span></a></p>
+
+<p class="MsoNormal" align="center"><b><span lang="EN-GB">Table 1: </span></b><span lang="EN-GB">EBNF
+Rules</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Toc26670491"></a><a name="_Toc495289274"><span lang="EN-GB">2.1<span>       
+</span></span><span lang="EN-GB">Component Name</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">The name assigned to
+this component is:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">fipa.acl.rep.string.std</span></p>
+
+<p class="MsoNormal"><a name="_Toc480605369"></a><a name="_Toc405389471"></a><a name="_Ref397500653"><span lang="FR"> </span></a></p>
+
+<h2><a name="_Toc26670492"></a><a name="_Toc495289275"><span lang="EN-GB">2.2<span>       
+</span></span><span lang="EN-GB">Syntax</span></a></h2>
+
+<p class="MsoNormal"><span lang="FR" class="code">ACLCommunicativeAct     =
+Message.</span></p>
+
+<p class="MsoNormal"><span lang="FR" class="code"><br>
+Message                 = "(" MessageType</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                             
+MessageParameter* ")".</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code"><br>
+MessageType             = </span><span lang="EN-GB">See [FIPA00037]</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code"><br>
+MessageParameter        = ":sender" </span><span lang="EN-GB" class="code">AgentIdentifier</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+":receiver" AgentIdentifierSet</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+":content" String</span></p>
+
+<p class="Standardparagraph"><span lang="EN-GB" class="code">                        | ":reply-with"
+Expression</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+":reply-by" DateTime</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+":in-reply-to" Expression</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+":reply-to" AgentIdentifierSet</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+":language" Expression</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+":encoding" Expression</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+":ontology" Expression</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+":protocol" Word</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+":conversation-id" Expression</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+UserDefinedParameter Expression.</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code"><br>
+UserDefinedParameter    = Word</span><a href="#_ftn1" name="_ftnref1" title=""><span class="MsoFootnoteReference"><span lang="EN-GB"><span class="MsoFootnoteReference"><span lang="EN-GB">[1]</span></span></span></span></a><span lang="EN-GB" class="code">.</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code"><br>
+Expression              = Word</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+String</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+Number</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                       
+| DateTime</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+"(" Expression* ")".</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">AgentIdentifier         =
+"(" "agent-identifier" </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                             
+":name" word </span></p>
+
+<p class="Normalparagraph"><span lang="EN-GB" class="code">    [ ":addresses" URLSequence
+]</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                           
+[ ":resolvers" AgentIdentifierSequence ] </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                           
+( UserDefinedParameter Expression )* ")".</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">AgentIdentifierSequence =
+"(" "sequence" AgentIdentifier* ")".</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">AgentIdentifierSet
+     = "(" "set" AgentIdentifier* ")".</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="toprocess"><span lang="EN-GB" class="code">URLSequence             =
+"(" "sequence" URL* ")".</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">DateTime                =
+DateTimeToken.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="Normalparagraph"><span lang="EN-GB" class="code">URL           
+         = </span><span lang="EN-GB">See [RFC2396]</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<h2><a name="_Toc26670493"></a><a name="_Toc495289276"></a><a name="_Toc480605371"><span lang="EN-GB">2.3<span>       
+</span></span><span lang="EN-GB">Lexical Rules</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">Some slightly different rules apply for the
+generation of lexical tokens<a href="#_ftn2" name="_ftnref2" title=""><span class="MsoFootnoteReference"><span class="MsoFootnoteReference"><span lang="EN-GB">[2]</span></span></span></a>.
+Lexical tokens use the same notation as above, with the exceptions noted in
+Table 2.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<div align="center">
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="MsoNormal"><b><span lang="EN-GB">Lexical rule component</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><b><span lang="EN-GB">Example</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">Square brackets enclose a character set</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">[
+  "a", "b", "c" ]</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">Dash in a character set denotes a range</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">[
+  "a” – "z" ]</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">Tilde denotes the complement of a character set if it is
+  the first character</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">[
+  ~ "(", ")" ]</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">Post-fix question-mark operator denotes that the
+  preceding lexical expression is optional (may appear zero or one times)</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">[
+  "0" – "9" ] ? [ "0" – "9" ]</span></p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal" align="center"><b><span lang="EN-GB">Table 2: </span></b><span lang="EN-GB">Lexical
+Rules</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Word                   
+= [~ "\0x00" – "\0x20", "(", ")",
+"#", "0" – "9", "-", "@"]</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                         
+[~ "\0x00" – "\0x20", "(", ")"]*.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">String                 
+= StringLiteral | ByteLengthEncodedString.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">StringLiteral          
+= "\"" ([ ~ "\"" ] | "\\\"")*
+"\"".</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="Standardparagraph"><span lang="EN-GB" class="code">ByteLengthEncodedString =
+"#" Digit+ "\"" &lt;byte sequence&gt;.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Number                  =
+Integer | Float.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">URL                     =
+</span><span lang="EN-GB">See [RFC2396]</span><span lang="EN-GB" class="code">     </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code"><br>
+DateTimeToken           =  Sign?</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                          
+Year Month Day "T"</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                          
+Hour Minute Second MilliSecond </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                          
+( TypeDesignator ? ).</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="FR" class="code">Year                    =
+Digit Digit Digit Digit.</span></p>
+
+<p class="spacer"><span lang="FR" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Month                   =
+Digit Digit.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Day                     =
+Digit Digit.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="FR" class="code">Hour                    =
+Digit Digit.</span></p>
+
+<p class="spacer"><span lang="FR" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="FR" class="code">Minute                  =
+Digit Digit.</span></p>
+
+<p class="spacer"><span lang="FR" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="FR" class="code">Second                  =
+Digit Digit.</span></p>
+
+<p class="spacer"><span lang="FR" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="FR" class="code">MilliSecond             =
+Digit Digit Digit.</span></p>
+
+<p class="spacer"><span lang="FR" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">TypeDesignator          =
+AlphaCharacter.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal" align="left"><span class="code">AlphaCharacter          = [ "a" – "z"
+] | [ "A" – "Z" ].<br>
+<br>
+Digit                   = [ "0" – "9" ].</span></p>
+
+<p class="spacer" align="left"><span class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Sign                   
+= [ "+" , "-" ] .</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Integer                 =
+Sign? Digit+.     </span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Dot                    
+= [ "." ].</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Float                   =
+Sign? FloatMantissa FloatExponent?</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                       
+| Sign? Digit+ FloatExponent</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">FloatMantissa          
+= D</span><span lang="FR" class="code">igit+ Dot
+Digit* </span></p>
+
+<p class="MsoNormal"><span lang="FR" class="code">                       
+| Digit* Dot Digit+</span></p>
+
+<p class="spacer"><span lang="FR" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">FloatExponent          
+= Exponent Sign? Digit+</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB" class="code">Exponent                = [ "e",
+"E" ]</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Toc26670494"></a><a name="_Toc495289277"></a><a name="_Toc480605360"></a><a name="_Ref473967044"><span lang="EN-GB">2.4<span>       
+</span></span><span lang="EN-GB">Representation of Time</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">Time tokens are based on [ISO8601], with
+extension for relative time and millisecond durations. Time expressions may be
+absolute, or relative. Relative times are distinguished by the sign character </span><span lang="EN-GB" class="code">+</span><span lang="EN-GB"> or </span><span lang="EN-GB" class="code">-</span><span lang="EN-GB"> appearing as
+the first character in the token. </span><span lang="EN-GB">If no type designator
+is given, the local time zone is then used. The type designator for UTC is the
+character </span><span lang="EN-GB" class="code">Z</span><span lang="EN-GB">; UTC is preferred to prevent time zone ambiguities. Note that years
+must be encoded in four digits. As an example, 8:30 am on 15th April, 1996
+local time would be encoded as:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">19960415T083000000</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">The same time in UTC would be:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">19960415T083000000Z</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">while one hour, 15 minutes and 35 milliseconds from now would be:</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">               <br>
+</span><span lang="EN-GB" class="code">+00000000T011500035</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Toc26670495"></a><a name="_Toc495289278"></a><a name="_Toc480605372"></a><a name="_Toc405389473"></a><a name="_Toc389055482"><span lang="EN-GB">2.5<span>       
+</span></span><span lang="EN-GB">Notes on the Grammar Rules</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">1.<span>      
+</span></span><span lang="EN-GB">The standard definitions for
+integers and floating point are assumed.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">2.<span>      
+</span></span><span lang="EN-GB">All keywords are
+case-insensitive.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">3.<span>      
+</span></span><span lang="EN-GB">A length encoded string is a
+context sensitive lexical token. Its meaning is as follows: the message
+envelope of the token is everything from the leading </span><span lang="EN-GB" class="code">#</span><span lang="EN-GB"> to the separator </span><span lang="EN-GB" class="code">"</span><span lang="EN-GB"> (inclusive).
+Between the markers of the message envelope is a decimal number with at least
+one digit. This digit then determines that <i>exactly</i> that number of 8-bit
+bytes are to be consumed as part of the token, without restriction. It is a
+lexical error for less than that number of bytes to be available.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">4.<span>      
+</span></span><span lang="EN-GB">Note that not all
+implementations of the ACC (see [FIPA00067]) will support the transparent
+transmission of 8-bit characters. It is the responsibility of the agent to
+ensure, by reference to internal API of the ACC, that a given channel is able
+to faithfully transmit the chosen message encoding.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">5.<span>      
+</span></span><span lang="EN-GB">A well-formed message will
+obey the grammar, and in addition, will have at most one of each of the parameters.
+It is an error to attempt to send a message which is not well formed. Further
+rules on well-formed messages may be stated or implied the operational
+definitions of the values of parameters as these are further developed.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">6.<span>      
+</span></span><span lang="EN-GB">Strings encoded in
+accordance with [ISO2022] may contain characters which are otherwise not
+permitted in the definition of </span><span class="CODE0"><span lang="EN-GB" class="code">Word</span></span><span lang="EN-GB">. These characters are ESC (</span><span lang="EN-GB" class="code">0x1B</span><span lang="EN-GB">), SO (</span><span lang="EN-GB" class="code">0x0E</span><span lang="EN-GB">) and SI (</span><span lang="EN-GB" class="code">0x0F</span><span lang="EN-GB">). This is due to the complexity that would result from
+including the full [ISO2022] grammar in the above EBNF description. Hence,
+despite the basic description above, a word may contain any well-formed
+[ISO2022] encoded character, other (representations of) parentheses, spaces, or
+the </span><span lang="EN-GB" class="code">#</span><span lang="EN-GB"> character. Note that parentheses may
+legitimately occur as <i>part</i> of a well formed escape sequence; the
+preceding restriction on characters in a word refers only to the encoded
+characters, not the form of the encoding.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">7.<span>      
+</span></span><span lang="EN-GB">The format for time tokens
+is defined in Section 2.4.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">8.<span>      
+</span></span><span lang="EN-GB">The format for an AID is
+defined in </span><span lang="EN-GB">[FIPA00023]<span>.</span></span></p>
+
+<p class="spacer" align="left"><i><span lang="EN-GB"> </span></i></p>
+
+<b><span lang="EN-GB"><br>
+</span></b>
+
+<h1><a name="_Toc26670496"></a><a name="_Toc495289279"><span lang="EN-GB">3<span>        
+</span></span><span lang="EN-GB">References</span></a></h1>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00023]      </span><span lang="EN-GB">FIPA Agent Management Specification<span>. Foundation
+for Intelligent Physical Agents, 2000. </span></span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00023/</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00037]      </span><span lang="EN-GB">FIPA Communicative Act Library Specification<span>.
+Foundation for Intelligent Physical Agents, 2000. </span></span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00037/</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00067]      </span><span lang="EN-GB">FIPA Agent Message Transport Service Specification<span>. Foundation for Intelligent Physical Agents, 2000. </span></span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00067/</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00075]      FIPA Agent Message
+Transport Protocol for IIOP Specification. <span>Foundation
+for Intelligent Physical Agents, 2000.<br>
+</span></span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00075/</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[ISO2022]         Information Technology,
+Character Code Structure and Extension Techniques. International Standards
+Organisation, 1994.<br>
+</span><span lang="EN-GB" class="code">http://www.iso.ch/cate/d22747.html</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[ISO8601]         Date Elements and
+Interchange Formats, Information Interchange-Representation of Dates and Times.
+International Standards Organisation, 1998.<br>
+</span><span lang="EN-GB" class="code">http://www.iso.ch/cate/d15903.html</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[RFC2396]         Uniform
+Resource Identifiers: Generic Syntax. Request for Comments, 1998. </span><span lang="EN-GB" class="code">http://www.ietf.org/rfc/rfc2396.txt</span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB" class="code"> </span></p>
+
+<b><span lang="EN-GB" class="code"><br>
+</span></b>
+
+<h1><a name="_Toc26670497"></a><a name="_Toc8718591"></a><a name="_Ref8531939"></a><a name="_Toc522504001"><span lang="EN-GB">4<span>        
+</span></span><span lang="EN-GB">Informative Annex A — ChangeLog</span></a></h1>
+
+<h2><a name="_Toc26670498"></a><a name="_Toc8718592"></a><a name="_Ref8531931"><span lang="EN-GB">4.1<span>       
+</span></span><span lang="EN-GB">2002/11/01 - version H by </span></a><span lang="EN-GB">TC X2S</span></h2>
+
+<p class="MsoNormal"><b>Page 3,
+line 134:             Fixed the definition of relative time</b></p>
+
+<p class="MsoNormal">Page 4,
+line 186:              Added description of definition of relative time</p>
+
+<p class="spacer" align="left"> </p>
+
+<h2><a name="_Toc26670499"></a><a name="_Toc26669208"><span lang="EN-GB">4.2<span>       
+</span></span><span lang="EN-GB">2002/12/03 - version I by FIPA Architecture
+Board</span></a></h2>
+
+<p class="MsoNormal">Entire
+document:              Promoted to Standard status</p>
+
+<p class="spacer" align="left"> </p>
+
+</div>
+
+<div><br>
+
+<hr align="left">
+
+<div id="ftn1">
+
+<p class="MsoFootnoteText"><a href="#_ftnref1" name="_ftn1" title=""><span class="MsoFootnoteReference"><span lang="EN-GB"><span class="MsoFootnoteReference"><span lang="EN-GB">[1]</span></span></span></span></a><span lang="EN-GB"> User-defined parameters must start with “:</span><span lang="EN-GB" class="code">X-</span><span lang="EN-GB">”.</span></p>
+
+</div>
+
+<div id="ftn2">
+
+<p class="MsoNormal"><a href="#_ftnref2" name="_ftn2" title=""><span class="MsoFootnoteReference"><span lang="EN-GB"><span class="MsoFootnoteReference"><span lang="EN-GB">[2]</span></span></span></span></a><span lang="EN-GB"> </span><span lang="EN-GB">All white space, tabs, carriage returns and
+line feeds between tokens should be skipped by the lexical analyser.</span></p>
+
+</div>
+
+</div>
+
+</main></body></html>

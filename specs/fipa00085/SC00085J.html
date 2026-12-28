@@ -1,0 +1,1152 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>FIPA Agent Message Transport Envelope Representation in XML Specification · SC00085J</title>
+<style>
+body{margin:0 auto;padding:0 5% 4rem;max-width:54rem;background:#fffef9;color:#112f32;
+font:1.06rem/1.56 Georgia,serif;overflow-wrap:anywhere}
+nav{padding:1.1rem 0;border-top:4px solid #06675f;border-bottom:1px solid #b3c7bf;
+margin-bottom:2rem;font:15px/1.7 Arial,sans-serif}nav a{display:inline-block;margin-right:1.2rem}
+a{color:#06675f;text-underline-offset:.18em}a:focus{outline:2px solid #ac451f}
+h1,h2,h3,h4,h5{line-height:1.2;margin-top:1.5em}
+p{margin:.5em 0}p:empty{margin:0}img{height:auto;max-width:100%}
+table{display:block;overflow-x:auto;border-collapse:collapse;font: .96rem/1.45 Arial,sans-serif;
+margin:1.3rem 0}td{padding:.32em .6em;border:1px solid #bccbc7;vertical-align:top}
+td p{margin:.2em 0}.code,.CODE0,.Code,.pre,.Preformatted,.Typewriter,.MsoPlainText,.example,.source{
+font: .91rem/1.55 'Liberation Mono',monospace;white-space:pre-wrap;tab-size:4}
+.MsoToc2{padding-left:1em}.MsoToc3{padding-left:2em}.MsoCaption,.Figuretitle{font-style:italic}
+.MsoFootnoteReference{vertical-align:super;font-size:.78em}.MsoFootnoteText{font-size:.92em}
+@media print{nav{border:none}nav a{display:none}body{font-size:10pt;padding:0}table{display:table;
+max-width:100%;font-size:9pt}tr,img{break-inside:avoid}h1,h2,h3{break-after:avoid}}
+ .spacer{display:none}</style></head><body>
+<nav aria-label="Archive"><strong>FIPA Archive · Independent reading copy · SC00085J</strong><br>
+<a href="../../index.html">Catalogue</a><a href="index.html">Edition details</a><a href="SC00085J.pdf">Original PDF</a><a href="../../about/index.html#rights">Rights and corrections</a><br>
+Reformatted from the archived HTML. Verify notation and diagrams against the PDF. Historical addresses may have changed hands.</nav>
+<main><div class="Section1">
+
+<p class="Standardparagraph" align="center"><a name="SK_Preliminary"></a><a name="MLS_Field_MERGEFORMAT"></a><a name="MLS_Field_QUOTE"></a><a name="SKL_Preliminary"></a><a name="IsolibMLS"></a><b><span lang="EN-GB"> </span></b></p>
+
+<p class="Standardparagraph" align="center"><b><span lang="EN-GB">FOUNDATION
+FOR INTELLIGENT PHYSICAL AGENTS</span></b><b><span lang="EN-GB"><a name="_Ref479045812"></a></span></b></p>
+
+<p class="Standardparagraph"><a name="MLS_Field_CHARFORMAT"><span lang="EN-GB"> </span></a></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="Standardparagraph" align="center"><span lang="EN-GB">FIPA Agent Message Transport Envelope
+Representation in XML Specification</span></p>
+
+<p class="spacer" align="center"><span lang="EN-GB"> </span></p>
+
+<div align="center">
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Document
+  title</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="Standardparagraph" align="left"><span lang="EN-GB">FIPA Agent Message Transport
+  Envelope Representation in XML Specification</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="FR">Document
+  number</span></b></p>
+  </td>
+  <td>
+  <p class="Normalparagraph"><span lang="FR">SC00085J</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="FR">Document
+  source</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="FR">FIPA TC Agent
+  Management</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Document
+  status</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">Standard</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Date
+  of this status</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">2002/12/03</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Supersedes</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="MsoNormal" align="left"><span lang="EN-GB">None</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Contact</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="MsoNormal" align="left"><span lang="EN-GB">fab@fipa.org</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Change
+  history</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="MsoNormal" align="left"><span lang="EN-GB">See <i>Informative
+  Annex C — ChangeLog</i></span></p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="Standardparagraph" align="left"><span lang="EN-GB">©
+1996-2002 Foundation for Intelligent Physical Agents <br>
+http://www.fipa.org/<i><br>
+Geneva, Switzerland      </i></span></p>
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="Standardparagraph" align="center"><b><span lang="EN-GB">Notice</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="Standardparagraph"><span lang="EN-GB">Use of the technologies described
+  in this specification may infringe patents, copyrights or other intellectual
+  property rights of FIPA Members and non-members. Nothing in this
+  specification should be construed as granting permission to use any of the
+  technologies described. Anyone planning to make use of technology covered by
+  the intellectual property rights of others should first obtain permission
+  from the holder(s) of the rights. FIPA strongly encourages anyone
+  implementing any part of this specification to determine first whether
+  part(s) sought to be implemented are covered by the intellectual property of
+  others, and, if so, to obtain appropriate licenses or other permission from
+  the holder(s) of such intellectual property prior to implementation. This
+  specification is subject to change without notice. Neither FIPA nor any of
+  its Members accept any responsibility whatsoever for damages or liability,
+  direct or consequential, which may result from the use of this specification.</span></p>
+  </td>
+ </tr>
+</table>
+
+<p class="zzContents"><span lang="EN-GB">Foreword</span></p>
+
+<p class="Standardparagraph"><span lang="EN-GB">The Foundation for Intelligent
+Physical Agents (FIPA) is an international organisation that is dedicated to
+promoting the industry of intelligent agents by openly developing
+specifications supporting interoperability among agents and agent-based
+applications. This occurs through open collaboration among its member
+organisations, which are companies and universities that are active in the
+field of agents. FIPA makes the results of its activities available to all
+interested parties and intends to contribute its results to the appropriate
+formal standards bodies where appropriate. </span></p>
+
+<p class="Standardparagraph"><span lang="EN-GB">The members of FIPA are individually
+and collectively committed to open competition in the development of
+agent-based applications, services and equipment. Membership in FIPA is open to
+any corporation and individual firm, partnership, governmental body or
+international organisation without restriction. In particular, members are not
+bound to implement or use specific agent-based standards, recommendations and
+FIPA specifications by virtue of their participation in FIPA. </span></p>
+
+<p class="Standardparagraph"><span lang="EN-GB">The FIPA specifications are
+developed through direct involvement of the FIPA membership. The status of a
+specification can be either Preliminary, Experimental, Standard, Deprecated or
+Obsolete.<i> </i>More detail about the process of specification may be found in
+the FIPA Document Policy [f-out-00000] and the FIPA Specifications Policy
+[f-out-00003]. A complete overview of the FIPA specifications and their current
+status may be found on the FIPA Web site.</span></p>
+
+<p class="Standardparagraph"><span lang="EN-GB">FIPA is a non-profit association
+registered in Geneva, Switzerland. As of June 2002, the 56 members of FIPA
+represented many<i> </i>countries worldwide. Further information about FIPA as
+an organisation, membership information, FIPA specifications and upcoming
+meetings may be found on the FIPA Web site at http://www.fipa.org/.</span></p>
+
+<p class="zzContents"><span lang="EN-GB">Contents</span><a name="_Ref449499969"></a></p>
+
+<p class="MsoToc1"><a href="#_Toc26671007"><span lang="EN-GB">1</span><span>     </span><span lang="EN-GB">Scope</span><span lang="EN-GB">. </span><span lang="EN-GB">1</span></a></p>
+
+<p class="MsoToc1"><a href="#_Toc26671008"><span lang="EN-GB">2</span><span>     </span><span lang="EN-GB">XML Envelope Representation</span><span lang="EN-GB">. </span><span lang="EN-GB">2</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26671009"><span lang="EN-GB">2.1</span><span>      </span><span lang="EN-GB">Component Name</span><span lang="EN-GB">. </span><span lang="EN-GB">2</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26671010"><span lang="EN-GB">2.2</span><span>      </span><span lang="EN-GB">Mime Type</span><span lang="EN-GB">. </span><span lang="EN-GB">2</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26671011"><span lang="EN-GB">2.3</span><span>      </span><span lang="EN-GB">Syntax</span><span lang="EN-GB">. </span><span lang="EN-GB">2</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26671012"><span lang="EN-GB">2.4</span><span>      </span><span lang="EN-GB">Additional Syntax Rules</span><span lang="EN-GB">. </span><span lang="EN-GB">3</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26671013"><span lang="EN-GB">2.5</span><span>      </span><span lang="EN-GB">Representation of Time</span><span lang="EN-GB">. </span><span lang="EN-GB">4</span></a></p>
+
+<p class="MsoToc1"><a href="#_Toc26671014"><span lang="EN-GB">3</span><span>     </span><span lang="EN-GB">References</span><span lang="EN-GB">. </span><span lang="EN-GB">5</span></a></p>
+
+<p class="MsoToc1"><a href="#_Toc26671015"><span lang="EN-GB">4</span><span>     </span><span lang="EN-GB">Informative Annex A — Examples</span><span lang="EN-GB">. </span><span lang="EN-GB">6</span></a></p>
+
+<p class="MsoToc1"><a href="#_Toc26671016"><span lang="EN-GB">5</span><span>     </span><span lang="EN-GB">Informative Annex B — Notes</span><span lang="EN-GB">. </span><span lang="EN-GB">10</span></a></p>
+
+<p class="MsoToc1"><a href="#_Toc26671017"><span lang="EN-GB">6</span><span>     </span><span lang="EN-GB">Informative Annex C —
+ChangeLog</span><span lang="EN-GB">. </span><span lang="EN-GB">11</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26671018"><span lang="EN-GB">6.1</span><span>      </span><span lang="EN-GB">2002/11/01 - version I by
+TC X2S</span><span lang="EN-GB">. </span><span lang="EN-GB">11</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26671019"><span lang="EN-GB">6.2</span><span>      </span><span lang="EN-GB">2002/12/03 - version J by
+FIPA Architecture Board</span><span lang="EN-GB">. </span><span lang="EN-GB">11</span></a></p>
+
+<p class="spacer"></p>
+
+</div>
+
+<span lang="EN-GB"><br>
+</span>
+
+<div class="Section2">
+
+<h1><a name="_Toc26671007"></a><a name="_Toc499016817"></a><a name="_Ref491043449"></a><a name="_Toc483906977"></a><a name="_Toc483822369"></a><a name="_Toc483822230"></a><a name="_Toc480610779"><span lang="EN-GB">1<span>        
+</span></span><span lang="EN-GB">Scope</span></a></h1>
+
+<p class="MsoNormal"><span lang="EN-GB">This document deals
+with message transportation between inter-operating agents and also forms part
+of the FIPA Agent Management Specification [FIPA00023]. It contains
+specifications for:</span></p>
+
+<p class="spacer"><i><span lang="EN-GB"> </span></i></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">Syntactic representations of
+a message envelope in XML form (see [W3Cxml]).</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<b><span lang="EN-GB"><br>
+</span></b>
+
+<h1><a name="_Toc26671008"></a><a name="_Toc499016818"></a><a name="_Toc483906978"></a><a name="_Toc483822370"></a><a name="_Toc483822231"></a><a name="_Toc480610780"><span lang="EN-GB">2<span>        
+</span></span><span lang="EN-GB">XML Envelope Representation</span></a><span lang="EN-GB"> </span></h1>
+
+<p class="MsoNormal"><span lang="EN-GB">This section gives the concrete syntax for
+the message envelope specification that must be used to transport messages over
+a Message Transport Protocol (MTP - see [FIPA00067]). This concrete syntax is
+designed to complement [FIPA00071] and [FIPA00084].</span></p>
+
+<p class="spacer"><i><span lang="EN-GB"> </span></i></p>
+
+<h2><a name="_Toc26671009"></a><a name="_Toc499016819"></a><a name="_Toc483906979"></a><a name="_Toc483822371"></a><a name="_Toc483822232"></a><a name="_Toc480610781"></a><a name="_Toc480609944"></a><a name="_Toc480609272"><span lang="EN-GB">2.1<span>       
+</span></span><span lang="EN-GB">Component Name</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">The name assigned to
+this component is: </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">fipa.mts.env.rep.xml.std</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<h2><a name="_Ref486068350"></a><a name="_Toc26671010"></a><a name="_Toc499016820"><span lang="EN-GB">2.2<span>       
+</span></span><span lang="EN-GB">Mime Type</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">Where required, the
+MIME type (see [RFC2046]) of items generated according to this specification is
+taken to be </span><span lang="EN-GB" class="code">application/xml</span><span lang="EN-GB">. </span><span lang="EN-GB">The </span><span lang="EN-GB" class="code">charset</span><span lang="EN-GB"> encoding
+used in this section must conform to [W3Cxml].</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Toc26671011"></a><a name="_Toc499016821"></a><a name="_Ref491043562"></a><a name="_Ref491043534"></a><a name="_Ref491043504"></a><a name="_Ref491043481"></a><a name="_Ref491043430"></a><a name="_Ref491043412"><span lang="EN-GB">2.3<span>       
+</span></span><span lang="EN-GB">Syntax</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">The following DTD specifies the encoding of
+the abstract FIPA specification as an XML message:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="FR" class="code">&lt;!--</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="FR" class="code">Document
+Type: XML DTD</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">Document Purpose: Encoding of FIPA ACL message envelopes (as in
+[FIPA0067]).</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">See http://www.fipa.org</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">Last Revised: 2000-08-16</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">--&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ELEMENT     envelope               ( params+ )&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ELEMENT     params                 ( to?,</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">                                      from?,</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">                                      comments?,</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">                                      acl-representation?,</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">                                      payload-length?,</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">                                      payload-encoding?,</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">                                      date?,</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">                                      encrypted?,</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">                                      intended-receiver?,</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">                                      received?,</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">                                      user-defined* )&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ATTLIST     params                  index CDATA #REQUIRED&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ELEMENT     to                     ( agent-identifier+ )&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ELEMENT     from                   ( agent-identifier )&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ELEMENT     acl-representation     ( #PCDATA )&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ELEMENT     comments               ( #PCDATA )&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ELEMENT     payload-length         ( #PCDATA )&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ELEMENT     payload-encoding       ( #PCDATA )&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ELEMENT     date                   ( #PCDATA )&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ELEMENT     intended-receiver      ( agent-identifier+ )&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ELEMENT     agent-identifier       ( name,</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">                                      addresses?,</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">                                      resolvers?,</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">                                      user-defined* )&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ELEMENT     name                   ( #PCDATA )&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ELEMENT     addresses              ( url+ )&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ELEMENT     url                    ( #PCDATA )&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ELEMENT     resolvers              ( agent-identifier+ )&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ELEMENT     received               ( received-by,</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">                                      received-from?,</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">                                      received-date,</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">                                      received-id?,</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">                                      received-via?,</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">                                      user-defined* )&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ELEMENT     received-by            ( url )&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ELEMENT     received-from          ( url )&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ELEMENT     received-date           EMPTY&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ATTLIST     received-date           value CDATA #IMPLIED&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ELEMENT     received-id             EMPTY&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ATTLIST     received-id             value CDATA #IMPLIED&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ELEMENT     received-via            EMPTY&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ATTLIST     received-via            value CDATA #IMPLIED&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ELEMENT     user-defined           ( #PCDATA )&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;!ATTLIST     user-defined             href CDATA #IMPLIED&gt;</span></span></p>
+
+<p class="spacer"><span lang="EN-AU" class="code"> </span></p>
+
+<h2><a name="_Toc26671012"></a><a name="_Toc499016822"></a><a name="_Toc483906982"><span lang="EN-GB">2.4<span>       
+</span></span><span lang="EN-GB">Additional Syntax Rules</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">The following additional rules not
+specified in the DTD also apply:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">1.<span>      
+</span></span><span lang="EN-GB">[FIPA00067] requires that all changes made to a
+message envelope by one message processing step (for example, handling of the
+message by a single ACC) be attributable to the message processor that made the
+changes. This is achieved in the XML envelope by grouping all changes made by
+one message processor (ACC) at one point in time into a single </span><span lang="EN-GB" class="code">PARAMS</span><span lang="EN-GB"> element.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">2.<span>      
+</span></span><span lang="EN-GB">There is no need to add envelope parameter
+values to a new </span><span lang="EN-GB" class="code">PARAMS</span><span lang="EN-GB"> element if the values of these parameters is not being updated.
+Only parameters whose value is being changed need be included. The meaning of a
+</span><span lang="EN-GB" class="code">PARAMS</span><span lang="EN-GB"> statement containing two elements defining new values for the same
+envelope parameter is undefined.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">3.<span>      
+</span></span><span lang="EN-GB">This specification permits multiple occurrences
+of unique message envelope-level parameters (</span><span lang="EN-GB" class="code">to</span><span lang="EN-GB">, </span><span lang="EN-GB" class="code">from</span><span lang="EN-GB">, </span><span lang="EN-GB" class="code">intended-receiver</span><span lang="EN-GB">, </span><span lang="EN-GB" class="code">date</span><span lang="EN-GB">, </span><span lang="EN-GB" class="code">acl-representation</span><span lang="EN-GB">, </span><span lang="EN-GB" class="code">payload-length</span><span lang="EN-GB">, </span><span lang="EN-GB" class="code">received</span><span lang="EN-GB"> </span><span lang="EN-GB" class="code">transport-behaviour</span><span lang="EN-GB">, etc.) in order to handle field value overwriting as specified in
+[FIPA00067]. To help obtain the latest (and currently valid) value of any
+parameter, the </span><span lang="EN-GB" class="code">INDEX</span><span lang="EN-GB"> attribute of the </span><span lang="EN-GB" class="code">PARAMS</span><span lang="EN-GB"> element is used to establish an order of the different occurrences
+of elements (and hence envelope parameters). The first and oldest occurrence of
+the element will have an </span><span lang="EN-GB" class="code">INDEX</span><span lang="EN-GB"> value of 1, the next value of the field will have </span><span lang="EN-GB" class="code">INDEX</span><span lang="EN-GB"> value of 2
+and so on. </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">4.<span>      
+</span></span><span lang="EN-GB">When adding a new </span><span lang="EN-GB" class="code">PARAMS</span><span lang="EN-GB"> element, the </span><span lang="EN-GB" class="code">INDEX</span><span lang="EN-GB"> attribute
+will have a value with 1 higher than the largest existing </span><span lang="EN-GB" class="code">INDEX</span><span lang="EN-GB"> of any </span><span lang="EN-GB" class="code">PARAMS</span><span lang="EN-GB"> element
+currently in the envelope. The first </span><span lang="EN-GB" class="code">PARAMS</span><span lang="EN-GB"> element will have the </span><span lang="EN-GB" class="code">INDEX</span><span lang="EN-GB"> value of
+1.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">5.<span>      
+</span></span><span lang="EN-GB">The current value of any envelope-level field
+will be given by the value of the field as it appears in the newest </span><span lang="EN-GB" class="code">PARAMS</span><span lang="EN-GB"> element
+that contains that field. </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">6.<span>      
+</span></span><span lang="EN-GB">The following pseudo code algorithm may be used
+to obtain the latest values for each of the envelope parameters:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">EnvelopeWithAllFields := new empty Envelope;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">while ((EnvelopeWithAllFields does not contain values for all its
+fields) </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        OR (all PARAMS elements in the sequence have been processed)) {</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code"> // the processor gets the next envelope in the sequence starting with
+the one</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code"> // with the highest index</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code"> tempEnvelope = getNextEnvelope;  </span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code"> foreach field in an envelope {</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">   if ((this field has no value in envelopeWithAllFields) </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">       AND (this field has a value in tempEnvelope))</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">   then copy the value of this field from tempEnvelope to envelopeWithAllFields;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code"> }</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">}</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">EnvelopeWithAllFields </span><span lang="EN-GB">contains now the latest
+values for all its fields set in the envelope.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">7.<span>      
+</span></span><span lang="EN-GB">User-defined fields in the </span><span lang="EN-GB" class="code">params</span><span lang="EN-GB">, </span><span lang="EN-GB" class="code">agent-identifier</span><span lang="EN-GB">
+and </span><span lang="EN-GB" class="code">received</span><span lang="EN-GB"> parameters must be prefixed with “</span><span lang="EN-GB" class="code">X-</span><span lang="EN-GB">”.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<h2><a name="_Toc499016823"></a><a name="_Toc483906983"></a><a name="_Toc483822374"></a><a name="_Toc483822235"></a><a name="_Toc480686176"></a><a name="_Toc480605360"></a><a name="_Ref473967044"></a><a name="_Toc26671013"></a><a name="_Toc23734401"></a><a name="_Toc495289277"><span lang="EN-GB">2.5<span>       
+</span></span><span lang="EN-GB">Representation of Time</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">Time tokens are based on [ISO8601], with
+extension for relative time and millisecond durations. Time expressions may be
+absolute, or relative. Relative times are distinguished by the sign character </span><span lang="EN-GB" class="code">+</span><span lang="EN-GB"> or </span><span lang="EN-GB" class="code">-</span><span lang="EN-GB"> appearing as
+the first character in the token. </span><span lang="EN-GB">If no type designator
+is given, the local time zone is then used. The type designator for UTC is the
+character </span><span lang="EN-GB" class="code">Z</span><span lang="EN-GB">; UTC is preferred to prevent time zone ambiguities. Note that years
+must be encoded in four digits. As an example, 8:30 am on 15th April, 1996
+local time would be encoded as:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">19960415T083000000</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">The same time in UTC would be:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">19960415T083000000Z</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">while one hour, 15 minutes and 35 milliseconds from now would be:</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">               <br>
+</span><span lang="EN-GB" class="code">+00000000T011500035</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<b><span lang="EN-GB"><br>
+</span></b>
+
+<h1><a name="_Toc480610785"></a><a name="_Toc26671014"></a><a name="_Toc499016824"></a><a name="_Toc483906984"></a><a name="_Toc483822375"></a><a name="_Toc483822236"><span lang="EN-GB">3<span>        
+</span></span><span lang="EN-GB">References</span></a></h1>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00023]      </span><span lang="EN-GB">FIPA Agent Management Specification<span>. Foundation
+for Intelligent Physical Agents, 2000. </span></span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00023/ </span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00067]      </span><span lang="EN-GB">FIPA Agent Message Transport Service Specification<span>. Foundation for Intelligent Physical Agents, 2000. </span></span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00067/
+</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00069]      </span><span lang="EN-GB">FIPA ACL Message Representation in Bit-Efficient Encoding
+Specification<span>. Foundation for Intelligent Physical
+Agents, 2000.</span></span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">                        </span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00069/
+</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00070]      </span><span lang="EN-GB">FIPA ACL Message Representation in String Specification. <span>Foundation for Intelligent Physical Agents, 2000.</span></span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">                         </span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00070/
+</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00071]      FIPA ACL Message
+Representation in XML Specification. <span>Foundation for
+Intelligent Physical Agents, 2000.<br>
+</span></span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00071/</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00075]      Agent Message Transport
+Protocol for IIOP. <span>Foundation for Intelligent
+Physical Agents, 2000.<br>
+</span></span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00075/
+</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00084]      FIPA Agent Message
+Transport Protocol for HTTP Specification. Foundation for Intelligent Physical
+Agents, 2000.<br>
+</span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00084/
+</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[ISO8601]         Date Elements and
+Interchange Formats, Information Interchange-Representation of Dates and Times.
+International Standards Organisation, 1998.<br>
+</span><span lang="EN-GB" class="code">http://www.iso.ch/cate/d15903.html</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[RFC2046]         Multipurpose Internet
+Mail Extensions (MIME) Part Two:  Media Types, Freed and Borenstein, November
+1996.</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">                        </span><span lang="EN-GB" class="code">http://www.rfc-editor.org/rfc/rfc2046.txt 
+</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[W3Cxml]          Extensible Mark-up
+Language (XML) 1.0 Specification (Recommendation). World Wide Web Consortium,
+1998.<br>
+</span><span lang="EN-GB" class="code">http://www.w3c.org/TR/REC-xml/</span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB" class="code"> </span></p>
+
+<b><span lang="EN-GB"><br>
+</span></b>
+
+<h1><a name="_Toc26671015"></a><a name="_Toc499016825"></a><a name="_Toc483906985"></a><a name="_Toc483822376"></a><a name="_Toc483822237"><span lang="EN-GB">4<span>        
+</span></span><span lang="EN-GB">Informative Annex A — Example</span></a><span lang="EN-GB">s</span></h1>
+
+<p class="MsoNormal"><span lang="EN-GB">1.<span>      
+</span></span><span lang="EN-GB">Here is a simple example of an envelope
+conforming to the DTD described in Section 2.3:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoPlainText"><span lang="FR" class="code">&lt;?xml version="1.0"?&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="FR" class="code">&lt;envelope&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="FR" class="code">  </span><span lang="EN-AU" class="code">&lt;params
+index="1"&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">    &lt;to&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">      </span><span lang="FR" class="code">&lt;agent-identifier&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="FR" class="code">        &lt;name&gt;receiver@foo.com&lt;/name&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="FR" class="code">        </span><span lang="EN-AU" class="code">&lt;addresses&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">          &lt;url&gt;http://foo.com/acc&lt;/url&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">        &lt;/addresses&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">      &lt;/agent-identifier&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">    &lt;/to&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">    &lt;from&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">      &lt;agent-identifier&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">        &lt;name&gt;sender@bar.com&lt;/name&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">        &lt;addresses&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">          &lt;url&gt;http://bar.com/acc&lt;/url&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">        &lt;/addresses&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">      &lt;/agent-identifier&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">    &lt;/from&gt;</span></p>
+
+<p class="spacer"><span lang="EN-AU" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">    &lt;acl-representation&gt;fipa.acl.rep.xml.std&lt;/acl-representation&gt;</span></p>
+
+<p class="spacer"><span lang="EN-AU" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">    &lt;date&gt;20000508T042651481&lt;/date&gt;</span></p>
+
+<p class="spacer"><span lang="EN-AU" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">    &lt;received &gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">      &lt;received-by
+value="http://foo.com/acc" /&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">      &lt;received-date
+value="20000508T042651481" /&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">      &lt;received-id value="123456789"
+/&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">    &lt;/received&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">  &lt;/params&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">&lt;/envelope&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">2.<span>      
+</span></span><span lang="EN-GB">Here is an example which covers all the aspects
+described in Section 2.3:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoPlainText"><span lang="FR" class="code">&lt;?xml version="1.0"?&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="FR" class="code">&lt;envelope&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="FR" class="code">  </span><span lang="EN-AU" class="code">&lt;params
+index="1"&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">  &lt;to&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">    </span><span lang="FR" class="code">&lt;agent-identifier&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="FR" class="code">      &lt;name&gt;receiver@foo.com&lt;/name&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="FR" class="code">      </span><span lang="EN-AU" class="code">&lt;addresses&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">        &lt;url&gt;http://foo.com/acc&lt;/url&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">      &lt;/addresses&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">      &lt;resolvers&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">        &lt;agent-identifier&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">          &lt;name&gt;resolver@bar.com&lt;/name&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">          &lt;addresses&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">            &lt;url&gt;http://bar.com/acc1&lt;/url&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">            &lt;url&gt;http://://bar.com/acc2&lt;/url&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">            &lt;url&gt;http://bar.com/acc3&lt;/url&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">          &lt;/addresses&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">        &lt;/agent-identifier&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">      &lt;/resolvers&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">    &lt;/agent-identifier&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">  &lt;/to&gt;</span></p>
+
+<p class="spacer"><span lang="EN-AU" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">  &lt;from&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">    </span><span lang="FR" class="code">&lt;agent-identifier&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="FR" class="code">      &lt;name&gt;sender@bar.com&lt;/name&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="FR" class="code">      </span><span lang="EN-AU" class="code">&lt;addresses&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">        &lt;url&gt;http://bar.com/acc&lt;/url&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">      &lt;/addresses&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">      &lt;resolvers&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">        &lt;agent-identifier&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">         
+&lt;name&gt;resolver@foobar.com&lt;/name&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">          &lt;addresses&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">            &lt;url&gt;http://foobar.com/acc1&lt;/url&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">            &lt;url&gt;http://foobar.com/acc2&lt;/url&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">            &lt;url&gt;http://foobar.com/acc3&lt;/url&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">          &lt;/addresses&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">        &lt;/agent-identifier&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">      &lt;/resolvers&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">    &lt;/agent-identifier&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">  &lt;/from&gt;</span></p>
+
+<p class="spacer"><span lang="EN-AU" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">  &lt;comments&gt;No comments!&lt;/comments&gt;</span></p>
+
+<p class="spacer"><span lang="EN-AU" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">  &lt;acl-representation&gt;fipa.acl.rep.xml.std&lt;/acl-representation&gt;</span></p>
+
+<p class="spacer"><span lang="EN-AU" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code"> 
+&lt;payload-encoding&gt;US-ASCII&lt;/payload-encoding&gt;</span></p>
+
+<p class="spacer"><span lang="EN-AU" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">  </span><span lang="FR" class="code">&lt;date&gt;20000508T042651481&lt;/date&gt;</span></p>
+
+<p class="spacer"><span lang="FR" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">  &lt;intended-receiver&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">    &lt;agent-identifier&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">     
+&lt;name&gt;intendedreceiver@foobar.com&lt;/name&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">      &lt;addresses&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">        &lt;url&gt;http://foobar.com/acc1&lt;/url&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">        &lt;url&gt;http://foobar.com/acc2&lt;/url&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">        &lt;url&gt;http://foobar.com/acc3&lt;/url&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">      &lt;/addresses&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">      &lt;resolvers&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">        &lt;agent-identifier&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">         
+&lt;name&gt;resolver@foobar.com&lt;/name&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">          &lt;addresses&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">            &lt;url&gt;http://foobar.com/acc1&lt;/url&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">            &lt;url&gt;http://foobar.com/acc2&lt;/url&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">            &lt;url&gt;http://foobar.com/acc3&lt;/url&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">          &lt;/addresses&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">          &lt;resolvers&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">            &lt;agent-identifier&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">             
+&lt;name&gt;resolver@foobar.com&lt;/name&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">              &lt;addresses&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">                &lt;url&gt;http://foobar.com/acc1&lt;/url&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">                &lt;url&gt;http://foobar.com/acc2&lt;/url&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">                &lt;url&gt;http://foobar.com/acc3&lt;/url&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">              &lt;/addresses&gt;       </span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">            &lt;/agent-identifier&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">          &lt;/resolvers&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">        &lt;/agent-identifier&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">      &lt;/resolvers&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">    &lt;/agent-identifier&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">  &lt;/intended-receiver&gt;</span></p>
+
+<p class="spacer"><span lang="EN-AU" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">  &lt;received&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">    &lt;received-by
+value="http://foo.com/acc" /&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">    &lt;received-from
+value="http://foobar.com/acc" /&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">    &lt;received-date
+value="20000508T042651481" /&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">    &lt;received-id value="123456789"
+/&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">    &lt;received-via
+value="http://bar.com/acc" /&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">  &lt;/received&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">  &lt;/params&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-AU" class="code">&lt;/envelope&gt;</span></p>
+
+<p class="spacer"><span lang="EN-AU" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">3.<span>      
+</span></span><span lang="EN-GB">Here is an example which also includes the MIME
+multipart encapsulation which might be used over HTTP (see [FIPA00084])<i>:</i></span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span class="Code"><span lang="FR" class="code">MIME-Version: 1.0</span></span></p>
+
+<p class="MsoNormal"><span class="Code"><span lang="FR" class="code">Content-Type: multipart-mixed ; </span></span></p>
+
+<p class="MsoNormal"><span class="Code"><span lang="EN-GB" class="code">boundary=”--251D738450A171593A1583EB”</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-GB" class="code"> </span></span></p>
+
+<p class="MsoNormal"><span class="Code"><span lang="EN-GB" class="code">This is not part of the MIME multipart encoded 
+message.</span></span></p>
+
+<p class="MsoNormal"><span class="Code"><span lang="FR" class="code">--251D738450A171593A1583EB </span></span></p>
+
+<p class="MsoNormal"><span class="Code"><span lang="FR" class="code">Content-Type: application/xml</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="FR" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="FR" class="code">&lt;?xml version="1.0"?&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="FR" class="code">&lt;envelope&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="FR" class="code">  </span></span><span class="Code"><span lang="EN-AU" class="code">&lt;params index="1"&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">    &lt;to&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">      </span></span><span class="Code"><span lang="FR" class="code">&lt;agent-identifier&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="FR" class="code">        &lt;name&gt;receiver@foo.com&lt;/name&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="FR" class="code">        </span></span><span class="Code"><span lang="EN-AU" class="code">&lt;addresses&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">          &lt;url&gt;http://foo.com/acc&lt;/url&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">        &lt;/addresses&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">      &lt;/agent-identifier&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">    &lt;/to&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">    &lt;from&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">      &lt;agent-identifier&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">       
+&lt;name&gt;sender@bar.com&lt;/name&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">        &lt;addresses&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">          &lt;url&gt;http://bar.com/acc&lt;/url&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">        &lt;/addresses&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">      &lt;/agent-identifier&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">    &lt;/from&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">    &lt;acl-representation&gt;fipa.acl.rep.string.std&lt;/acl-representation&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">   
+&lt;payload-encoding&gt;US-ASCII&lt;/payload-encoding&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">    </span></span><span class="Code"><span lang="FR" class="code">&lt;date&gt;20000508T042651481&lt;/date&gt;</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="FR" class="code"> </span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">    &lt;received &gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">      &lt;received-by
+value="http://foo.com/acc" /&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">      &lt;received-date
+value="20000508T042651481" /&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">      &lt;received-id
+value="123456789" /&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">    &lt;/received&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">  &lt;/params&gt;</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">&lt;/envelope&gt;</span></span><a href="#_ftn1" name="_ftnref1" title=""><span class="MsoFootnoteReference"><span lang="EN-AU"><span class="MsoFootnoteReference"><span lang="EN-AU">[1]</span></span></span></span></a></p>
+
+<p class="MsoPlainText"><a href="#_ftn2" name="_ftnref2" title=""><span class="MsoFootnoteReference"><span lang="EN-AU"><span class="MsoFootnoteReference"><span lang="EN-AU">[2]</span></span></span></span></a></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">--251D738450A171593A1583EB</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">Content-Type: application/text; charset=US-ASCII</span></span></p>
+
+<p class="spacer"><span class="Code"><span lang="EN-AU" class="code"> </span></span></p>
+
+<p class="MsoNormal"><span class="Code"><span lang="EN-GB" class="code">(inform</span></span></p>
+
+<p class="MsoNormal"><span class="Code"><span lang="EN-GB" class="code">  :sender</span></span></p>
+
+<p class="MsoNormal"><span class="Code"><span lang="EN-GB" class="code">    (agent-identifier</span></span></p>
+
+<p class="MsoNormal"><span class="Code"><span lang="EN-GB" class="code">      :name sender@bar.com</span></span></p>
+
+<p class="MsoNormal"><span class="Code"><span lang="EN-GB" class="code">      :addresses (sequence http://bar.com:80/acc))</span></span></p>
+
+<p class="MsoNormal"><span class="Code"><span lang="EN-GB" class="code">  :receiver</span></span></p>
+
+<p class="MsoNormal"><span class="Code"><span lang="EN-GB" class="code">    (set (agent-identifier</span></span></p>
+
+<p class="MsoNormal"><span class="Code"><span lang="EN-GB" class="code">      :name receiver@foo.com</span></span></p>
+
+<p class="MsoNormal"><span class="Code"><span lang="EN-GB" class="code">      :addresses (sequence http://foo.com:80/acc
+))))</span></span></p>
+
+<p class="MsoNormal"><span class="Code"><span lang="EN-GB" class="code">  :content-length 12</span></span></p>
+
+<p class="MsoNormal"><span class="Code"><span lang="EN-GB" class="code">  :reply-with task1-003</span></span></p>
+
+<p class="MsoNormal"><span class="Code"><span lang="EN-GB" class="code">  :language fipa-sl0</span></span></p>
+
+<p class="MsoNormal"><span class="Code"><span lang="EN-GB" class="code">  :ontology planning-ontology-1</span></span></p>
+
+<p class="MsoPlainText" align="left"><span class="Code"><span lang="EN-AU" class="code">  :content “<br>
+    (done task1)”)</span></span></p>
+
+<p class="MsoPlainText"><span class="Code"><span lang="EN-AU" class="code">--251D738450A171593A1583EB—</span></span></p>
+
+<p class="spacer"><span lang="EN-AU" class="code"> </span></p>
+
+<b><span lang="EN-GB"><br>
+</span></b>
+
+<h1><a name="_Toc499016826"></a><a name="_Toc26671016"><span lang="EN-GB">5<span>        
+</span></span><span lang="EN-GB">Informative Annex B — Notes</span></a></h1>
+
+<p class="MsoNormal"><span lang="EN-GB">1.<span>      
+</span></span><span lang="EN-GB">Referencing</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">There is no
+specific reference in the FIPA XML envelope reference to the DTD specified in
+the in Section 2.3<i>.</i> This is due to the fact that tests have shown that there is no consistent behaviour of most common parser in handling a DOCTYPE specification. The most inconvenient fact is that even in the case of
+non-validation the parsers are trying to download the DTD from the specified
+URI.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<b><span lang="EN-GB"><br>
+</span></b>
+
+<h1><a name="_Toc26671017"></a><a name="_Toc8530314"></a><a name="_Toc531401521"></a><a name="_Ref531401391"></a><a name="_Ref531401388"></a><a name="_Toc522504001"><span lang="EN-GB">6<span>        
+</span></span><span lang="EN-GB">Informative Annex C — ChangeLog</span></a></h1>
+
+<h2><a name="_Toc26671018"></a><a name="_Toc8530315"></a><a name="_Toc531401523"><span lang="EN-GB">6.1<span>       
+</span></span><span lang="EN-GB">2002/11/01 - version I by </span></a><span lang="EN-GB">TC X2S</span></h2>
+
+<p class="MsoNormal">Entire document:              Removed
+all <span class="code">:</span> from parameter names</p>
+
+<p class="MsoNormal">Entire document:              Corrected
+examples</p>
+
+<p class="MsoNormal"><b>Entire
+document:            Removed all references to the encrypted parameter</b></p>
+
+<p class="MsoNormal"><b>Page 2,
+line 90:               Extended </b><b><span class="code">params</span></b><b>
+definition to allow user-defined fields</b></p>
+
+<p class="MsoNormal"><b>Page 3,
+line 115:             Extended </b><b><span class="code">agent-identifier</span></b><b>
+definition to allow user-defined fields</b></p>
+
+<p class="MsoNormal"><b>Page 3,
+line 130:             Extended </b><b><span class="code">received</span></b><b>
+definition to allow user-defined fields</b></p>
+
+<p class="MsoNormal"><b>Page 3,
+lines 132-133:     Changed type of </b><b><span class="code">received-by</span></b><b>
+to </b><b><span class="code">url</span></b></p>
+
+<p class="MsoNormal"><b>Page 3,
+lines 135-136:     Changed type of </b><b><span class="code">received-from</span></b><b>
+to </b><b><span class="code">url</span></b></p>
+
+<p class="MsoNormal">Page 4,
+line 190:              Added a rule for prefix string for user-defined fields</p>
+
+<p class="MsoNormal"><b>Page 4,
+line 191:             Fixed the definition of relative time</b></p>
+
+<p class="spacer"> </p>
+
+<h2><a name="_Toc26671019"></a><a name="_Toc26669208"><span lang="EN-GB">6.2<span>       
+</span></span><span lang="EN-GB">2002/12/03 - version J by FIPA Architecture
+Board</span></a></h2>
+
+<p class="MsoNormal">Entire
+document:              Promoted to Standard status</p>
+
+<p class="spacer"> </p>
+
+</div>
+
+<div><br>
+
+<hr align="left">
+
+<div id="ftn1">
+
+<p class="MsoFootnoteText"><a href="#_ftnref1" name="_ftn1" title=""><span class="MsoFootnoteReference"><span lang="EN-GB"><span class="MsoFootnoteReference"><span lang="EN-GB">[1]</span></span></span></span></a><span lang="EN-GB"> CRLF at the end of the XML Envelope.</span></p>
+
+</div>
+
+<div id="ftn2">
+
+<p class="MsoFootnoteText"><a href="#_ftnref2" name="_ftn2" title=""><span class="MsoFootnoteReference"><span lang="EN-GB"><span class="MsoFootnoteReference"><span lang="EN-GB">[2]</span></span></span></span></a><span lang="EN-GB"> CRLF included in the boundary delimiter at the beginning.</span></p>
+
+</div>
+
+</div>
+
+</main></body></html>

@@ -1,0 +1,598 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>FIPA ACL Message Representation in XML Specification · SC00071E</title>
+<style>
+body{margin:0 auto;padding:0 5% 4rem;max-width:54rem;background:#fffef9;color:#112f32;
+font:1.06rem/1.56 Georgia,serif;overflow-wrap:anywhere}
+nav{padding:1.1rem 0;border-top:4px solid #06675f;border-bottom:1px solid #b3c7bf;
+margin-bottom:2rem;font:15px/1.7 Arial,sans-serif}nav a{display:inline-block;margin-right:1.2rem}
+a{color:#06675f;text-underline-offset:.18em}a:focus{outline:2px solid #ac451f}
+h1,h2,h3,h4,h5{line-height:1.2;margin-top:1.5em}
+p{margin:.5em 0}p:empty{margin:0}img{height:auto;max-width:100%}
+table{display:block;overflow-x:auto;border-collapse:collapse;font: .96rem/1.45 Arial,sans-serif;
+margin:1.3rem 0}td{padding:.32em .6em;border:1px solid #bccbc7;vertical-align:top}
+td p{margin:.2em 0}.code,.CODE0,.Code,.pre,.Preformatted,.Typewriter,.MsoPlainText,.example,.source{
+font: .91rem/1.55 'Liberation Mono',monospace;white-space:pre-wrap;tab-size:4}
+.MsoToc2{padding-left:1em}.MsoToc3{padding-left:2em}.MsoCaption,.Figuretitle{font-style:italic}
+.MsoFootnoteReference{vertical-align:super;font-size:.78em}.MsoFootnoteText{font-size:.92em}
+@media print{nav{border:none}nav a{display:none}body{font-size:10pt;padding:0}table{display:table;
+max-width:100%;font-size:9pt}tr,img{break-inside:avoid}h1,h2,h3{break-after:avoid}}
+ .spacer{display:none}</style></head><body>
+<nav aria-label="Archive"><strong>FIPA Archive · Independent reading copy · SC00071E</strong><br>
+<a href="../../index.html">Catalogue</a><a href="index.html">Edition details</a><a href="SC00071E.pdf">Original PDF</a><a href="../../about/index.html#rights">Rights and corrections</a><br>
+Reformatted from the archived HTML. Verify notation and diagrams against the PDF. Historical addresses may have changed hands.</nav>
+<main><div class="Section1">
+
+<p class="Standardparagraph" align="center"><a name="SK_Preliminary"></a><a name="MLS_Field_MERGEFORMAT"></a><a name="MLS_Field_QUOTE"></a><a name="SKL_Preliminary"></a><a name="IsolibMLS"></a><b><span lang="EN-GB"> </span></b></p>
+
+<p class="Standardparagraph" align="center"><b><span lang="EN-GB">FOUNDATION
+FOR INTELLIGENT PHYSICAL AGENTS</span></b><b><span lang="EN-GB"><a name="_Ref479045812"></a></span></b></p>
+
+<p class="Standardparagraph"><a name="MLS_Field_CHARFORMAT"><span lang="EN-GB"> </span></a></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="Standardparagraph" align="center"><a name="_Toc468339237"></a><a name="_Ref461935548"></a><a name="_Ref461935540"></a><a name="_Ref461701353"></a><a name="_Ref461701311"><span lang="EN-GB">FIPA ACL Message</span></a><span lang="EN-GB"> Representation<br>
+in XML Specification</span></p>
+
+<p class="spacer" align="center"><span lang="EN-GB"> </span></p>
+
+<div align="center">
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Document
+  title</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="Standardparagraph"><span lang="EN-GB">FIPA ACL Message Representation in
+  XML Specification</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Document
+  number</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">SC00071E</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Document
+  source</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="FR">FIPA TC Agent
+  Management</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Document
+  status</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">Standard</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Date
+  of this status</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">2002/12/03</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Supersedes</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="MsoNormal" align="left"><span lang="EN-GB">FIPA00024</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Contact</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="MsoNormal" align="left"><span lang="EN-GB">fab@fipa.org</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Change
+  history</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="MsoNormal" align="left"><span lang="EN-GB">See <i>Informative
+  Annex A — ChangeLog</i></span></p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="Standardparagraph" align="left"><span lang="EN-GB">©
+1996-2002 Foundation for Intelligent Physical Agents <br>
+http://www.fipa.org/<i><br>
+Geneva, Switzerland</i></span></p>
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="Standardparagraph" align="center"><b><span lang="EN-GB">Notice</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="Standardparagraph"><span lang="EN-GB">Use of the technologies described
+  in this specification may infringe patents, copyrights or other intellectual
+  property rights of FIPA Members and non-members. Nothing in this
+  specification should be construed as granting permission to use any of the
+  technologies described. Anyone planning to make use of technology covered by
+  the intellectual property rights of others should first obtain permission from
+  the holder(s) of the rights. FIPA strongly encourages anyone implementing any
+  part of this specification to determine first whether part(s) sought to be
+  implemented are covered by the intellectual property of others, and, if so,
+  to obtain appropriate licenses or other permission from the holder(s) of such
+  intellectual property prior to implementation. This specification is subject
+  to change without notice. Neither FIPA nor any of its Members accept any
+  responsibility whatsoever for damages or liability, direct or consequential,
+  which may result from the use of this specification.</span></p>
+  </td>
+ </tr>
+</table>
+
+<p class="zzContents"><span lang="EN-GB">Foreword</span></p>
+
+<p class="Standardparagraph"><span lang="EN-GB">The Foundation for Intelligent
+Physical Agents (FIPA) is an international organization that is dedicated to
+promoting the industry of intelligent agents by openly developing
+specifications supporting interoperability among agents and agent-based
+applications. This occurs through open collaboration among its member
+organizations, which are companies and universities that are active in the
+field of agents. FIPA makes the results of its activities available to all
+interested parties and intends to contribute its results to the appropriate
+formal standards bodies where appropriate. </span></p>
+
+<p class="Standardparagraph"><span lang="EN-GB">The members of FIPA are
+individually and collectively committed to open competition in the development
+of agent-based applications, services and equipment. Membership in FIPA is open
+to any corporation and individual firm, partnership, governmental body or
+international organization without restriction. In particular, members are not
+bound to implement or use specific agent-based standards, recommendations and
+FIPA specifications by virtue of their participation in FIPA. </span></p>
+
+<p class="Standardparagraph"><span lang="EN-GB">The FIPA specifications are
+developed through direct involvement of the FIPA membership. The status of a
+specification can be either Preliminary, Experimental, Standard, Deprecated or
+Obsolete.<i> </i>More detail about the process of specification may be found in
+the FIPA Document Policy [f-out-00000] and the FIPA Specifications Policy
+[f-out-00003]. A complete overview of the FIPA specifications and their current
+status may be found on the FIPA Web site.</span></p>
+
+<p class="Standardparagraph"><span lang="EN-GB">FIPA is a non-profit association
+registered in Geneva, Switzerland. As of June 2002, the 56 members of FIPA
+represented many<i> </i>countries worldwide. Further information about FIPA as
+an organization, membership information, FIPA specifications and upcoming
+meetings may be found on the FIPA Web site at http://www.fipa.org/.</span></p>
+
+<p class="zzContents"><span lang="EN-GB">Contents</span></p>
+
+<p class="MsoToc1"><a name="_Ref449499969"></a><a href="#_Toc26670545"><span lang="EN-GB">1</span><span>     </span><span lang="EN-GB">Scope</span><span lang="EN-GB">. </span><span lang="EN-GB">1</span></a></p>
+
+<p class="MsoToc1"><a href="#_Toc26670546"><span lang="EN-GB">2</span><span>     </span><span lang="EN-GB">XML ACL Representation</span><span lang="EN-GB">. </span><span lang="EN-GB">2</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26670547"><span lang="EN-GB">2.1</span><span>      </span><span lang="EN-GB">Component Name</span><span lang="EN-GB">. </span><span lang="EN-GB">2</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26670548"><span lang="EN-GB">2.2</span><span>      </span><span lang="EN-GB">Syntax</span><span lang="EN-GB">. </span><span lang="EN-GB">2</span></a></p>
+
+<p class="MsoToc1"><a href="#_Toc26670549"><span lang="EN-GB">3</span><span>     </span><span lang="EN-GB">References</span><span lang="EN-GB">. </span><span lang="EN-GB">5</span></a></p>
+
+<p class="MsoToc1"><a href="#_Toc26670550"><span lang="EN-GB">4</span><span>     </span><span lang="EN-GB">Informative Annex A —
+ChangeLog</span><span lang="EN-GB">. </span><span lang="EN-GB">6</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26670551"><span lang="EN-GB">4.1</span><span>      </span><span lang="EN-GB">2002/11/01 - version D by
+TC X2S</span><span lang="EN-GB">. </span><span lang="EN-GB">6</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26670552"><span lang="EN-GB">4.2</span><span>      </span><span lang="EN-GB">2002/12/03 - version E by
+FIPA Architecture Board</span><span lang="EN-GB">. </span><span lang="EN-GB">6</span></a></p>
+
+<p class="spacer"></p>
+
+</div>
+
+<span lang="EN-GB"><br>
+</span>
+
+<div class="Section2">
+
+<h1><a name="_Toc26670545"></a><a name="_Toc485558607"><span lang="EN-GB">1<span>        
+</span></span><span lang="EN-GB">Scope</span></a></h1>
+
+<p class="MsoNormal"><span lang="EN-GB">This document deals
+with message transportation between inter-operating agents and also forms part
+of the FIPA Agent Management Specification [FIPA00023]. It contains
+specifications for:</span></p>
+
+<p class="spacer"><i><span lang="EN-GB"> </span></i></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">Syntactic representation of
+ACL in XML form (see [W3Cxml]).</span></p>
+
+<p class="spacer"><i><span lang="EN-GB"> </span></i></p>
+
+<b><span lang="EN-GB"><br>
+</span></b>
+
+<h1><a name="_Toc26670546"></a><a name="_Toc485558608"><span lang="EN-GB">2<span>        
+</span></span><span lang="EN-GB">XML ACL Representation</span></a></h1>
+
+<p class="MsoNormal"><span lang="EN-GB">This document defines the message transport
+syntax for an XML based representation of ACL. It should be noted that some
+grammatical information is expressed in the comments of the DTD. These
+additions are normative aspects of the definition even though they are not
+checked by the XML parser.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Toc26670547"></a><a name="_Toc485558609"></a><a name="_Toc480609944"></a><a name="_Toc480609272"><span lang="EN-GB">2.1<span>       
+</span></span><span lang="EN-GB">Component Name</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">The name assigned to
+this component is:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="Standardparagraph"><span lang="EN-GB" class="code">fipa.acl.rep.xml.std</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Toc26670548"></a><a name="_Toc485558610"><span lang="EN-GB">2.2<span>       
+</span></span><span lang="EN-GB">Syntax</span></a></h2>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!-- </span><span lang="FR" class="code">Document Type: XML DTD</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     Document Purpose: Encoding of FIPA ACL messages in XML</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     (see [FIPA00067]) and http://www.fipa.org/)</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     Last Revised: 2002/05/10 --&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!-- </span><span lang="FR" class="code">Possible FIPA Communicative Acts. </span><span lang="EN-GB" class="code">See [FIPA00037] for a</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     full list of valid performatives. --&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ENTITY    %communicative-acts            "accept-proposal</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| agree</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| cancel</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| cfp</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| confirm</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">                                          | disconfirm</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| failure</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| inform</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| not-understood</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">                                          | propose</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| query-if</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| query-ref</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| refuse</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">                                          | reject-proposal</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| request</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| request-when</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">                                          | request-whenever</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| subscribe</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| inform-if</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">                                          | inform-ref</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| proxy</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| propagate"&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!-- The FIPA message root element, the communicative act is </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     an attribute - see below and the message itself is a list </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     of parameters. The list is unordered. None of the elements </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     should occur more than once except receiver. --&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ENTITY    %msg-param                     "receiver</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| sender</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| content</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| language</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| encoding</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| ontology</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| protocol</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| reply-with</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| in-reply-to</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| reply-by</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| reply-to</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| conversation-id</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">| user-defined"&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ELEMENT   fipa-message                  ( %msg-param; )*&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!-- Attribute for the fipa-message - the communicative act itself and
+</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     the conversation id (which is here so an ID value can be used). --&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ATTLIST   fipa-message                  act ( %communicative-acts; )
+#REQUIRED </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">                                          conversation-id ID #IMPLIED&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ELEMENT   sender                        ( agent-identifier )&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ELEMENT   receiver                      ( agent-identifier+ )&gt; </span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!-- The message content.</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     One can choose to embed the actual content in the message, </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     or alternatively refer to a URI which represents this content. --&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ELEMENT   content                       ( #PCDATA )&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ATTLIST   content                         href CDATA #IMPLIED&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!-- The content language used for the content.</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     The linking attribute href associated with language can be used</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     to refer in an unambiguous way to the (formal) definition of the</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     standard/fipa content language. --&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ELEMENT   language                      ( #PCDATA )&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ATTLIST   language                        href CDATA #IMPLIED&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!-- The encoding used for the content language.</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     The linking attribute href associated with encoding can be used</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     to refer in an unambiguous way to the (formal) definition of the</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     language encoding. --&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ELEMENT   encoding    ( #PCDATA )&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ATTLIST   encoding      href CDATA #IMPLIED&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!-- The ontology used in the content.</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     The linking attribute href associated with ontology can be used</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     to refer in an unambiguous way to the (formal) definition of the</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     ontology. --&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ELEMENT   ontology                      ( #PCDATA )&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ATTLIST   ontology                        href CDATA #IMPLIED&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!-- The protocol element.</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     The linking attribute href associated with protocol can be used</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     to refer in an unambiguous way to the (formal) definition of the</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     protocol. --&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ELEMENT   protocol                      ( #PCDATA )&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ATTLIST   protocol                        href CDATA #IMPLIED&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ELEMENT   reply-with                    ( #PCDATA )&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ATTLIST   reply-with                      href CDATA #IMPLIED&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ELEMENT   in-reply-to                   ( #PCDATA )&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ATTLIST   in-reply-to                     href CDATA #IMPLIED&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ELEMENT   reply-by                        EMPTY&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ATTLIST   reply-by                        time CDATA #REQUIRED</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">  href CDATA
+#IMPLIED&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ELEMENT   reply-to                      ( agent-identifier+ )&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ELEMENT   conversation-id               ( #PCDATA )&gt; </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ATTLIST   conversation-id                 href CDATA #IMPLIED&gt; </span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ELEMENT   agent-identifier              ( name,</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">  addresses?,</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">  resolvers?,</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">  user-defined* )&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ELEMENT   name                            EMPTY&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!-- An id can be used to uniquely identify the name of the agent.</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     The refid attribute can be used to refer to an already defined</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     agent name, avoiding unnecessary repetition. Either the id</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     OR refid should be specified, (both should not be present at the</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">     same time). --&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ATTLIST   name                            id ID #IMPLIED</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">  refid IDREF
+#IMPLIED&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ELEMENT   addresses                     ( url+ )&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ELEMENT   url                             EMPTY&gt;</span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ATTLIST   url                             href CDATA #IMPLIED&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ELEMENT   resolvers                     ( agent-identifier+ )&gt;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoPlainText"><span lang="EN-GB" class="code">&lt;!ELEMENT   user-defined                  ( #PCDATA )&gt;</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB" class="code">&lt;!ATTLIST   user-defined                   
+href CDATA #IMPLIED&gt;</span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<b><span lang="EN-GB"><br>
+</span></b>
+
+<h1><a name="_Toc26670549"></a><a name="_Toc485558611"><span lang="EN-GB">3<span>        
+</span></span><span lang="EN-GB">References</span></a></h1>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00023]      </span><span lang="EN-GB">FIPA Agent Management Specification<span>. Foundation
+for Intelligent Physical Agents, 2000. </span></span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00023/</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00037]      </span><span lang="EN-GB">FIPA Communicative Act Library Specification<span>.
+Foundation for Intelligent Physical Agents, 2000. </span></span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00037/</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00067]      </span><span lang="EN-GB">FIPA Agent Message Transport Service Specification<span>. Foundation for Intelligent Physical Agents, 2000. </span></span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00067/</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[W3Cxml]          Extensible Mark-up
+Language (XML) 1.0 Recommendation. World Wide Web Consortium, 1998.<br>
+</span><span lang="EN-GB" class="code">http://www.w3c.org/TR/REC-xml</span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<b><span lang="EN-GB"><br>
+</span></b>
+
+<h1><a name="_Toc26670550"></a><a name="_Toc531401521"></a><a name="_Ref531401391"></a><a name="_Ref531401388"></a><a name="_Toc522504001"><span lang="EN-GB">4<span>        
+</span></span><span lang="EN-GB">Informative Annex A — ChangeLog</span></a></h1>
+
+<h2><a name="_Toc26670551"></a><a name="_Toc531401523"><span lang="EN-GB">4.1<span>       
+</span></span><span lang="EN-GB">2002/11/01 - version D by </span></a><span lang="EN-GB">TC X2S</span></h2>
+
+<p class="MsoNormal">Page 2,
+line 63:                Improved readability of the XML</p>
+
+<p class="MsoNormal"><b>Page 2,
+line 86</b>:               <b>Extended the </b><b><span class="code">msg-params</span></b><b> definition to allow user-defined fields</b></p>
+
+<p class="MsoNormal"><b>Page 2,
+line 104:             Changed the cardinality of </b><b><span class="code">receiver</span></b><b> definition to one or more (+)</b></p>
+
+<p class="MsoNormal"><b>Page 3,
+line 166:             Changed the cardinality of </b><b><span class="code">reply-to</span></b><b> definition to one or more (+)</b></p>
+
+<p class="spacer"><span lang="FR"> </span></p>
+
+<h2><a name="_Toc26670552"></a><a name="_Toc26669208"><span lang="EN-GB">4.2<span>       
+</span></span><span lang="EN-GB">2002/12/03 - version E by FIPA Architecture
+Board</span></a></h2>
+
+<p class="MsoNormal">Entire
+document:              Promoted to Standard status</p>
+
+<p class="spacer"><span lang="FR"> </span></p>
+
+</div>
+
+</main></body></html>

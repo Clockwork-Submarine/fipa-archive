@@ -1,0 +1,781 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>FIPA Agent Message Transport Protocol for IIOP Specification · SC00075G</title>
+<style>
+body{margin:0 auto;padding:0 5% 4rem;max-width:54rem;background:#fffef9;color:#112f32;
+font:1.06rem/1.56 Georgia,serif;overflow-wrap:anywhere}
+nav{padding:1.1rem 0;border-top:4px solid #06675f;border-bottom:1px solid #b3c7bf;
+margin-bottom:2rem;font:15px/1.7 Arial,sans-serif}nav a{display:inline-block;margin-right:1.2rem}
+a{color:#06675f;text-underline-offset:.18em}a:focus{outline:2px solid #ac451f}
+h1,h2,h3,h4,h5{line-height:1.2;margin-top:1.5em}
+p{margin:.5em 0}p:empty{margin:0}img{height:auto;max-width:100%}
+table{display:block;overflow-x:auto;border-collapse:collapse;font: .96rem/1.45 Arial,sans-serif;
+margin:1.3rem 0}td{padding:.32em .6em;border:1px solid #bccbc7;vertical-align:top}
+td p{margin:.2em 0}.code,.CODE0,.Code,.pre,.Preformatted,.Typewriter,.MsoPlainText,.example,.source{
+font: .91rem/1.55 'Liberation Mono',monospace;white-space:pre-wrap;tab-size:4}
+.MsoToc2{padding-left:1em}.MsoToc3{padding-left:2em}.MsoCaption,.Figuretitle{font-style:italic}
+.MsoFootnoteReference{vertical-align:super;font-size:.78em}.MsoFootnoteText{font-size:.92em}
+@media print{nav{border:none}nav a{display:none}body{font-size:10pt;padding:0}table{display:table;
+max-width:100%;font-size:9pt}tr,img{break-inside:avoid}h1,h2,h3{break-after:avoid}}
+ .spacer{display:none}</style></head><body>
+<nav aria-label="Archive"><strong>FIPA Archive · Independent reading copy · SC00075G</strong><br>
+<a href="../../index.html">Catalogue</a><a href="index.html">Edition details</a><a href="SC00075G.pdf">Original PDF</a><a href="../../about/index.html#rights">Rights and corrections</a><br>
+Reformatted from the archived HTML. Verify notation and diagrams against the PDF. Historical addresses may have changed hands.</nav>
+<main><div class="Section1">
+
+<p class="Standardparagraph" align="center"><a name="SK_Preliminary"></a><a name="MLS_Field_MERGEFORMAT"></a><a name="MLS_Field_QUOTE"></a><a name="SKL_Preliminary"></a><a name="IsolibMLS"></a><b><span lang="EN-GB"> </span></b></p>
+
+<p class="Standardparagraph" align="center"><b><span lang="EN-GB">FOUNDATION
+FOR INTELLIGENT PHYSICAL AGENTS</span></b><b><span lang="EN-GB"><a name="_Ref479045812"></a></span></b></p>
+
+<p class="Standardparagraph"><a name="MLS_Field_CHARFORMAT"><span lang="EN-GB"> </span></a></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="Standardparagraph" align="center"><span lang="EN-GB">FIPA Agent Message Transport Protocol<br>
+for IIOP Specification</span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<div align="center">
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Document
+  title</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="MsoNormal"><span lang="EN-GB">FIPA Agent Message Transport Protocol for
+  IIOP Specification</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Document
+  number</span></b></p>
+  </td>
+  <td>
+  <p class="Normalparagraph"><span lang="EN-GB">SC00075G</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Document
+  source</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">FIPA TC
+  Agent Management</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Document
+  status</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">Standard</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Date
+  of this status</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">2002/12/03</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Supersedes</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="MsoNormal" align="left"><span lang="EN-GB">FIPA00024</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Contact</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="MsoNormal" align="left"><span lang="EN-GB">fab@fipa.org</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Change
+  history</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="MsoNormal" align="left"><span lang="EN-GB">See <i>Informative
+  Annex B — ChangeLog</i></span></p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="Standardparagraph" align="left"><span lang="EN-GB">©
+1996-2002 Foundation for Intelligent Physical Agents <br>
+http://www.fipa.org/<i><br>
+Geneva, Switzerland</i></span></p>
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="Standardparagraph" align="center"><b><span lang="EN-GB">Notice</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="Standardparagraph"><span lang="EN-GB">Use of the technologies described
+  in this specification may infringe patents, copyrights or other intellectual
+  property rights of FIPA Members and non-members. Nothing in this
+  specification should be construed as granting permission to use any of the
+  technologies described. Anyone planning to make use of technology covered by the
+  intellectual property rights of others should first obtain permission from
+  the holder(s) of the rights. FIPA strongly encourages anyone implementing any
+  part of this specification to determine first whether part(s) sought to be
+  implemented are covered by the intellectual property of others, and, if so,
+  to obtain appropriate licenses or other permission from the holder(s) of such
+  intellectual property prior to implementation. This specification is subject
+  to change without notice. Neither FIPA nor any of its Members accept any
+  responsibility whatsoever for damages or liability, direct or consequential,
+  which may result from the use of this specification.</span></p>
+  </td>
+ </tr>
+</table>
+
+<p class="zzContents"><span lang="EN-GB">Foreword</span></p>
+
+<p class="Standardparagraph"><span lang="EN-GB">The Foundation for Intelligent
+Physical Agents (FIPA) is an international organization that is dedicated to
+promoting the industry of intelligent agents by openly developing
+specifications supporting interoperability among agents and agent-based
+applications. This occurs through open collaboration among its member
+organizations, which are companies and universities that are active in the
+field of agents. FIPA makes the results of its activities available to all
+interested parties and intends to contribute its results to the appropriate
+formal standards bodies where appropriate. </span></p>
+
+<p class="Standardparagraph"><span lang="EN-GB">The members of FIPA are
+individually and collectively committed to open competition in the development
+of agent-based applications, services and equipment. Membership in FIPA is open
+to any corporation and individual firm, partnership, governmental body or
+international organization without restriction. In particular, members are not
+bound to implement or use specific agent-based standards, recommendations and
+FIPA specifications by virtue of their participation in FIPA. </span></p>
+
+<p class="Standardparagraph"><span lang="EN-GB">The FIPA specifications are
+developed through direct involvement of the FIPA membership. The status of a
+specification can be either Preliminary, Experimental, Standard, Deprecated or
+Obsolete.<i> </i>More detail about the process of specification may be found in
+the FIPA Document Policy [f-out-00000] and the FIPA Specifications Policy
+[f-out-00003]. A complete overview of the FIPA specifications and their current
+status may be found on the FIPA Web site.</span></p>
+
+<p class="Standardparagraph"><span lang="EN-GB">FIPA is a non-profit association
+registered in Geneva, Switzerland. As of June 2002, the 56 members of FIPA
+represented many<i> </i>countries worldwide. Further information about FIPA as
+an organization, membership information, FIPA specifications and upcoming
+meetings may be found on the FIPA Web site at http://www.fipa.org/.</span></p>
+
+<p class="zzContents"><span lang="EN-GB">Contents</span></p>
+
+<p class="MsoToc1"><a name="_Ref449499969"></a><a href="#_Toc26670623"><span lang="EN-GB">1</span><span>     </span><span lang="EN-GB">Scope</span><span lang="EN-GB">. </span><span lang="EN-GB">1</span></a></p>
+
+<p class="MsoToc1"><a href="#_Toc26670624"><span lang="EN-GB">2</span><span>     </span><span lang="EN-GB">Message Transport Protocol
+for IIOP</span><span lang="EN-GB">. </span><span lang="EN-GB">2</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26670625"><span lang="EN-GB">2.1</span><span>      </span><span lang="EN-GB">Component Name</span><span lang="EN-GB">. </span><span lang="EN-GB">2</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26670626"><span lang="EN-GB">2.2</span><span>      </span><span lang="EN-GB">Interface Definition</span><span lang="EN-GB">. </span><span lang="EN-GB">2</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26670627"><span lang="EN-GB">2.3</span><span>      </span><span lang="EN-GB">ACC Processing of IDL
+Envelope</span><span lang="EN-GB">. </span><span lang="EN-GB">2</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26670628"><span lang="EN-GB">2.4</span><span>      </span><span lang="EN-GB">Concrete Message Envelope
+Syntax</span><span lang="EN-GB">. </span><span lang="EN-GB">3</span></a></p>
+
+<p class="MsoToc1"><a href="#_Toc26670629"><span lang="EN-GB">3</span><span>     </span><span lang="EN-GB">References</span><span lang="EN-GB">. </span><span lang="EN-GB">5</span></a></p>
+
+<p class="MsoToc1"><a href="#_Toc26670630"><span lang="EN-GB">4</span><span>     </span>Informative Annex A<span lang="EN-GB"> — URL
+Schemes for IIOP Addresses</span><span lang="EN-GB">. </span><span lang="EN-GB">6</span></a></p>
+
+<p class="MsoToc1"><a href="#_Toc26670631"><span lang="EN-GB">5</span><span>     </span><span lang="EN-GB">Informative Annex B —
+ChangeLog</span><span lang="EN-GB">. </span><span lang="EN-GB">7</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26670632"><span lang="EN-GB">5.1</span><span>      </span><span lang="EN-GB">2002/11/01 - version F by
+TC X2S</span><span lang="EN-GB">. </span><span lang="EN-GB">7</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26670633"><span lang="EN-GB">5.2</span><span>      </span><span lang="EN-GB">2002/12/03 - version G by
+FIPA Architecture Board</span><span lang="EN-GB">. </span><span lang="EN-GB">7</span></a></p>
+
+<p class="spacer"></p>
+
+</div>
+
+<span lang="EN-GB"><br>
+</span>
+
+<div class="Section2">
+
+<h1><a name="_Toc26670623"></a><a name="_Toc493403122"><span lang="EN-GB">1<span>        
+</span></span><span lang="EN-GB">Scope</span></a></h1>
+
+<p class="MsoNormal"><span lang="EN-GB">This document deals
+with message transportation between inter-operating agents and also forms part
+of the FIPA Agent Management Specification [FIPA00023]. It contains
+specifications for:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">The transport of messages between agents using
+the Internet Inter-Orb Protocol (IIOP - see [OMGiiop]).</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<b><span lang="EN-GB"><br>
+</span></b>
+
+<h1><a name="_Toc480605362"></a><a name="_Ref456499681"></a><a name="_Ref456499121"></a><a name="_Toc26670624"></a><a name="_Toc493403123"><span lang="EN-GB">2<span>        
+</span></span><span lang="EN-GB">Message Transport Protocol for IIOP</span></a></h1>
+
+<p class="MsoNormal"><span lang="EN-GB">This MTP is based on the transfer of an OMG
+IDL structure containing the message envelope and an octet sequence
+representing the ACL message body. The envelope and the message body are
+transferred together within a single IIOP one-way invocation [OMGiiop].</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">Once the request has been received, the
+message envelope is used by the ACC to obtain the instructions and information
+needed to correctly handle the message body<span>.</span></span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Toc26670625"></a><a name="_Toc493403124"><span lang="EN-GB">2.1<span>       
+</span></span><span lang="EN-GB">Component Name</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">The name assigned to
+this component is:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">fipa.mts.mtp.iiop.std</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Toc26670626"></a><a name="_Toc493403125"></a><a name="_Toc480605363"></a><a name="_Ref456499969"><span lang="EN-GB">2.2<span>       
+</span></span><span lang="EN-GB">Interface Definition</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">The following IDL specifies the message
+transport interface. This interface contains a single operation </span><span lang="EN-GB" class="code">message()</span><span lang="EN-GB"> that
+requires a single argument. This argument has two attributes: a sequence of </span><span lang="EN-GB" class="code">Envelope</span><span lang="EN-GB">
+structures holding the message envelope and the payload, that is a sequence of
+octets containing the ACL message body.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">module FIPA {</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  typedef
+sequence&lt;Envelope&gt; Envelopes;</span></p>
+
+<p class="MsoHeader"><span lang="EN-GB" class="code">  typedef
+sequence&lt;octet&gt; Payload;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  struct FipaMessage
+{</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    Envelopes messageEnvelopes;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    Payload   messageBody;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  };</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  interface MTS
+{</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    oneway void
+message(in FipaMessage aFipaMessage);</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  };</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">};</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<h2><a name="_Toc480605366"></a><a name="_Toc26670627"></a><a name="_Toc493403126"><span lang="EN-GB">2.3<span>       
+</span></span><span lang="EN-GB">ACC Processing of IDL Envelope</span></a><span lang="EN-GB">  </span></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">According to [FIPA00067], a FIPA compliant
+ACC is not allowed to modify any element of the envelope that it receives. It
+is however allowed to update a value in one of the envelope parameters by
+adding a new </span><span lang="EN-GB" class="code">Envelope</span><span lang="EN-GB"> element at the end of the </span><span lang="EN-GB" class="code">messageEnvelope</span><span lang="EN-GB">s sequence. This new element is
+required to have only those parameter values that the ACC wishes to add or
+update plus a new </span><span lang="EN-GB" class="code">ReceivedObject</span><span lang="EN-GB"> element as mandated in [FIPA00067].</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">As a consequence, an ACC that receives a
+message must implement the procedure described in the following pseudo-code.
+The procedure recomposes the full envelope structure with its latest values for
+each parameter. The procedure simply shows that the ACC starts from the last
+envelope in the sequence and continues until it has all the required values for
+each parameter of the envelope.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">EnvelopeWithAllFields
+:= new empty Envelope;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">while ((EnvelopeWithAllFields
+does not contain values for all its fields) </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        OR (all
+Envelopes in the sequence have been processed)) {</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  // the ACC
+gets the next envelope in the sequence starting from the end</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  tempEnvelope
+= getNextEnvelope;  </span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">foreach field in an envelope {</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    if ((this
+field has no value in envelopeWithAllFields) </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">        AND
+(this field has a value in tempEnvelope))</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">   then copy
+the value of this field from tempEnvelope to envelopeWithAllFields</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  }</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">}</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">EnvelopeWithAllFields</span><span lang="EN-GB"> now contains the latest values for all its fields.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">For example:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Envelope(0):</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  to = tizio</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  from = caio</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  aclRepresentation
+= XML</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  received = …</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code">  </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Envelope (1):</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  from = caio@molfetta.it</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  received = …</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Envelope (2):</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  intended-receiver
+= tizio@villardora.it</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  received = …</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">EnvelopeWithAllFields:</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code"> to = tizio                               
+(from envelope 0)</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code"> from = caio@molfetta.it                  
+(from envelope 1)</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code"> intended-receiver
+= tizio@villardora.it   (from envelope 2)</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code"> date = 25 May
+2000                        (from envelope 0)</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<h2><a name="_Toc26670628"></a><a name="_Toc493403127"><span lang="EN-GB">2.4<span>       
+</span></span><span lang="EN-GB">Concrete Message Envelope Syntax</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">The abstract envelope syntax from
+[FIPA00067] maps into a set of OMG IDL structured types, all of which are
+enclosed within the FIPA module.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">The following standard convention applies
+for the identification of optional parameters: an empty string and an empty
+sequence identify the non-presence of a parameter. In the case of the </span><span lang="EN-GB" class="code">payload-length</span><span lang="EN-GB">
+parameter (which is a number) any negative value can be used to identify the
+non-presence of the parameter. </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">The complete IDL definition is:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">module FIPA {</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  // No need
+for an URL struct, since it's only put in the</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  // message
+envelope for informational purposes.</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  typedef
+string URL;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code">  </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  // this
+generic type is used to represent user-defined, non FIPA-defined,</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  // properties
+that are added to the message envelope in the form of a</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  // keyword
+and value pair.</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  struct
+Property {</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    string
+keyword;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    any value;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  };</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  struct AgentID
+{  // Agent Identifier</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    string
+name;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    sequence&lt;URL&gt;     
+addresses;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    sequence&lt;AgentID&gt; 
+resolvers;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    sequence&lt;Property&gt;
+userDefinedProperties;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  };</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  typedef
+sequence&lt;AgentID&gt; AgentIDs;  // sequence of Agent Identifiers</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  // IDL struct
+to represent a time stamp. </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  // It is
+based on the ISO8601 format with extension for millisecond durations.</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  // The value
+of the typeDesignator must be a valid </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  // AlphaCharacter,
+i.e. ['a'-'z' , 'A'-'Z'], that identifies the timezone.</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  // ISO8601
+reports the mapping between typeDesignator and timezone.</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  // The typeDesignator
+for UTC is the character 'Z'.</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  // If the
+value of typeDesignator is not an AlphaCharacter, it defaults</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  // to the
+local timezone.</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  struct DateTime
+{</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    short
+year;           // year (e.g. 2000)</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    short
+month;          // between 1 and 12</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    short
+day;            // between 1 and 31</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    short
+hour;           // between 0 and 23</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    short
+minutes;        // between 0 and 59</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    short
+seconds;        // between 0 and 59</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    short
+milliseconds;   // between 0 and 999       </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    char  typeDesignator;
+// see comment above</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  };</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  struct ReceivedObject
+{</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    URL by;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    URL from;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    DateTime
+date;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    string id;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    string via;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  };</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  typedef sequence&lt;Property&gt;
+TransportBehaviourType;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  typedef
+sequence&lt;AgentID,1&gt; OptAgentID;       </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  typedef
+sequence&lt;DateTime,1&gt; OptDateTime; </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  typedef
+sequence&lt;TransportBehaviourType,1&gt; OptTransportBehaviourType; </span></p>
+
+<p class="MsoHeader"><span lang="EN-GB" class="code">  typedef
+sequence&lt;ReceivedObject,1&gt; OptReceivedObject;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  struct
+Envelope { </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">     AgentIDs     
+            to; </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">     OptAgentID               
+from; </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">     string                   
+comments; </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">     string                   
+aclRepresentation; </span></p>
+
+<p class="Normalparagraph"><span lang="EN-GB" class="code">     long                     
+payloadLength; </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">     string                   
+payloadEncoding; </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">     OptDateTime              
+date; </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">     AgentIDs                 
+intendedReceiver; </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">     OptReceivedObject        
+received; </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">     OptTransportBehaviourType
+transportBehaviour; </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">     sequence&lt;Property&gt;       
+userDefinedProperties; // user-defined properties</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  };</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  typedef
+sequence&lt;Envelope&gt; Envelopes;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  typedef
+sequence&lt;octet&gt; Payload;</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  struct FipaMessage
+{</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    Envelopes messageEnvelopes;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    Payload   messageBody;</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  }; </span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  interface MTS
+{</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">    oneway void
+message(in FipaMessage aFipaMessage);</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">  };</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">};</span></p>
+
+<p class="spacer" align="left"><i><span lang="EN-GB"> </span></i></p>
+
+<b><span lang="EN-GB"><br>
+</span></b>
+
+<h1><a name="_Toc26670629"></a><a name="_Toc493403128"><span lang="EN-GB">3<span>        
+</span></span><span lang="EN-GB">References</span></a></h1>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00023]      </span><span lang="EN-GB">FIPA Agent Management Specification<span>. Foundation
+for Intelligent Physical Agents, 2000. </span></span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00023/</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00067]      </span><span lang="EN-GB">FIPA Agent Message Transport Service Specification<span>. Foundation for Intelligent Physical Agents, 2000. </span></span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00067/</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[OMGiiop]         OMG </span><span lang="EN-GB">Internet Inter-ORB Protocol Specification, Common Object Request
+Broker Architecture 2.2. Object Management Group<span>,
+1999.</span></span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[OMGint]           ORB
+Interoperability Architecture</span><span lang="EN-GB">, CORBA V2.3. Object
+Management Group<span>, June 1999.</span></span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[OMGnam]        </span>Common
+Object Services Specification, Naming Service: v1.1<span lang="EN-GB">. Object
+Management Group<span>, 00-08-07, 2000.</span></span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<b><span lang="EN-GB"><br>
+</span></b>
+
+<h1><a name="_Toc531401521"></a><a name="_Ref531401391"></a><a name="_Ref531401388"></a><a name="_Toc522504001"></a><a name="_Toc26670630"><span lang="EN-GB">4<span>        
+</span></span>Informative Annex A <span lang="EN-GB">— URL Schemes for IIOP Addresses</span></a></h1>
+
+<p class="MsoNormal"><span lang="EN-GB">Section 3.6 of OMG Naming Service specifications
+[OMGnam] and section 13.6 of OMG ORB Interoperability Architecture [OMGint] </span>describe
+the Uniform Resource Locator (URL) schemes available to represent a CORBA
+object or a CORBA object bound in a Naming Service and that can be used within
+FIPA to represent valid IIOP addresses:</p>
+
+<p class="spacer"> </p>
+
+<p class="MsoNormal"><span>•<span>        
+</span></span><span class="code">IOR</span>.<i>  </i>The string
+form of an IOR <span class="code">(IOR:&lt;hex_octet</span><span class="code">s&gt;)</span> is a valid URL. The scheme name is <b>IOR
+</b>and the text after the <span class="code">:</span> is
+defined in the CORBA 2.3 specification, Section 13.6.6. The IOR URL is robust
+and insulates the client from the encapsulated transport information and object
+key used to reference the object. This URL format is independent of Naming
+Service.</p>
+
+<p class="spacer"><i> </i></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span class="code">corbaloc</span>.<i> </i>It is
+difficult for humans to exchange IORs through non-electronic means because of their
+length and the text encoding of binary information. The <span class="code">corbaloc</span><i> </i>URL scheme provides URLs that are familiar to
+people and similar to ftp or http URLs. The <span class="code">corbaloc</span><i>
+</i>URL is described in the CORBA 2.3 Specification, Section 13.6.6. This URL
+format is independent of the Naming Service.</p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span class="code">corbaname</span><i>. </i>A <span class="code">corbaname</span><i> </i>URL is similar to a <span class="code">corbaloc</span><i> </i>URL. However a <span class="code">corbaname</span><i> </i>URL also contains a stringified
+name that identifies a binding in a naming context. </p>
+
+<p class="spacer"> </p>
+
+<p class="MsoNormal">Refer to the OMG specs for how
+to use a CORBA Naming Resolution Service and for the complete syntax of the
+used URL schemes.</p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<h1><a name="_Toc26670631"></a><a name="_Ref23734667"><span lang="EN-GB">5<span>        
+</span></span><span lang="EN-GB">Informative Annex B — ChangeLog</span></a></h1>
+
+<h2><a name="_Toc26670632"></a><a name="_Toc531401523"><span lang="EN-GB">5.1<span>       
+</span></span><span lang="EN-GB">2002/11/01 - version F by </span></a><span lang="EN-GB">TC X2S</span></h2>
+
+<p class="MsoNormal"><b>Page 3,
+line 146:             Removed </b><b><span class="code">strings</span></b><b>
+type definition </b></p>
+
+<p class="MsoNormal"><b>Page 4,
+line 207:             Removed </b><b><span class="code">encrypted</span></b><b>
+parameter</b></p>
+
+<p class="spacer"><span lang="FR"> </span></p>
+
+<h2><a name="_Toc26670633"></a><a name="_Toc26669208"><span lang="EN-GB">5.2<span>       
+</span></span><span lang="EN-GB">2002/12/03 - version G by FIPA Architecture
+Board</span></a></h2>
+
+<p class="MsoNormal">Entire
+document:              Promoted to Standard status</p>
+
+<p class="spacer"><span lang="FR"> </span></p>
+
+</div>
+
+</main></body></html>

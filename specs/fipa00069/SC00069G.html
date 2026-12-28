@@ -1,0 +1,1280 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>FIPA ACL Message Representation in Bit-Efficient Encoding Specification · SC00069G</title>
+<style>
+body{margin:0 auto;padding:0 5% 4rem;max-width:54rem;background:#fffef9;color:#112f32;
+font:1.06rem/1.56 Georgia,serif;overflow-wrap:anywhere}
+nav{padding:1.1rem 0;border-top:4px solid #06675f;border-bottom:1px solid #b3c7bf;
+margin-bottom:2rem;font:15px/1.7 Arial,sans-serif}nav a{display:inline-block;margin-right:1.2rem}
+a{color:#06675f;text-underline-offset:.18em}a:focus{outline:2px solid #ac451f}
+h1,h2,h3,h4,h5{line-height:1.2;margin-top:1.5em}
+p{margin:.5em 0}p:empty{margin:0}img{height:auto;max-width:100%}
+table{display:block;overflow-x:auto;border-collapse:collapse;font: .96rem/1.45 Arial,sans-serif;
+margin:1.3rem 0}td{padding:.32em .6em;border:1px solid #bccbc7;vertical-align:top}
+td p{margin:.2em 0}.code,.CODE0,.Code,.pre,.Preformatted,.Typewriter,.MsoPlainText,.example,.source{
+font: .91rem/1.55 'Liberation Mono',monospace;white-space:pre-wrap;tab-size:4}
+.MsoToc2{padding-left:1em}.MsoToc3{padding-left:2em}.MsoCaption,.Figuretitle{font-style:italic}
+.MsoFootnoteReference{vertical-align:super;font-size:.78em}.MsoFootnoteText{font-size:.92em}
+@media print{nav{border:none}nav a{display:none}body{font-size:10pt;padding:0}table{display:table;
+max-width:100%;font-size:9pt}tr,img{break-inside:avoid}h1,h2,h3{break-after:avoid}}
+ .spacer{display:none}</style></head><body>
+<nav aria-label="Archive"><strong>FIPA Archive · Independent reading copy · SC00069G</strong><br>
+<a href="../../index.html">Catalogue</a><a href="index.html">Edition details</a><a href="SC00069G.pdf">Original PDF</a><a href="../../about/index.html#rights">Rights and corrections</a><br>
+Reformatted from the archived HTML. Verify notation and diagrams against the PDF. Historical addresses may have changed hands.</nav>
+<main><div class="Section1">
+
+<p class="Standardparagraph" align="center"><a name="SK_Preliminary"></a><a name="MLS_Field_MERGEFORMAT"></a><a name="MLS_Field_QUOTE"></a><a name="SKL_Preliminary"></a><a name="IsolibMLS"></a><b><span lang="EN-GB"> </span></b></p>
+
+<p class="Standardparagraph" align="center"><b><span lang="EN-GB">FOUNDATION
+FOR INTELLIGENT PHYSICAL AGENTS</span></b><b><span lang="EN-GB"><a name="_Ref479045812"></a></span></b></p>
+
+<p class="Standardparagraph"><a name="MLS_Field_CHARFORMAT"><span lang="EN-GB"> </span></a></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="Standardparagraph" align="center"><a name="_Toc468339237"></a><a name="_Ref461935548"></a><a name="_Ref461935540"></a><a name="_Ref461701353"></a><a name="_Ref461701311"><span>FIPA
+ACL Message</span></a><span> Representation in<br>
+Bit-Efficient Encoding Specification</span></p>
+
+<p class="spacer" align="center"><span lang="EN-GB"> </span></p>
+
+<div align="center">
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Document
+  title</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="Standardparagraph" align="left"><span lang="EN-GB">FIPA
+  ACL Message Representation in Bit-Efficient Encoding Specification</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Document
+  number</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="FR">SC00069G</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="FR">Document
+  source</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="FR">FIPA TC Agent
+  Management</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Document
+  status</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">Standard</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Date
+  of this status</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal" align="left"><span lang="EN-GB">2002/12/03</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Supersedes</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="MsoNormal" align="left"><span lang="EN-GB">FIPA00024</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Contact</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="MsoNormal" align="left"><span lang="EN-GB">fab@fipa.org</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal" align="left"><b><span lang="EN-GB">Change
+  history</span></b></p>
+  </td>
+  <td colspan="3">
+  <p class="MsoNormal" align="left"><span lang="EN-GB">See <i>Informative
+  Annex A — ChangeLog</i></span></p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB"> </span></p>
+
+<p class="Standardparagraph" align="left"><span lang="EN-GB">©
+1996-2002 Foundation for Intelligent Physical Agents <br>
+http://www.fipa.org/<i><br>
+Geneva, Switzerland</i></span></p>
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="Standardparagraph" align="center"><b><span lang="EN-GB">Notice</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="Standardparagraph"><span lang="EN-GB">Use of the technologies described
+  in this specification may infringe patents, copyrights or other intellectual
+  property rights of FIPA Members and non-members. Nothing in this
+  specification should be construed as granting permission to use any of the
+  technologies described. Anyone planning to make use of technology covered by
+  the intellectual property rights of others should first obtain permission
+  from the holder(s) of the rights. FIPA strongly encourages anyone
+  implementing any part of this specification to determine first whether
+  part(s) sought to be implemented are covered by the intellectual property of
+  others, and, if so, to obtain appropriate licenses or other permission from
+  the holder(s) of such intellectual property prior to implementation. This
+  specification is subject to change without notice. Neither FIPA nor any of
+  its Members accept any responsibility whatsoever for damages or liability,
+  direct or consequential, which may result from the use of this specification.</span></p>
+  </td>
+ </tr>
+</table>
+
+<p class="zzContents"><span lang="EN-GB">Foreword</span></p>
+
+<p class="Standardparagraph">The Foundation for Intelligent Physical Agents
+(FIPA) is an international organization that is dedicated to promoting the
+industry of intelligent agents by openly developing specifications supporting
+interoperability among agents and agent-based applications. This occurs through
+open collaboration among its member organizations, which are companies and
+universities that are active in the field of agents. FIPA makes the results of
+its activities available to all interested parties and intends to contribute
+its results to the appropriate formal standards bodies where appropriate. </p>
+
+<p class="Standardparagraph">The members of FIPA are individually and
+collectively committed to open competition in the development of agent-based
+applications, services and equipment. Membership in FIPA is open to any
+corporation and individual firm, partnership, governmental body or
+international organization without restriction. In particular, members are not
+bound to implement or use specific agent-based standards, recommendations and
+FIPA specifications by virtue of their participation in FIPA. </p>
+
+<p class="Standardparagraph">The FIPA specifications are developed through direct
+involvement of the FIPA membership. The status of a specification can be either
+Preliminary, Experimental, Standard, Deprecated or Obsolete.<i> </i>More detail
+about the process of specification may be found in the FIPA <span lang="EN-GB">Document
+Policy [f-out-00000] and the FIPA Specifications Policy [f-out-00003]</span>. A
+complete overview of the FIPA specifications and their current status may be
+found on the FIPA Web site.</p>
+
+<p class="Standardparagraph">FIPA is a non-profit association registered in
+Geneva, Switzerland. As of June 2002, the 56 members of FIPA represented many<i>
+</i>countries worldwide. Further information about FIPA as an organization,
+membership information, FIPA specifications and upcoming meetings may be found on
+the FIPA Web site at http://www.fipa.org/.</p>
+
+<p class="zzContents"><span lang="EN-GB">Contents</span></p>
+
+<p class="MsoToc1"><a name="_Ref449499969"></a><a href="#_Toc26669889"><span lang="EN-GB">1</span><span>     </span><span lang="EN-GB">Scope</span><span lang="EN-GB">. </span><span lang="EN-GB">1</span></a></p>
+
+<p class="MsoToc1"><a href="#_Toc26669890"><span lang="EN-GB">2</span><span>     </span><span lang="EN-GB">Bit-Efficient ACL
+Representation</span><span lang="EN-GB">. </span><span lang="EN-GB">2</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26669891"><span lang="EN-GB">2.1</span><span>      </span><span lang="EN-GB">Component Name</span><span lang="EN-GB">. </span><span lang="EN-GB">2</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26669892"><span lang="EN-GB">2.2</span><span>      </span><span lang="EN-GB">Syntax</span><span lang="EN-GB">. </span><span lang="EN-GB">2</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26669893"><span lang="EN-GB">2.3</span><span>      </span><span lang="EN-GB">Using Dynamic Code Tables</span><span lang="EN-GB">. </span><span lang="EN-GB">5</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26669894"><span lang="EN-GB">2.4</span><span>      </span><span lang="EN-GB">Notes on the Grammar Rules</span><span lang="EN-GB">. </span><span lang="EN-GB">7</span></a></p>
+
+<p class="MsoToc1"><a href="#_Toc26669895"><span lang="EN-GB">3</span><span>     </span><span lang="EN-GB">References</span><span lang="EN-GB">. </span><span lang="EN-GB">9</span></a></p>
+
+<p class="MsoToc1"><a href="#_Toc26669896"><span lang="EN-GB">4</span><span>     </span><span lang="EN-GB">Informative Annex A —
+ChangeLog</span><span lang="EN-GB">. </span><span lang="EN-GB">10</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26669897"><span lang="EN-GB">4.1</span><span>      </span><span lang="EN-GB">2002/11/01 - version F by
+TC X2S</span><span lang="EN-GB">. </span><span lang="EN-GB">10</span></a></p>
+
+<p class="MsoToc2"><a href="#_Toc26669898"><span lang="EN-GB">4.2</span><span>      </span><span lang="EN-GB">2002/12/03 - version G by
+FIPA Architecture Board</span><span lang="EN-GB">. </span><span lang="EN-GB">10</span></a></p>
+
+<p class="spacer"></p>
+
+</div>
+
+<span lang="EN-GB"><br>
+</span>
+
+<div class="Section2">
+
+<h1><a name="_Toc26669889"></a><a name="_Toc485557306"><span lang="EN-GB">1<span>        
+</span></span><span lang="EN-GB">Scope</span></a></h1>
+
+<p class="MsoNormal"><span lang="EN-GB">This document deals
+with message transportation between inter-operating agents and also forms part
+of the FIPA Agent Management Specification [FIPA00023]. It contains
+specifications for:</span></p>
+
+<p class="spacer"><i><span lang="EN-GB"> </span></i></p>
+
+<p class="MsoNormal"><span lang="EN-GB">•<span>        
+</span></span><span lang="EN-GB">Syntactic representation of
+ACL in a bit-efficient form.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<b><span lang="EN-GB"><br>
+</span></b>
+
+<h1><a name="_Toc480605373"></a><a name="_Ref466517059"></a><a name="_Toc26669890"></a><a name="_Toc485557307"><span lang="EN-GB">2<span>        
+</span></span><span lang="EN-GB">Bit-Efficient ACL Representation</span></a></h1>
+
+<p class="MsoNormal"><span lang="EN-GB">This section defines
+the message transport syntax for a bit-efficient encoding which is expressed in
+standard EBNF format<a href="#_ftn1" name="_ftnref1" title=""><span class="MsoFootnoteReference"><span class="MsoFootnoteReference"><span lang="EN-GB">[1]</span></span></span></a>
+(see <i>Table 1</i>).</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<div align="center">
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="MsoNormal"><b><span lang="EN-GB">Grammar rule
+  component</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><b><span lang="EN-GB">Example</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Terminal tokens are
+  enclosed in double quotes</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">"("</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Non-terminals are
+  written as capitalised identifiers</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">Expression</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Square brackets
+  denote an optional construct</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">[
+  "," OptionalArg ]</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Vertical bars denote
+  an alternative between choices</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">Integer
+  | Float</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Asterisk denotes zero
+  or more repetitions of the preceding expression</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">Digit*</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Plus denotes one or
+  more repetitions of the preceding expression</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">Alpha+</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Parentheses are used
+  to group expansions</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">(
+  A | B )*</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">Productions are
+  written with the non-terminal name on the left-hand side, expansion on the
+  right-hand side and terminated by a full stop</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">ANonTerminal
+  = "terminal".</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">0x??</span><span lang="EN-GB"> is a hexadecimal byte</span></p>
+  </td>
+  <td>
+  <p class="MsoCommentText"><span lang="EN-GB" class="code">0x00</span></p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal" align="center"><b><span lang="EN-GB">Table 1: </span></b><span lang="EN-GB">EBNF
+Rules</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Toc26669891"></a><a name="_Toc485557308"></a><a name="_Toc480609944"></a><a name="_Toc480609272"><span lang="EN-GB">2.1<span>       
+</span></span><span lang="EN-GB">Component Name</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB">The name assigned to
+this component is:</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="Standardparagraph"><span lang="EN-GB" class="code">fipa.acl.rep.bitefficient.std</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<h2><a name="_Toc26669892"></a><a name="_Toc485557309"><span lang="EN-GB">2.2<span>       
+</span></span><span lang="EN-GB">Syntax</span></a></h2>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">ACLCommunicativeAct
+    = Message.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Message                 =
+Header MessageType MessageParameter* EndofMsg.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Header                  =
+MessageId Version.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">MessageId               =
+0xFA</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0xFB</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0xFC.                       /* See comment 1 below */</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Version                 =
+Byte.                       /* See comment 2 below */</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">EndofMsg                =
+EndOfCollection.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">EndOfCollection         =
+0x01.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">MessageType             =
+PredefinedMsgType</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+UserDefinedMsgType.         /* See comment 3 below */</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">UserDefinedMsgType      =
+0x00 MsgTypeName.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">MsgTypeName             =
+BinWord.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">MessageParameter        =
+PredefinedParam </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+UserDefinedMsgParam.        /* See comment 4 below */</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">UserDefinedMsgParam     =
+0x00 ParameterName ParameterValue.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">ParameterName           =
+BinWord.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">ParamterValue           =
+BinExpression.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">PredefinedMsgType       =
+0x01                  /* accept-proposal  */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x02                  /* agree            */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x03                  /* cancel           */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x04                  /* cfp              */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x05                  /* confirm          */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x06                  /* disconfirm       */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x07                  /* failure          */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x08                  /* inform           */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x09                  /* inform-if        */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x0a                  /* inform-ref       */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x0b                  /* not-understood   */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        </span><span class="code">| 0x0c                  /* propagate        */</span></p>
+
+<p class="MsoNormal"><span class="code">                        |
+0x0d                  /* propose          */</span></p>
+
+<p class="MsoNormal"><span class="code">                        |
+0x0e                  /* proxy            */</span></p>
+
+<p class="MsoNormal"><span class="code">                        </span><span lang="EN-GB" class="code">| 0x0f                  /* query-if         */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x10                  /* query-ref        */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x11                  /* refuse           */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x12                  /* reject-proposal  */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x13                  /* request          */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x14                  /* request-when     */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x15                  /* request-whenever */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x16.                 /* subscribe        */</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">PredefinedMsgParam      =
+0x02 AgentIdentifier  /* sender          */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x03 RecipientExpr    /* receiver        */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        </span><span class="code">| 0x04 MsgContent       /* content         */</span></p>
+
+<p class="MsoNormal"><span class="code">                        </span><span lang="EN-GB" class="code">| 0x05 ReplyWithParam   /* reply-with   
+  */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x06 ReplyByParam     /* reply-by        */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x07 InReplyToParam   /* in-reply-to     */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x08 ReplyToParam     /* reply-to        */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x09 Language         /* language        */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x0a Encoding         /* encoding        */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x0b Ontology         /* ontology        */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x0c Protocol         /* protocol        */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x0d ConversationID.  /* conversation-id */</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">AgentIdentifier         =
+0x02 AgentName </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                         
+[Addresses]</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                         
+[Resolvers]</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                         
+(UserDefinedParameter)*</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                         
+EndOfCollection.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">AgentName               =
+BinWord.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Addresses               =
+0x02 UrlCollection.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Resolvers               =
+0x03 AgentIdentifierCollection.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">UserDefinedParameter    =
+0x04 BinWord BinExpression. </span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">UrlCollection           =
+(Url)* EndofCollection.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Url                     =
+BinWord.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="FR" class="code">AgentIdentifierCollection
+</span></p>
+
+<p class="MsoNormal"><span lang="FR" class="code">= (AgentIdentifier)* EndOfCollection.</span></p>
+
+<p class="spacer"><span lang="FR" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="FR" class="code">RecipientExpr           =
+AgentIdentifierCollection.</span></p>
+
+<p class="spacer"><span lang="FR" class="code"> </span></p>
+
+<p class="MsoNormal"><span class="code">MsgContent              =
+BinString.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">ReplyWithParam          =
+BinExpression.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">ReplyByParam            =
+BinDateTimeToken.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">InReplyToParam          =
+BinExpression.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">ReplyToParam            =
+RecipientExpr.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Language                =
+BinExpression.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Encoding                =
+BinExpression.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Ontology                =
+BinExpression.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Protocol                =
+BinWord.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">ConversationID          =
+BinExpression.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">BinWord                 =
+0x10 Word 0x00</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x11 Index.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">BinNumber               =
+0x12 Digits           /* Decimal number     */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x13 Digits.          /* Hexadecimal number */</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Digits                  =
+CodedNumber+.         </span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">BinString               =
+0x14 String 0x00      /* New string literal                */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x15 Index<sup>                        </sup>/* String literal from code table   
+*/</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x16 Len8 ByteSeq     /* New ByteLengthEncoded string      */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x17 Len16 ByteSeq    /* New ByteLengthEncoded string      */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x18 Index<sup>                        </sup>/* ByteLengthEncoded from code
+table */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x19 Len32 ByteSeq.   /* New ByteLengthEncoded string      */</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">BinDateTimeToken        <span>= 0x20 BinDate                      /* Absolute time     */
+</span></span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x21 BinDate                      /* Relative time (+) */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x22 BinDate                      /* Relative time (-) */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x24 BinDate TypeDesignator       /* Absolute time     */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x25 BinDate TypeDesignator       /* Relative time (+) */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x26 BinDate TypeDesignator.      /* Relative time (-) */</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">BinDate                 =
+Year Month Day Hour<sup> </sup>Minute<sup> </sup>Second<sup> </sup>Millisecond.</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                                                /*
+See comment 8 below */</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">BinExpression           =
+BinExpr</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0xFF BinString.       /* See comment 9 below */</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">BinExpr                 =
+BinWord</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+BinString</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+BinNumber</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+ExprStart BinExpr* ExprEnd.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">ExprStart               =i
+0x60              /* Level down (i.e. ‘(’ –character)     */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x70 Word 0x00     /* Level down, new word follows         */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x71 Index         /* Level down, word code follows        */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x72 Digits        /* Level down, number follows           */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x73 Digits        /* Level down, hex number follows       */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x74 String 0x00   /* Level down, new string follows       */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                  | 0x75 Index         /* Level down, string code
+follows      */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x76 Len8 String   /* Level down, new byte string (1 byte) */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x77 Len16 String  /* Level down, new byte string (2 byte) */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x78 Len32 String  /* Level down, new byte string (4 byte) */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                  | 0x79 Index.        /* Level down, byte string code
+follows */</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">ExprEnd                 =
+0x40               /* Level up (i.e. ‘)’ –character)       */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x50 Word 0x00     /* Level up, new word follows           */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x51 Index         /* Level up, word code follows          */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x52 Digits        /* Level up, number follows             */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x53 Digits        /* Level up, hexadecimal number follows */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x54 String 0x00   /* Level up, new string follows         */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x55 Index         /* Level up, string code follows        */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x56 Len8 String   /* Level up, new byte string (1 byte)   */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x57 Len16 String  /* Level up, new byte string (2 byte)   */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x58 Len32 String  /* Level up, new byte string (4 byte)   */</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">                        |
+0x59 Index.        /* Level up, byte string code follows   */</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">ByteSeq                 =
+Byte*.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Index                   =
+Byte</span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">| Short.                /* See comment 6 below */</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Len8                    =
+Byte.                 /* See comment 7 below */</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Len16                   =
+Short.                /* See comment 7 below */</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Len32                   =
+Long.                 /* See comment 7 below */</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Year                    =
+Byte Byte.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Month                   =
+Byte.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Day                     =
+Byte.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Hour                    =
+Byte.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Minute                  =
+Byte.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Second                  =
+Byte.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Millisecond             =
+Byte Byte.</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">Word                    =
+/* as in [FIPA00070]   */</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">String                  =
+/* as in [FIPA00070]   */</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">CodedNumber             =
+/* See comment <a name="_Hlt466609659"></a></span><span lang="EN-GB" class="code">5</span><span lang="EN-GB" class="code"> below */</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB" class="code">TypeDesignator          =
+/* as in [FIPA00070]   */</span></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<h2><a name="_Toc26669893"></a><a name="_Toc485557310"></a><a name="_Toc480605375"><span lang="EN-GB">2.3<span>       
+</span></span><span lang="EN-GB">Using Dynamic Code Tables</span></a><span lang="EN-GB"> </span></h2>
+
+<p class="MsoBodyText2"><span lang="EN-GB">The transport
+syntax can be used with or without dynamic code table. Using dynamic code
+tables is an optional feature, which gives more compact output but might not be
+appropriate if communicating peers does not have sufficient memory (for
+example, in case of low-end PDAs or smart phones).</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">To use dynamic code tables the encoder
+inserts new entries (for example, </span><span lang="EN-GB" class="code">Word</span><span lang="EN-GB">, </span><span lang="EN-GB" class="code">String</span><span lang="EN-GB">, etc.) into a code
+table while constructing bit-efficient representation for ACL message. The code
+table is initially empty and whenever a new entry is added to the code table,
+the smallest available code number is allocated to it. There is no need to
+transfer these index codes explicitly over the communication channel. Once the
+code table becomes full and a new code needs to be added, the sender first
+removes </span><span lang="EN-GB" class="code">size&gt;&gt;3</span><a href="#_ftn2" name="_ftnref2" title=""><span class="MsoFootnoteReference"><span lang="EN-GB"><span class="MsoFootnoteReference"><span lang="EN-GB">[2]</span></span></span></span></a><span lang="EN-GB"> entries from the code table using a Least Recently Used (LRU)
+algorithm<span> </span>and then adds a new entry to code
+table. For example, should the code table size be 512 entries, 64 entries are
+removed. Correspondingly the decoder removes entries from the code table when
+it receives a new entry from the encoder. </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><span lang="EN-GB">The size of the code table, if used, is
+between 256 (2<sup>8</sup>) and 65536 (2<sup>16</sup>) entries. The output of
+this code table is always one or two bytes (one byte only when the code table
+size is 2<sup>8</sup>). Using two-byte output code wastes some bits, but allows
+for much faster parsing of messages. The code table is unidirectional, that is,
+if sender A adds something to the code table when sending a message to B, then
+B cannot use this code table entry when sending a message back to A.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoBodyText2"><span lang="EN-GB">Both peers
+must agree the code table size before its usage; this process is not part of
+this specification. Furthermore, having more compact output, one code table
+should be applied to more than one message; the method of mapping messages to
+appropriate code table is not part of this specification.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<b><span lang="EN-GB"><br>
+</span></b>
+
+<h2><a name="_Toc485557311"></a><a name="_Toc480605376"></a><a name="_Toc26669894"><span lang="EN-GB">2.4<span>       
+</span></span><span lang="EN-GB">Notes on the Grammar Rules</span></a></h2>
+
+<p class="MsoNormal"><a name="_Ref466462314"><span lang="EN-GB">1.<span>      
+</span></span><span lang="EN-GB">The first byte defines the message identifier.
+The identifier byte can be used to separate bit-efficient ACL messages from
+(for example) string-based messages and separate different coding schemes. The
+value </span></a><span lang="EN-GB" class="code">0xFA</span><span lang="EN-GB"> defines a bit-efficient coding scheme without dynamic code tables
+and the value </span><span lang="EN-GB" class="code">0xFB</span><span lang="EN-GB"> defines a bit-efficient coding scheme with dynamic code tables. The
+message identifier </span><span lang="EN-GB" class="code">0xFC</span><span lang="EN-GB"> is used when dynamic code tables are being used, but the sender
+does not want to update code tables (even if message contains strings that
+should be added to code table).</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><a name="_Ref466462326"><span lang="EN-GB">2.<span>      
+</span></span><span lang="EN-GB">The second byte defines the version number. The
+version number byte contains the major version number in the upper four bits
+and minor version number in the lower four bits. This specification defines
+version 1.0 (coded as </span></a><span lang="EN-GB" class="code">0x10</span><span lang="EN-GB">).</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><a name="_Ref466537567"><span lang="EN-GB">3.<span>      
+</span></span><span lang="EN-GB">All message types defined in this specification
+have a predefined code. If an encoder sends an ACL message with a message type
+which has no predefined code, it must use the extension mechanism which adds a
+new message type into code table (if code tables are being used).</span></a><span lang="EN-GB"> </span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><a name="_Ref466537629"><span lang="EN-GB">4.<span>      
+</span></span><span lang="EN-GB">All message parameters defined in this
+specification have a predefined code.</span></a><span lang="EN-GB"> If a message
+contains a user defined message parameter, an extension mechanism is used (byte
+</span><span lang="EN-GB" class="code">0x00</span><span lang="EN-GB">) and new entry is added to code table (if code table is used).</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><a name="_Ref466465521"><span lang="EN-GB">5.<span>      
+</span></span><span lang="EN-GB">Numbers are coded by reserving four bits for
+each digit in the number’s ASCII representation, that is, two ASCII numbers are
+coded into one byte. <i>Table 1</i> shows a 4-bit code for each number and
+special codes that may appear in ASCII coded numbers.</span></a></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoBodyTextIndent"><span lang="EN-GB">If the ASCII presentation of a number contains odd number
+characters, the last four bits of the coded number are set to zero (the </span><span lang="EN-GB" class="code">Padding</span><span lang="EN-GB"> token),
+otherwise an additional </span><span lang="EN-GB" class="code">0x00</span><span lang="EN-GB"> byte is added to end of coded number. If the number to be coded is
+integer, decimal number, or octal number, the identifier byte </span><span lang="EN-GB" class="code">0x12</span><span lang="EN-GB"> is used.
+For hexadecimal numbers, the identifier byte </span><span lang="EN-GB" class="code">0x13</span><span lang="EN-GB"> is used. Hexadecimal
+numbers are converted to integers before coding (the coding scheme does not
+allow characters from </span><span lang="EN-GB" class="code">a</span><span lang="EN-GB"> through </span><span lang="EN-GB" class="code">f</span><span lang="EN-GB"> to appear in number form).</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoBodyTextIndent"><span lang="EN-GB">Numbers are never added to a dynamic code table.</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<div align="center">
+
+<table class="MsoNormalTable">
+ <tr>
+  <td>
+  <p class="MsoNormal"><b><span lang="EN-GB">Token</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><b><span lang="EN-GB">Code</span></b></p>
+  </td>
+  <td>
+  <p class="spacer"><b><span lang="EN-GB"> </span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><b><span lang="EN-GB">Token</span></b></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><b><span lang="EN-GB">Code</span></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">Padding</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">0000</span></p>
+  </td>
+  <td rowspan="8">
+  <p class="spacer"><span lang="EN-GB"> </span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">7</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">1000</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">0</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">0001</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">8</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">1001</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">1</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">0010</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">9</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">1010</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">2</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">0011</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">+</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">1100</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">3</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">0100</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">E</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">1101</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">4</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">0101</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">-</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">1110</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">5</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">0110</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">.</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">1111</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB" class="code">6</span></p>
+  </td>
+  <td>
+  <p class="MsoNormal"><span lang="EN-GB">0111</span></p>
+  </td>
+  <td>
+  <p class="spacer"><span lang="EN-GB"> </span></p>
+  </td>
+  <td>
+  <p class="spacer"><span lang="EN-GB"> </span></p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p class="MsoSubtitle"><a name="_Ref445631653"><b><span lang="EN-GB"> </span></b></a></p>
+
+<p class="MsoSubtitle"><b><span lang="EN-GB">Table </span></b><b><span lang="EN-GB">1</span></b><b><span lang="EN-GB">: </span></b><span lang="EN-GB">Binary Representation
+of Number Tokens</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoBodyTextIndent"><a name="_Ref466465469"><span lang="EN-GB">6.<span>      
+</span></span><span lang="EN-GB" class="code">Index</span><span lang="EN-GB"> is a pointer to code table entry and its size (in bits) depends on
+the code table size. If the code table size is 256 entries, the size of the
+index is one byte; otherwise its size is two bytes (represented in network byte
+order).</span></a></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><a name="_Ref466465479"><span lang="EN-GB">7.<span>      
+</span></span><span lang="EN-GB" class="code">Byte</span><span lang="EN-GB"> is a one-byte code word, </span></a><span lang="EN-GB" class="code">Short</span><span lang="EN-GB"> is a short integer
+(two bytes, network byte order) and </span><span lang="EN-GB" class="code">Long</span><span lang="EN-GB"> is a long integer (four bytes, network
+byte order).</span></p>
+
+<p class="spacer"><span lang="EN-GB"> </span></p>
+
+<p class="MsoNormal"><a name="_Ref466462991"><span lang="EN-GB">8.<span>      
+</span></span><span lang="EN-GB">Dates are coded as numbers, that is, four bits
+are reserved for each ASCII number (see comment 5 above). Information whether the type designator is present or not, is coded into identifier byte. These fields always have static length (two bytes for year and milliseconds, one byte for other components). </span></a></p>
+
+<p class="spacer"><span lang="EN-GB" class="code"> </span></p>
+
+<p class="MsoNormal"><a name="_Ref466463027"><span lang="EN-GB">9.<span>      
+</span></span><span lang="EN-GB">None of the actual content of the message (the
+information contained in the </span></a><span lang="EN-GB" class="code">content</span><span lang="EN-GB"> parameter of the ACL message) is coded
+nor are any of its components are added to a code table</span><span lang="EN-GB">.</span></p>
+
+<p class="spacer" align="left"><i><span lang="EN-GB"> </span></i></p>
+
+<b><span lang="EN-GB"><br>
+</span></b>
+
+<h1><a name="_Toc26669895"></a><a name="_Toc485557312"><span lang="EN-GB">3<span>        
+</span></span><span lang="EN-GB">References</span></a></h1>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00023]      </span><span lang="EN-GB">FIPA Agent Management Specification<span>.
+Foundation for Intelligent Physical Agents, 2000. </span></span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00023/</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00067]      </span><span lang="EN-GB">FIPA Agent Message Transport Service Specification<span>. Foundation for Intelligent Physical Agents, 2000. </span></span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00067/</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00070]      FIPA ACL Message
+Representation in String Specification. <span>Foundation
+for Intelligent Physical Agents, 2000.<br>
+</span></span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00070/</span></p>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">[FIPA00075]      FIPA Agent Message
+Transport Protocol for IIOP Specification. <span>Foundation
+for Intelligent Physical Agents, 2000.<br>
+</span></span><span lang="EN-GB" class="code">http://www.fipa.org/specs/fipa00075/</span></p>
+
+<p class="spacer" align="left"><span lang="EN-GB" class="code"> </span></p>
+
+<b><span lang="EN-GB"><br>
+</span></b>
+
+<h1><a name="_Toc26669896"></a><a name="_Ref23733518"></a><a name="_Toc522505973"></a><a name="_Toc522504001"><span lang="EN-GB">4<span>        
+</span></span><span lang="EN-GB">Informative Annex A — ChangeLog</span></a></h1>
+
+<h2><a name="_Toc26669897"><span lang="EN-GB">4.1<span>       
+</span></span><span lang="EN-GB">2002/11/01 - version F by TC X2S</span></a></h2>
+
+<p class="MsoNormal" align="left"><span lang="EN-GB">Page 2, line 56:             Removed
+sentence on compatibility issue with FIPA00075</span></p>
+
+<p class="MsoNormal" align="left"><b><span lang="EN-GB">Page
+4, line 158:           </span></b><b><span lang="EN-GB" class="code">MsgContent</span><span lang="EN-GB"> value changed from </span></b><b><span lang="EN-GB" class="code">BinExpression</span><span lang="EN-GB"> to </span></b><b><span lang="EN-GB" class="code">BinString</span></b></p>
+
+<p class="MsoNormal" align="left"><b><span lang="EN-GB">Page
+4, line 193:           Added signs to </span></b><b><span lang="EN-GB" class="code">BinDateTimeToken</span></b></p>
+
+<p class="spacer" align="left"><b><span lang="EN-GB"> </span></b></p>
+
+<h2><a name="_Toc26669898"></a><a name="_Toc26669208"><span lang="EN-GB">4.2<span>       
+</span></span><span lang="EN-GB">2002/12/03 - version G by FIPA Architecture
+Board</span></a></h2>
+
+<p class="MsoNormal">Entire
+document:              Promoted to Standard status</p>
+
+<p class="spacer" align="left"><b> </b></p>
+
+</div>
+
+<div><br>
+
+<hr align="left">
+
+<div id="ftn1">
+
+<p class="MsoFootnoteText"><a href="#_ftnref1" name="_ftn1" title=""><span class="MsoFootnoteReference"><span lang="EN-GB"><span class="MsoFootnoteReference"><span lang="EN-GB">[1]</span></span></span></span></a><span lang="EN-GB"> White space is not allowed between tokens.</span></p>
+
+</div>
+
+<div id="ftn2">
+
+<p class="MsoFootnoteText"><a href="#_ftnref2" name="_ftn2" title=""><span class="MsoFootnoteReference"><span lang="EN-GB"><span class="MsoFootnoteReference"><span lang="EN-GB">[2]</span></span></span></span></a><span lang="EN-GB"> Right shifted by 3 bit positions – approximately 10%.</span></p>
+
+</div>
+
+</div>
+
+</main></body></html>
